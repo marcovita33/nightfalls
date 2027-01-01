@@ -3,7 +3,7 @@
 // Avviato dalla sua icona apre Nightfalls e resta in attesa. Quando l'app crea satelliti.chiedi accende la
 // ricerca e riscrive satelliti.txt ogni secondo; quando il file sparisce la spegne.
 // Allo stesso modo, quando l'app crea radio.chiedi, avvia una seconda copia di se' stesso che comanda la radio (radio.cpp).
-// Il formato di satelliti.txt e' descritto in app/src/Antenna.java.
+// Il formato di satelliti.txt e' descritto in app/src/navigazione/Antenna.java.
 #include "comune.h"
 #include <u32std.h>
 #include <apgcli.h>

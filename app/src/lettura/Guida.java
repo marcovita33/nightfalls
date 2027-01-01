@@ -8,7 +8,7 @@ final class Percorso{
     String id,titolo,sotto,scheda,fonte;int icona;Passo[] passi;
     Passo passo(String s){for(int i=0;i<passi.length;i++)if(passi[i].id.equals(s))return passi[i];return null;}
     private static Percorso[] tutti;
-    /** Le guide preparate da tools/guide.py. */
+    /** Le guide preparate da tools/jar/guide.py. */
     static Percorso[] tutti(){
         if(tutti!=null)return tutti;DataInputStream d=null;
         try{

@@ -2,14 +2,15 @@
 import re,json,glob,os,unicodedata,math
 import numpy as np,torch,torch.nn as nn,torch.nn.functional as F
 R=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..'))
+DATI=os.path.join(os.path.dirname(os.path.abspath(__file__)),'dati')
 def norm(t):
     t=''.join(c for c in unicodedata.normalize('NFD',t.lower()) if unicodedata.category(c)!='Mn')
     return re.findall(r'[a-z]+|[0-9]+',t)
 def schede():
-    return [s for f in sorted(glob.glob(R+'/app/manuali/*.json')) for s in json.load(open(f,encoding='utf-8'))['schede']]
+    return [s for f in sorted(glob.glob(R+'/app/contenuti/manuali/*.json')) for s in json.load(open(f,encoding='utf-8'))['schede']]
 def domande(f):
     o=[]
-    for l in open(f'{R}/train/ia/{f}.txt',encoding='utf-8'):
+    for l in open(f'{DATI}/{f}.txt',encoding='utf-8'):
         if l[0]!='#' and ': ' in l:
             k,q=l.strip().split(': ',1);o+=[(k,x.split('/')[0].strip()) for x in q.split('|') if x.strip()]
     return o

@@ -1,6 +1,6 @@
 """Scrive i file che il telefono legge. Uso:
-  indici.py lavoro rete      parole, rete, manuali e codice dei testi in app/ia/res
-  indici.py lavoro jar       enciclopedia breve, stessa cartella
+  indici.py lavoro rete      parole, rete, manuali e codice dei testi in app/ia/res/rete
+  indici.py lavoro jar       enciclopedia breve in app/ia/res/wikipedia
   indici.py lavoro microsd   enciclopedia lunga in lavoro/ia
 Formati e passi devono restare uguali a quelli di app/ia/src."""
 import sys,os,json,pickle,struct,re,glob,math,time,multiprocessing as mp
@@ -9,7 +9,10 @@ import numpy as np
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from rete import *
 from voci import frasi
-L=sys.argv[1]+'/' if len(sys.argv)>1 else './';RES=R+'/app/ia/res/';SRC=R+'/app/ia/src/'
+L=sys.argv[1]+'/' if len(sys.argv)>1 else './'
+RES=R+'/app/ia/res/rete/'
+WIKI=R+'/app/ia/res/wikipedia/'
+SRC=R+'/app/ia/src/'
 J=open(SRC+'IaTesto.java',encoding='utf-8').read()
 FINALI=re.findall(r'"(\w+)"',re.search(r'FINALI=\{(.*?)\}',J).group(1));VUOTE=set(re.search(r'VUOTE="(.*?)"',J).group(1).split())
 LABEL=[x.split('=')[0] for x in re.findall(r'"([^"]*=[^"]*)"',re.search(r'String\[\] VOCI=\{(.*?)\};',open(SRC+'IaFatti.java',encoding='utf-8').read(),re.S).group(1))]
@@ -77,10 +80,10 @@ def fai_rete():
     pe=np.round(m.peso.detach().numpy()[1:].clip(-4,4)*31.75).astype(np.int8);b+=struct.pack('>i',len(o))+s8[o].tobytes()+pe[o].tobytes();scrivi(RES+'iar',b)
     # manuali
     S=schede();ids=[s['id'] for s in S];sez=[(a,k) for a,s in enumerate(S) for k in range(len(s['sezioni']))];num={(S[a]['id'],k):i for i,(a,k) in enumerate(sez)}
-    B=[l.rstrip('\n').split(' :: ') for l in open(R+'/train/ia/chiacchiere.txt',encoding='utf-8') if l[0]!='#' and ' :: ' in l]
+    B=[l.rstrip('\n').split(' :: ') for l in open(DATI+'/chiacchiere.txt',encoding='utf-8') if l[0]!='#' and ' :: ' in l]
     P=[]
     for f in('domande','domande2','domande3','domande4')+(('prova','prova2') if os.environ.get('FINALE') else ())+(('emergenze-a','emergenze-b','emergenze-c','domande5','domande6') if not os.environ.get('SENZA_EMERGENZE') else ()):
-        if not os.path.exists(f'{R}/train/ia/{f}.txt'):continue
+        if not os.path.exists(f'{DATI}/{f}.txt'):continue
         for k,x in domande(f):
             a,*c=k.split('/')
             if c:P.append((num[a,int(c[0])],x))
@@ -92,7 +95,7 @@ def fai_rete():
             if len(norm(z))>3:P.append((i,z))
         if k==0:P.append((i,s['titolo']))
     for i,(_,x) in enumerate(B):P+=[(len(sez)+i,y) for y in x.split('|')]
-    if os.path.exists(R+'/train/ia/altro.txt'):P+=[(65535,x) for _,x in domande('altro')]
+    if os.path.exists(DATI+'/altro.txt'):P+=[(65535,x) for _,x in domande('altro')]
     X=capisci(m,IDX,[x for _,x in P]);T=np.array([norm(x)!=[] for _,x in P])
     # le domande senza sezione vanno a quella della scheda che le somiglia di piu'
     sv=capisci(m,IDX,[S[a]['titolo']+' '+S[a]['sezioni'][k][0]+' '+S[a]['sezioni'][k][1] for a,k in sez]);lab=[]
@@ -112,8 +115,6 @@ def fai_rete():
         for w in norm(t):c[radice(w)]+=3
         for w in norm(s['titolo']+' '+' '.join(s['parole'])):c[radice(w)]+=2.5
         tf.append({w:v/(v+1.2) for w,v in c.items() if w not in VUOTE})
-    for f in('domande','domande2','domande3','domande4'):
-        if os.path.exists(f'{R}/train/ia/{f}.txt'):pass
     for (_,x),l in zip(P,lab):
         if l<len(sez):
             for w in set(map(radice,norm(x))):
@@ -129,7 +130,7 @@ def fai_rete():
     b+=struct.pack('>H',len(ter))+b''.join(struct.pack('>i',segno(impronta(w))) for w in ter)+bytes(idf)+np.array(pos).astype('>u2').tobytes()+np.array(dove).astype('>u2').tobytes()+bytes(forza);scrivi(RES+'iam',b)
     # curiosita: impronta delle parole piene -> impronta del titolo
     cu={}
-    for l in open(R+'/train/ia/curiosita.txt',encoding='utf-8'):
+    for l in open(DATI+'/curiosita.txt',encoding='utf-8'):
         if l[0]!='#' and ': ' in l:
             a,q=l.strip().split(': ',1)
             for x in q.split('|'):cu[segno(chiave(x))]=segno(impronta(' '.join(norm(a))))
@@ -230,8 +231,8 @@ if __name__=='__main__':
     c=sys.argv[2]
     if c=='rete':fai_rete()
     if c=='jar':
-        for f in glob.glob(RES+'iaw*'):os.remove(f)
-        fai_pacco(12000,750,16,32,120,48000,RES,lambda n:'iaw'+n,48)
+        for f in glob.glob(WIKI+'iaw*'):os.remove(f)
+        fai_pacco(12000,750,16,32,120,48000,WIKI,lambda n:'iaw'+n,48)
     if c=='microsd':
         for f in glob.glob(L+'ia/*.nfa'):os.remove(f)
         fai_pacco(80000,6000,64,256,350,480000,L+'ia/',lambda n:n+'.nfa',256)

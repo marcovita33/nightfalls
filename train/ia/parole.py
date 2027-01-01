@@ -1,14 +1,14 @@
 """Sceglie le parole che la rete conosce e i loro vettori di partenza (FastText). Uso: parole.py cartella-lavoro"""
 import sys,os,pickle,gzip,collections,orjson,numpy as np
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from rete import norm,schede,domande
+from rete import DATI,norm,schede,domande
 L=sys.argv[1]+'/';c=pickle.load(open(L+'conteggi.pkl','rb'));q=collections.Counter()
 for f in('itwikiquote','itwikibooks','itwikivoyage'):
     for i,l in enumerate(gzip.open(f'{L}wiki/{f}-00000.gz','rb')):
         q.update(norm((orjson.loads(l).get('x') or '')[:6000]))
 mie=collections.Counter()
 for f in('domande','domande2','domande3','domande4','altro'):
-    if os.path.exists(os.path.dirname(os.path.abspath(__file__))+f'/{f}.txt'):
+    if os.path.exists(f'{DATI}/{f}.txt'):
         for _,x in domande(f):mie.update(norm(x))
 for s in schede():mie.update(norm(' '.join([s['titolo']]+s['parole']+[a+' '+b for a,b in s['sezioni']])))
 N=64000

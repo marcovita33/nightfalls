@@ -1,4 +1,4 @@
-"""Disegni delle schede e delle guide, larghi 328 punti.  Uso: disegni.py cartella-uscita [nome ...]
+"""Disegni delle schede e delle guide, larghi 328 punti.  Uso: disegni.py app/res/grafica/fig [nome ...]
 Serve Chromium con Playwright per Node. I nodi si disegnano dal percorso della corda: gli incroci si calcolano e «sopra/sotto» e' scritto accanto."""
 import sys,os,math,json,subprocess,tempfile
 B,L,G,R,V,N='#F1F3E8','#B9FF00','#7F8A62','#FF5A3C','#3C4A12','#000000'

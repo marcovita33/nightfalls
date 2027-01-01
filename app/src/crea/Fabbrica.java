@@ -3,7 +3,7 @@ import java.util.*;
 import javax.microedition.io.Connector;
 import javax.microedition.io.file.FileConnection;
 
-/** Scrive un JAR installabile: il programma comune (mini.dat, preparato da tools/mini.py) piu' manifesto, icona e contenuto dell'app. */
+/** Scrive un JAR installabile: il programma comune (mini.dat, preparato da tools/jar/mini.py) piu' manifesto, icona e contenuto dell'app. */
 final class Fabbrica {
     private static int[] tavola;
     static int crc(byte[] b){

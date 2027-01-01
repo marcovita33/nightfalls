@@ -3,7 +3,7 @@ import java.util.*;
 
 final class Categoria{String id,titolo;int icona;Scheda[] schede;}
 final class Scheda{Categoria di;String id,titolo,parole,fonte,avviso;String[] nomi,testi,figure;}
-/** I manuali, preparati da tools/manuali.py in un solo file. */
+/** I manuali, preparati da tools/jar/manuali.py in un solo file. */
 final class Manuali {
     Categoria[] categorie;private final Hashtable per=new Hashtable();
     Manuali()throws IOException{

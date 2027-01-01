@@ -1,4 +1,4 @@
-"""Divide i livelli 1 e 2 in file piccoli, che il telefono scorre in fretta. Uso: blocchi.py cartella-uscita-di-crea cartella-mappe cartella-res
+"""Divide i livelli 1 e 2 in file piccoli, che il telefono scorre in fretta. Uso: blocchi.py cartella-uscita-di-crea cartella-mappe app/res/mappe
 Livello 1: blocchi di 8x8 tessere. Livello 2: 16x16. Il livello 0 e l'elenco dei blocchi vanno nel JAR."""
 import sys,glob,struct,os,shutil
 D,M,R=sys.argv[1:4];os.makedirs(M,exist_ok=True);elenco=[];mas=0

@@ -2,6 +2,8 @@
 
 Non è un modello che scrive testo. È una rete che capisce la domanda, cerca, e mostra un testo che ha già una fonte. Su un telefono del 2009 un modello generativo sarebbe troppo piccolo per non inventare, e qui si parla anche di ferite e di veleni.
 
+Il [motore Java](../../app/ia/src/) gira sul telefono. Qui si preparano i dati e si misurano le risposte. Per la normale [compilazione dell'app](../../tools/README.md) bastano i file già presenti nel progetto.
+
 ## Come risponde
 
 1. Corregge gli errori di battitura, confrontando le parole con le 64.000 che conosce.
@@ -13,6 +15,8 @@ Non è un modello che scrive testo. È una rete che capisce la domanda, cerca, e
 `Ia.java` contiene anche regole scritte a mano: chi non respira porta al massaggio cardiaco, al soffocamento o all'annegamento, chi parla di uccidersi trova sempre la scheda con i numeri da chiamare (`buio`), le domande di seguito («quando è morto?») restano sulla voce di prima, le domande in `curiosita.txt` aprono la voce indicata.
 
 ## File
+
+I testi per addestramento e prove sono in [`dati/`](dati/). Alcune domande servono a entrambe le cose, come indicato nella tabella.
 
 | File | Che cosa contiene |
 |---|---|
@@ -34,6 +38,8 @@ Non è un modello che scrive testo. È una rete che capisce la domanda, cerca, e
 
 ## Rifare tutto
 
+I comandi seguenti si eseguono con `python3` da questa cartella. `indici.py` scrive la rete in [`app/ia/res/rete/`](../../app/ia/res/rete/), le voci del JAR in [`app/ia/res/wikipedia/`](../../app/ia/res/wikipedia/) e il pacchetto della microSD in `LAVORO/ia/`.
+
 Serve una cartella di lavoro con `sel2.jsonl` (voci scelte dal dump di Wikipedia), `ft.model` (FastText) e `conteggi.pkl` (frequenza delle parole).
 
     voci.py sel2.jsonl voci.jsonl     testo pulito e fatti
@@ -48,7 +54,7 @@ Per insegnare schede nuove senza rifare il pacchetto della microSD: copia la ret
 
 Nessuna risposta deve nominare il 112: lo controlla `prove-ia.sh nomina`.
 
-Dopo una modifica ai manuali o alle domande basta l'ultimo comando con `rete`. Poi `tools/build.sh nightfalls Nightfalls` e `tools/prove-ia.sh manuali`.
+Dopo una modifica ai manuali o alle domande basta l'ultimo comando con `rete`. Poi dalla radice esegui `tools/build.sh` e `tools/prove-ia.sh manuali`.
 
 La rete consegnata è addestrata con `FINALE=1`, cioè anche sulle domande di controllo: rilanciare le prove su di essa dà numeri più alti di quelli veri. La misura onesta è quella fatta prima, 79 schede giuste su 100.
 

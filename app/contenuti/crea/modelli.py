@@ -1,4 +1,4 @@
-"""Modelli da cui si parte per creare un'app sul telefono. Li controlla e li scrive tools/crea.py."""
+"""Modelli da cui si parte per creare un'app sul telefono. Li controlla e li scrive tools/jar/crea.py."""
 FERMO,LATI,SUGIU,CASO,INSEGUE,CADE=range(6)
 LIBERO,MURO,SPINGI,PORTA=range(4)
 NIENTE,PRENDI,MALE,VITA,USCITA,MOLLA,POSTO=range(7)

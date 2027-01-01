@@ -1,5 +1,5 @@
-"""Crea caratteri, logo e icone di Nightfalls. Uso: python3 grafica.py logo.jpeg cartella-font icone.png uscita
-icone.png viene da tools/icone.html: una riga di icone bianche su nero, alte 108 punti."""
+"""Crea caratteri, logo e icone di Nightfalls. Uso: python3 grafica.py logo.jpeg cartella-font icone.png app/res/grafica
+icone.png viene da tools/grafica/icone.html: una riga di icone bianche su nero, alte 108 punti."""
 import sys,struct
 from PIL import Image,ImageDraw,ImageFont
 logo,font,icone,out=sys.argv[1:5]
