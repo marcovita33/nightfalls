@@ -129,7 +129,7 @@ Le schermate qui sopra vengono dal codice vero dell'app, eseguito su un PC con u
 
 ## Licenze
 
-Dati e componenti di altri mantengono le loro licenze: OpenStreetMap (ODbL), Wikipedia (CC BY-SA 4.0), Barlow (OFL) e gli altri elencati in [fonti e licenze](docs/fonti-e-licenze.md). Per il codice di Nightfalls non è ancora stata scelta una licenza: si può leggere, ma per riusarlo serve il permesso dell'autore.
+Il codice, i manuali e la grafica di Nightfalls sono sotto [licenza MIT](LICENSE): si possono usare, modificare e distribuire, conservando l'avviso. Dati e componenti di altri mantengono le loro licenze: OpenStreetMap (ODbL), Wikipedia (CC BY-SA 4.0), Barlow (OFL) e gli altri elencati in [fonti e licenze](docs/fonti-e-licenze.md).
 
 Nightfalls è un progetto indipendente, senza legami con Nokia, OpenStreetMap o Wikimedia.
 

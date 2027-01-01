@@ -1,5 +1,7 @@
 # Fonti e licenze
 
+Nightfalls è sotto [licenza MIT](../LICENSE), tranne ciò che viene da altri ed è elencato qui. Anche i file già pronti in `dist` contengono queste parti.
+
 | Che cosa | Da dove viene | Licenza |
 |---|---|---|
 | Mappe, strade e posti utili | © OpenStreetMap e collaboratori, distribuiti da Overture Maps | [ODbL](https://www.openstreetmap.org/copyright) |
