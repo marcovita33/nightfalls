@@ -1,4 +1,4 @@
-"""Controlla e scrive figure e modelli di «Crea app». Uso: python3 tools/crea.py app/crea uscita"""
+"""Controlla e scrive figure e modelli di «Crea app». Uso: python3 tools/jar/crea.py app/crea uscita"""
 import sys,os
 sys.dont_write_bytecode=True
 src,out=sys.argv[1:3];sys.path.insert(0,src);import modelli as M

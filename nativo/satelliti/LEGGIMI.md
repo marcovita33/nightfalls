@@ -1,6 +1,6 @@
 # Nightfalls GPS
 
-Programma nativo per il Nokia 5230. Legge i satelliti durante la ricerca, prima della prima posizione, e li passa a Nightfalls con due file sulla microSD. Il formato è descritto in `app/src/Antenna.java`.
+Programma nativo per il Nokia 5230. Legge i satelliti durante la ricerca, prima della prima posizione, e li passa a Nightfalls con due file sulla microSD. Il formato è descritto in `app/src/navigazione/Antenna.java`.
 
 Dalla 1.1 comanda anche la radio FM (`radio.cpp`), con altri due file: `radio.chiedi` e `radio.txt`. Lo fa in un secondo processo dello stesso programma, così un errore della radio non ferma i satelliti. Usa `Radio_Utility.dll` di S60, caricata solo quando serve; nei sorgenti pubblicati non risulta un permesso speciale.
 

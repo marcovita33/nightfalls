@@ -8,10 +8,7 @@ mkdir -p $B/{teavm,sorgenti,classi,c,disco/dati} lib/teavm
 [ -f lib/teavm/teavm-cli-$TV.jar ] || {
   echo "<project xmlns='http://maven.apache.org/POM/4.0.0'><modelVersion>4.0.0</modelVersion><groupId>x</groupId><artifactId>x</artifactId><version>1</version><dependencies><dependency><groupId>org.teavm</groupId><artifactId>teavm-cli</artifactId><version>$TV</version></dependency><dependency><groupId>org.teavm</groupId><artifactId>teavm-classlib</artifactId><version>$TV</version></dependency></dependencies></project>" > $B/pom.xml
   mvn -q -B -f $B/pom.xml dependency:copy-dependencies -DoutputDirectory="$PWD/lib/teavm"; }
-cp $V/src/*.java $V/ia/src/*.java $B/sorgenti/
-# Restano fuori le parti che parlano con fotocamera, Bluetooth, SMS e radio di Symbian: l'app se ne accorge e lo dice.
-(cd $B/sorgenti; rm -f Fotocamera.java Dente.java Sms.java RadioFm.java LuciNokia.java)
-sed -i -E 's/(new \w+\(\)\.|\b\w+\.)?getClass\(\)\.getResourceAsStream\(/javax.microedition.sistema.Risorse.apri(/g' $B/sorgenti/*.java
+sistema/prepara-java.sh "$B/sorgenti"
 # In C non si possono cercare le classi per nome.
 sed -i -E 's/Class\.forName\(([^)]*)\)\.newInstance\(\)/Moduli.nuovo(\1)/g;s/Class\.forName\(/Moduli.cerca(/g' $B/sorgenti/*.java
 # La tastiera di Symbian non c'e': il tasto «Nokia» sparisce e lascia posto allo spazio.

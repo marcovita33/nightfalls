@@ -1,5 +1,5 @@
 """Mette il programma comune delle app create sul telefono in un solo file, che Fabbrica.java copia in ogni JAR nuovo.
-Uso: python3 tools/mini.py cartella-classi cartella-risorse uscita"""
+Uso: python3 tools/jar/mini.py cartella-classi cartella-risorse uscita"""
 import sys,os,struct,zlib
 classi,res,out=sys.argv[1:4]
 v=[]
