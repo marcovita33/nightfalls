@@ -1,0 +1,15 @@
+# Primo gruppo per le schede di quando si resta soli. Prima misura: 21 giuste, 16 proposte, 8 dubbi a vuoto, 4 sbagliate su 49. Poi ha guidato domande6.txt, quindi non e' piu' una misura.
+assistere: mia madre ha la polmonite e la curo io, che faccio|come giro uno che non si alza dal letto|adulto con 39 e mezzo da tre giorni|mi devo prendere cura del nonno infermo|come capisco se il malato sta peggiorando
+ferita-infetta: dal taglio esce roba gialla che puzza|ho una striscia rossa che parte dalla ferita e sale sul braccio|ho un bubbone dolorante sulla coscia|il piede è nero e puzza di marcio|la mandibola è bloccata dopo un taglio
+trasportare: dobbiamo portarlo a piedi fino al paese, non cammina|con cosa costruisco una lettiga|come sollevo uno che si è fatto male alla schiena/fratture
+pancia-torace: gli escono le budella|ha un buco nel petto e fischia quando respira|l'hanno accoltellato all'addome|colpo di pistola allo stomaco
+lussazione: il braccio è uscito dalla sua sede|come rimetto a posto una spalla|ho la spalla penzoloni e non la muovo/fratture
+acqua-lunga: come faccio con l'acqua per un mese|come conservo tanta acqua in casa/quanta-acqua|l'acquedotto è fermo da una settimana/trovare-acqua
+cibo-lungo: ci resta da mangiare per tre giorni|quanto posso stare mangiando poco|questa scatoletta è gonfia|la dispensa è quasi vuota
+bagno-lungo: dove facciamo i bisogni se lo scarico è morto/igiene|dove butto le feci/igiene|quanto deve essere lontana la fossa dal pozzo
+luce-lunga: come illumino casa la sera senza elettricità|le batterie della torcia sono finite|come ricarico il telefono senza corrente per giorni/energia/batteria
+comunicare: come mi metto d'accordo coi parenti se i cellulari non vanno|come sento le notizie senza internet/radio-fm|che canale usano i camionisti/pmr
+sicurezza: c'è gente che ruba nelle case|qualcuno prova a entrare di notte|ho paura che ci portino via le scorte|come ci organizziamo coi vicini
+morto: il nonno è spirato stanotte, che facciamo del corpo|come capisco se è veramente deceduto/rcp|quanto profonda va fatta la tomba
+senza-soccorsi: qui non viene più nessuno ad aiutarci|da dove comincio con un ferito se non c'è nessun dottore|conviene restare o andare a cercare un medico
+rcp: è morto forse, non respira|non ha polso|non respira ed è freddo/freddo/morto

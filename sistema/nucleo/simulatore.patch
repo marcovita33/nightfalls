@@ -1,0 +1,62 @@
+--- a/arch/arm/mach-versatile/Kconfig
++++ b/arch/arm/mach-versatile/Kconfig
+@@ -1,13 +1,14 @@
+ # SPDX-License-Identifier: GPL-2.0
+ config ARCH_VERSATILE
+ 	bool "ARM Ltd. Versatile family"
+-	depends on ARCH_MULTI_V5
++	depends on ARCH_MULTI_V5 || ARCH_MULTI_V6
+ 	depends on CPU_LITTLE_ENDIAN
+ 	select ARM_AMBA
+ 	select ARM_TIMER_SP804
+ 	select ARM_VIC
+ 	select CLKSRC_VERSATILE
+-	select CPU_ARM926T
++	select CPU_ARM926T if ARCH_MULTI_V5
++	select CPU_V6 if ARCH_MULTI_V6
+ 	select CLK_ICST
+ 	select MFD_SYSCON
+ 	select PLAT_VERSATILE
+--- a/arch/arm/mach-versatile/versatile.c
++++ b/arch/arm/mach-versatile/versatile.c
+@@ -63,7 +63,8 @@
+ 	else
+ 		mask = 2;
+ 
+-	return readl(versatile_sys_base + VERSATILE_SYS_MCI_OFFSET) & mask;
++	/* QEMU non collega il sensore della scheda al registro SYS_MCI: vale sempre 0. */
++	return mask;
+ }
+ 
+ static struct mmci_platform_data mmc0_plat_data = {
+--- a/arch/arm/boot/dts/arm/versatile-pb.dts
++++ b/arch/arm/boot/dts/arm/versatile-pb.dts
+@@ -83,7 +83,7 @@
+ 				 * Overrides the interrupt assignment from
+ 				 * the Versatile AB board file.
+ 				 */
+-				interrupts-extended = <&sic 22 &sic 23>;
++				interrupts-extended = <&sic 22 &sic 1>; /* come in QEMU */
+ 			};
+ 			serial@9000 {
+ 				compatible = "arm,pl011", "arm,primecell";
+@@ -105,7 +105,7 @@
+ 				compatible = "arm,pl180", "arm,primecell";
+ 				reg = <0xb000 0x1000>;
+ 				interrupt-parent = <&sic>;
+-				interrupts = <1>, <2>;
++				interrupts = <23>, <2>; /* come in QEMU */
+ 				clocks = <&xtal24mhz>, <&pclk>;
+ 				clock-names = "mclk", "apb_pclk";
+ 			};
+--- a/drivers/tty/serial/serial_core.c
++++ b/drivers/tty/serial/serial_core.c
+@@ -2860,6 +2860,8 @@
+ 	normal->type		= TTY_DRIVER_TYPE_SERIAL;
+ 	normal->subtype		= SERIAL_TYPE_NORMAL;
+ 	normal->init_termios	= tty_std_termios;
++	/* Nightfalls OS: niente eco, dall'altra parte c'e' il ricevitore GPS. */
++	normal->init_termios.c_lflag = 0;
+ 	normal->init_termios.c_cflag = B9600 | CS8 | CREAD | HUPCL | CLOCAL;
+ 	normal->init_termios.c_ispeed = normal->init_termios.c_ospeed = 9600;
+ 	normal->driver_state    = drv;

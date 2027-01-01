@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg baseProfile="tiny" xmlns="http://www.w3.org/2000/svg" width="88" height="88" viewBox="0 0 88 88">
+<path fill="#b9ff00" d="M18 4 L70 4 L84 18 L84 70 L70 84 L18 84 L4 70 L4 18 Z"/>
+<path fill="#000000" d="M23 17 L41 17 L41 35 L35 41 L17 41 L17 23 Z"/><path fill="#000000" d="M53 17 L71 17 L71 35 L65 41 L47 41 L47 23 Z"/><path fill="#000000" d="M23 47 L41 47 L41 65 L35 71 L17 71 L17 53 Z"/><path fill="#000000" d="M53 47 L71 47 L71 65 L65 71 L47 71 L47 53 Z"/>
+</svg>

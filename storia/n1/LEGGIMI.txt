@@ -1,0 +1,90 @@
+BLACKOUT N1    /    Nokia 5230    /    1.1.0
+
+INSTALLAZIONE
+
+Invia al Nokia solo Blackout-N1.jar. L’archivio, il modello e il lettore sono già nel file. Se usi il Bluetooth apri il messaggio in Messaggi > Ricevuti. Se hai copiato il JAR sulla scheda aprilo con Gestione file. Il manuale del 5230 descrive l’installazione a pagina 151.
+
+Verifica nome Blackout N1, versione 1.1.0. Il pacchetto è senza firma digitale. Il telefono può avvisarti dell’origine sconosciuta. Procedi solo se ne riconosci la provenienza. Non servono modifiche al firmware. Se l’installatore propone di sostituire una versione che vuoi tenere, annulla e conserva una copia delle note prima di procedere.
+
+Il nome distinto permette di provare N1 separatamente da Blackout. Le note e i segnalibri precedenti non passano in automatico. Puoi trasferire i testi con l’esportazione e l’importazione TXT. Nessun account o PC è richiesto per usare l’app dopo l’installazione.
+
+PRIMA PROVA
+
+1. Apri Blackout N1 e tocca Genera. Se appare il lettore usa Menu > Genera con N1. Scrivi «Il GPS non prende in casa» e conferma con Genera. Il comando potrebbe essere sotto Opzioni. Vedrai comparire il testo. Con Annulla puoi interrompere la generazione.
+
+2. Tocca Genera e scrivi «Quanto dista la Luna?». La dicitura arancione segnala il testo generato. Tocca Archivio per ripetere la domanda nell’archivio locale. Quando vedi Fonte puoi aprire il passaggio originale. Archivio cerca materiale pertinente anche se la domanda è fuori dai temi di N1. Ogni ricerca rimane indipendente dalla risposta generata.
+
+3. Scrivi «Messaggio ritardo 17 minuti» oppure «Racconto sulla radio». Variante ripete il calcolo e può dare un testo diverso. Modifica apre l’editor, dove puoi cambiare la bozza e salvarla come nota. L’app non invia SMS. Menu > Salva ultimo testo generato conserva l’ultimo risultato originale della sessione. Le bozze non salvate si perdono alla chiusura.
+
+4. Apri Menu > Stato di N1 dopo la prima risposta. Scorri le pagine per leggere il tempo impiegato, la velocità media e, quando disponibile, una stima della variazione di memoria. Questi valori dipendono dal dispositivo.
+
+COSA SA FARE LA RETE
+
+N1 è un piccolo Transformer addestrato da zero su 5.050 esempi sintetici in italiano. Usa parole e punteggiatura come token. Genera un token per volta. Per le domande sceglie la parola più probabile. Per racconti e bozze può scegliere tra più alternative. Il numero di minuti nella bozza viene conservato tramite un segnaposto. Prova frasi brevi, con un argomento alla volta. Il limite di ingresso del modello è 18 token dopo la preparazione della frase, con un massimo di 43 token generati.
+
+• Le domande coprono 21 gruppi di esempi. Fra questi ci sono GPS, ricezione in casa, satelliti, cartografia mancante, effetto di un blackout, radio, batteria, Symbian, memoria, Bluetooth, importazione di testi, Luna e cielo.
+• Per i messaggi prova ritardo, arrivo a casa, poca batteria, mancanza di campo, incontro, rinvio, ringraziamento o richiesta di una telefonata. Per indicare un ritardo usa un solo numero intero da 2 a 999 seguito da «minuti».
+• Per i racconti scegli radio, spazio, mare, blackout o vecchio telefono.
+
+La rete ha un vocabolario piccolo e ricombina spesso frasi apprese. Può fraintendere anche una parola familiare. Non sostiene una conversazione generale, non ricorda i turni precedenti e non si riaddestra sulle note. Evita di basare decisioni importanti sulle risposte generate.
+
+CHIEDI E LE FONTI
+
+Chiedi interroga le schede e i documenti locali, esegue calcoli, gestisce la memoria personale e può chiedere una posizione. Scrivendo «ia» e uno spazio prima della domanda passi a N1. I comandi per salvare note o richiedere la posizione vanno scritti in Chiedi. Durante la generazione la rete vede solo la richiesta che hai digitato. Non legge la posizione o i file personali.
+
+PROVE CON CHIEDI
+
+• Scrivi «Quanti satelliti servono per il GPS?» e tocca Fonte per aprire la guida.
+• Scrivi «Ricorda che le chiavi della moto sono nel cassetto blu». Poi chiedi «Dove ho messo le chiavi della moto?».
+• Prova «Chi era Einstein?», «Capitale del Giappone», «Simbolo chimico del ferro» e «Quanto dista la Luna?».
+• Prova «12 km in m», «15% di 220», «radice di 81» oppure «(9+3)*4». Usa numeri senza separatore delle migliaia. I risultati numerici sono arrotondati.
+
+LEGGI E INTERROGA UN DOCUMENTO
+
+Indice apre le guide e i testi che hai aggiunto. Per sfogliare usa le frecce o scorri con il dito. Aa cambia la dimensione del testo. Il segnalibro salva la sezione, che ritrovi sotto Salvati.
+
+Cerca trova sezioni che contengono le parole inserite. Chiedi seleziona un estratto utile, consulta le schede o esegue un calcolo. Se vuoi consultare solo i tuoi testi e le guide scrivi «Nei testi» prima della domanda. La ricerca nelle guide ignora maiuscole e accenti italiani.
+
+Per provare l’importazione copia Esempio.txt in una cartella visibile al Nokia. Apri Indice > + File o Menu > Importa TXT, MD o CSV. Scegli la memoria, la cartella e il file. Se necessario, consenti la lettura. I file sono copiati nella memoria privata dell’app. Prova a chiedere «Nei testi dove sta la bussola rossa?».
+
+Sono ammessi TXT, Markdown e CSV in UTF-8. Il lettore mostra il testo semplice. PDF, DOCX, fotografie e scansioni vanno prima convertiti. Per aiutare la ricerca usa un paragrafo per ogni informazione e scrivi i nomi degli oggetti per esteso.
+
+Questa versione ammette 160 KiB per singolo file in ingresso e 480 KiB complessivi per i testi personali e le note, inclusi i titoli. Sono limiti del programma. Considera anche lo spazio disponibile e il limite di 100 documenti comprese le 9 guide. Un archivio molto pieno può rallentare la risposta.
+
+ESPORTA E CONSERVA
+
+Apri un testo o una nota e scegli Menu > Esporta testo in TXT. Entra nella cartella di destinazione e scegli «Salva qui in TXT». Il nome inizia con Blackout- e un numero. L’esportazione crea un file UTF-8 leggibile anche altrove. È un testo in chiaro, comprese eventuali coordinate. Non esportare dati che non vuoi lasciare accessibili sulla scheda.
+
+Puoi rimuovere una copia locale dal menu dopo aver aperto il testo. Conserva gli originali ed esporta le note che ti servono prima di cancellarle, disinstallare l’app o sostituirla. L’esportazione trasferisce il testo. Segnalibri, stato di lettura e struttura interna dei punti GPS restano nell’app. Nessuna sincronizzazione automatica.
+
+POSIZIONE SU RICHIESTA
+
+Se vuoi usare esclusivamente il ricevitore integrato, scegli solo GPS integrato tra i metodi di ricerca della posizione di Symbian. Prova all’aperto con cielo libero. Il programma richiede una posizione senza costi di rete tramite l’API del telefono. Symbian decide se concedere l’accesso e quale metodo usare.
+
+• «Dove sono?» richiede una lettura, con attesa fino a 120 secondi per il rilevamento. Puoi toccare Annulla.
+• «Salva qui bici» chiede una posizione e salva una nota locale. Un avviso segnala una precisione stimata ignota o peggiore di 50 metri.
+• «Distanza da bici» richiede un’altra lettura e mostra la distanza in linea d’aria dall’ultimo punto salvato con quel nome. Evita il punto interrogativo nel nome. Per vedere i dati salvati, tocca Fonte.
+
+Il modulo non contiene cartografia e non suggerisce un itinerario. Una lettura può essere imprecisa anche quando viene mostrato un numero. Non usarla come unica guida in un’emergenza. Se Symbian nega i permessi di posizione o di accesso ai file, le guide e il calcolo locale restano utilizzabili.
+
+Le conoscenze statiche possono contenere errori o essere superate. Una voce indicata come collegata offre una definizione generica. Verifica il testo originale quando il dettaglio conta.
+
+CONTENUTO E FONTI
+
+9 guide originali, 32 sezioni. Riferimenti bibliografici in fondo alle sezioni.
+29.276 voci distinte selezionate dai dati strutturati di Wikidata, CC0. L’identificatore Q della voce permette di rintracciarla su www.wikidata.org/wiki/ seguito dal codice. Schede geografiche per 195 paesi e territori dalla proprietà P36. Possono esserci più sedi o distinzioni amministrative.
+118 elementi. Numero atomico e simbolo dalla tavola periodica PubChem. Le spiegazioni sono state redatte per il lettore.
+
+Nokia, Manuale d’uso del Nokia 5230, edizione italiana 2010
+https://images-eu.ssl-images-amazon.com/images/G/29/cutulle/Nokia_5230_UG_it._V170425980_.pdf
+https://www.wikidata.org/wiki/Wikidata:Licensing
+https://www.wikidata.org/wiki/Property:P36
+https://pubchem.ncbi.nlm.nih.gov/periodic-table
+https://www.gps.gov/gps
+https://science.nasa.gov/moon/facts/
+https://spaceplace.nasa.gov/blue-sky/en/
+https://www.gsmchoice.com/it/catalogo/nokia/5230/
+
+VERIFICHE
+
+Il JAR è stato compilato per CLDC 1.1 e MIDP 2.0. Ha superato l’avvio dal pacchetto in MicroEmulator a 360 × 640 e i controlli su generazione, consultazione dei testi, note, memoria, calcolo, importazione ed esportazione. In 22 prove il decodificatore a 8 bit ha prodotto le stesse sequenze del modello originale, senza valutare la correttezza delle risposte. Il GPS è stato simulato. Installazione, velocità, disponibilità della memoria e accesso a file e GPS sul Nokia fisico sono da verificare.

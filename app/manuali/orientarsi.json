@@ -1,0 +1,232 @@
+{
+ "id": "orientarsi",
+ "titolo": "Orientarsi",
+ "icona": "map",
+ "schede": [
+  {
+   "id": "perso",
+   "titolo": "Ti sei perso",
+   "parole": [
+    "perso",
+    "smarrito",
+    "montagna",
+    "bosco",
+    "notte",
+    "soccorso alpino",
+    "mi sono perso",
+    "strada"
+   ],
+   "fonte": "Geopop con il Soccorso Alpino: emergenza in montagna",
+   "url": "https://www.geopop.it/emergenza-in-montagna-quale-numero-chiamare-e-come-comunicare-con-lelisoccorso/",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Prima di tutto",
+     "Fermati, bevi, respira. Apri GPS e guarda la posizione. Salva subito il punto in cui sei."
+    ],
+    [
+     "Decidi",
+     "Se conosci la strada percorsa, torna indietro fino all'ultimo punto certo. Se è buio, fa freddo o sei ferito, resta dove sei: chi ti cerca ti trova prima."
+    ],
+    [
+     "Chiama",
+     "Se il telefono prende, chiama qualcuno che possa raggiungerti e leggi le coordinate dallo schermo GPS. Un messaggio passa anche dove la voce non passa."
+    ],
+    [
+     "Fatti trovare",
+     "Un segnale ogni 10 secondi, 6 in un minuto, poi 1 minuto di pausa, e ripeti. Con fischio, luce o voce. Chi risponde fa un segnale ogni 20 secondi."
+    ],
+    [
+     "Per l'elicottero",
+     "Due braccia alzate a Y: sì, serve aiuto. Un braccio alzato e uno abbassato a N: no. Tieni il vento alle spalle."
+    ]
+   ],
+   "da_verificare": [
+    "Prima di tutto",
+    "Decidi"
+   ]
+  },
+  {
+   "id": "stelle",
+   "titolo": "Nord con sole e stelle",
+   "parole": [
+    "nord",
+    "stella polare",
+    "sole",
+    "bussola",
+    "direzione",
+    "orologio",
+    "sud",
+    "est",
+    "ovest",
+    "orientamento"
+   ],
+   "fonte": "US Army, esercizio di orientamento; orari calcolati per l'Italia",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Sole",
+     "Sorge circa a est, a mezzogiorno solare è a sud, tramonta circa a ovest. In Italia il mezzogiorno solare cade fra le 11:30 e le 12:45 secondo il posto e la stagione, un'ora dopo con l'ora legale. In Strumenti > Sole e Luna hai la direzione calcolata."
+    ],
+    [
+     "Orologio a lancette",
+     "Punta la lancetta delle ore verso il sole. Il sud è a metà fra la lancetta e le 12. Con l'ora legale usa l'1 al posto delle 12."
+    ],
+    [
+     "Bastone",
+     "Pianta un bastone dritto in piano e segna la punta dell'ombra. Dopo 10 o 15 minuti segnala di nuovo. Il primo segno è a ovest, il secondo a est."
+    ],
+    [
+     "Stella Polare",
+     "Trova il Grande Carro. Prendi le due stelle del bordo opposto al timone e prolunga 5 volte la loro distanza: arrivi alla Polare. Guardandola hai il nord davanti, l'est a destra e l'ovest a sinistra."
+    ]
+   ],
+   "figure": {
+    "Orologio a lancette": "orologio",
+    "Bastone": "bastone",
+    "Stella Polare": "polare"
+   }
+  },
+  {
+   "id": "coordinate",
+   "titolo": "Leggere le coordinate",
+   "parole": [
+    "latitudine",
+    "longitudine",
+    "gradi",
+    "coordinate",
+    "decimali",
+    "utm",
+    "posizione",
+    "minuti"
+   ],
+   "fonte": "Wikipedia, gradi decimali",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Cosa sono",
+     "La latitudine dice quanto sei a nord, la longitudine quanto a est. In Italia circa 36-47 N e 7-18 E."
+    ],
+    [
+     "Formati",
+     "Decimali: 41,89021 N.\nGradi, minuti, secondi: 41° 53' 25\" N.\nPer passare ai decimali: gradi + minuti/60 + secondi/3600."
+    ],
+    [
+     "Quanto vale una cifra",
+     "La terza cifra dopo la virgola vale circa 100 metri, la quarta 10 metri, la quinta 1 metro. A chi ti cerca dai almeno quattro cifre."
+    ]
+   ]
+  },
+  {
+   "id": "distanze",
+   "titolo": "Stimare distanze e tempi",
+   "parole": [
+    "distanza",
+    "passi",
+    "quanto manca",
+    "camminare",
+    "velocità",
+    "altezza",
+    "tempo",
+    "tramonto"
+   ],
+   "fonte": "Modello dei tempi del CAI, riportato da Geopop; US Army; NASA; Backpacker",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "A piedi",
+     "Su sentiero in piano circa 4 km all'ora. In salita ripida circa 350 metri di dislivello all'ora. La discesa ripida non è veloce: circa mezz'ora per 1 km con 300 metri di dislivello."
+    ],
+    [
+     "Contare i passi",
+     "Conta i passi su 100 metri noti e scrivi il tuo numero in Memoria. Su terreno difficile ne servono circa un terzo in più, e di più ancora di notte o con lo zaino."
+    ],
+    [
+     "Quanta luce resta",
+     "Braccio teso, mano orizzontale: ogni dito fra il sole e l'orizzonte vale circa 15 minuti. È una stima: da persona a persona va da 10 a 20. In valle il sole sparisce prima."
+    ],
+    [
+     "Con il pollice",
+     "Braccio teso, chiudi un occhio e copri il punto lontano con il pollice, poi cambia occhio: il pollice si sposta. Stima di quanti metri si è spostato laggiù. La distanza è circa 10 volte tanto."
+    ]
+   ]
+  },
+  {
+   "id": "mappa",
+   "titolo": "Usare la mappa di Nightfalls",
+   "parole": [
+    "mappa",
+    "mappe",
+    "strade",
+    "zoom",
+    "cartina",
+    "navigatore",
+    "installare mappe",
+    "microsd"
+   ],
+   "fonte": "Guida pratica Nightfalls",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Installare",
+     "Copia la cartella Nightfalls nella microSD, senza cambiare i nomi. L'app la trova da sola in E: o F:."
+    ],
+    [
+     "Muoversi",
+     "Trascina per spostarti, + e - per lo zoom. Tieni premuto un punto per salvarlo. Dove sono centra la mappa sul GPS."
+    ],
+    [
+     "Simboli",
+     "Goccia: fontanella o punto acqua. Croce: ospedale. F: farmacia. I dati vengono da OpenStreetMap e Overture Maps: possono avere errori o essere vecchi."
+    ],
+    [
+     "Se chiede sempre il permesso",
+     "Nel Nokia: Impostazioni > Gestione applicazioni > App. installate, seleziona Nightfalls, Opzioni > Impostazioni e scegli «Chiedi la prima volta» per i dati utente e per la posizione."
+    ]
+   ]
+  },
+  {
+   "id": "riparo",
+   "titolo": "Passare la notte fuori",
+   "parole": [
+    "riparo",
+    "dormire",
+    "bivacco",
+    "tenda",
+    "fuoco",
+    "accendere fuoco",
+    "sopravvivenza",
+    "notte fuori"
+   ],
+   "fonte": "Manuale di sopravvivenza multiservizio USA; Advnture; Smokey Bear, spegnere un fuoco",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Riparo",
+     "Cerca un posto asciutto, fuori dal vento, abbastanza piano per sdraiarti. Lontano da alberi morti, letti di torrenti e pendii da valanga. Fallo prima del buio."
+    ],
+    [
+     "Isolati da terra",
+     "Non sederti e non sdraiarti sulla terra nuda: uno strato spesso di rami, foglie o muschio secco. Se non c'è altro, siediti sullo zaino."
+    ],
+    [
+     "Vestiti",
+     "Tieni asciutto uno strato di ricambio. Copri testa e mani. State stretti gli uni agli altri, mangiate e bevete."
+    ],
+    [
+     "Fuoco",
+     "Solo dove è permesso e senza vento, sul terreno pulito. Per spegnerlo: tanta acqua finché non sfrigola più, mescola la brace, ancora acqua. Passa il dorso della mano sopra la cenere: se è calda non andartene."
+    ]
+   ],
+   "figure": {
+    "Riparo": "riparo",
+    "Isolati da terra": "strato"
+   }
+  }
+ ]
+}

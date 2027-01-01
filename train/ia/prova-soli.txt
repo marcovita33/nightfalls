@@ -1,0 +1,20 @@
+# scheda ## domanda di prima (o -) ## domanda. Deve aprire «Senza medico» di quella scheda; «no» = non deve aprirla. Casi da tenere giusti, non una misura.
+senza-soccorsi ## - ## il 112 non risponde
+senza-soccorsi ## - ## siamo soli da giorni
+senza-soccorsi ## - ## non ci sono medici
+senza-soccorsi ## - ## nn arriva nessuno
+senza-soccorsi ## - ## nessuno mi risponde
+senza-soccorsi ## - ## siamo isolati e non c'è rete
+emorragia ## perde sangue dalla gamba ## non arriva nessuno
+emorragia ## - ## perde molto sangue e il 112 non risponde
+ustioni ## ustione al braccio ## non c'è linea
+rcp ## mio figlio non respira ## e se l'ambulanza non arriva?
+fratture ## - ## si è rotto la gamba e siamo senza medico
+vipera ## morso di vipera ## non c'è nessun ospedale
+ferita-infetta ## la ferita fa pus ## non trovo un dottore
+ictus ## ha la bocca storta ## i soccorsi non arrivano
+no ## - ## papà non risponde, chiamo l'ambulanza?
+no ## - ## cos'è una rete neurale
+no ## - ## chi era cosimo de medici
+no ## - ## la rete wifi non funziona
+no ## chi era giuseppe garibaldi ## quando è morto?

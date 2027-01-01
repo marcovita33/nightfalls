@@ -1,0 +1,1280 @@
+[
+ {
+  "id": "subito",
+  "titolo": "Non so cosa fare",
+  "sotto": "Ti faccio le domande io",
+  "icona": "cross",
+  "scheda": "senza-soccorsi",
+  "fonte": "Italian Resuscitation Council, linee guida ERC 2025; Hesperian, Where There Is No Doctor",
+  "passi": [
+   {
+    "id": "posto",
+    "t": "Il posto è sicuro?",
+    "d": "Fuoco, gas, corrente, crolli, acqua, auto che passano. Se ti fai male tu, non aiuti nessuno.",
+    "p": [
+     [
+      "Sì",
+      "sangue"
+     ],
+     [
+      "No",
+      "sposta"
+     ]
+    ]
+   },
+   {
+    "id": "sposta",
+    "t": "Allontanatevi",
+    "d": "Solo se puoi farlo senza rischiare. Trascina la persona per i vestiti o per le caviglie, tenendo testa, collo e schiena in linea.",
+    "p": [
+     [
+      "Ora è sicuro",
+      "sangue"
+     ]
+    ]
+   },
+   {
+    "id": "sangue",
+    "t": "Esce molto sangue?",
+    "d": "Schizza, fa una pozza o inzuppa i vestiti.",
+    "p": [
+     [
+      "Sì",
+      "emorragia"
+     ],
+     [
+      "No",
+      "risponde"
+     ]
+    ]
+   },
+   {
+    "id": "risponde",
+    "t": "Ti risponde?",
+    "d": "Scuotila per le spalle e chiamala forte.",
+    "p": [
+     [
+      "Sì",
+      "sveglia"
+     ],
+     [
+      "No",
+      "respira"
+     ]
+    ]
+   },
+   {
+    "id": "respira",
+    "t": "Respira normalmente?",
+    "d": "Testa indietro, mento in alto. Guarda il torace e ascolta per 10 secondi. Un respiro raro e rumoroso non è normale.",
+    "s": 10,
+    "p": [
+     [
+      "Sì",
+      "fianco"
+     ],
+     [
+      "No, o non sono sicuro",
+      "rcp"
+     ]
+    ]
+   },
+   {
+    "id": "sveglia",
+    "t": "Che cosa ha?",
+    "d": "",
+    "p": [
+     [
+      "Ha qualcosa in gola",
+      "soffocamento"
+     ],
+     [
+      "Si è bruciata",
+      "ustioni"
+     ],
+     [
+      "È gelata, trema",
+      "freddo"
+     ],
+     [
+      "Altro: tutte le schede",
+      "manuali"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rcp",
+  "titolo": "Non respira",
+  "sotto": "Massaggio cardiaco con il ritmo",
+  "icona": "cross",
+  "scheda": "rcp",
+  "fonte": "Italian Resuscitation Council e Resuscitation Council UK, linee guida 2025; NOLS, zone remote",
+  "passi": [
+   {
+    "id": "chi",
+    "t": "Chi è?",
+    "d": "Sdraiata sulla schiena, su un piano duro. Se siete in due, uno cerca un defibrillatore.",
+    "p": [
+     [
+      "Un adulto",
+      "premi"
+     ],
+     [
+      "Un bambino, o è annegata",
+      "soffi"
+     ]
+    ]
+   },
+   {
+    "id": "premi",
+    "t": "Premi al centro del petto",
+    "d": "Metà bassa dello sterno, braccia tese, 5-6 cm. Lascia risalire. Premi a ogni suono.",
+    "s": 120,
+    "r": "Cambio! Se siete in due, tocca all’altro.",
+    "b": 110,
+    "n": "Massaggio cardiaco",
+    "p": [
+     [
+      "Riprende a respirare",
+      "fianco"
+     ],
+     [
+      "Ho un defibrillatore",
+      "dae"
+     ],
+     [
+      "So fare i soffi",
+      "trenta"
+     ],
+     [
+      "Non ce la faccio più",
+      "stop"
+     ]
+    ]
+   },
+   {
+    "id": "soffi",
+    "t": "Prima 5 soffi",
+    "d": "Testa indietro, chiudi il naso, un secondo ogni soffio: il torace si deve alzare. A un neonato testa dritta, soffia su bocca e naso insieme.",
+    "n": "5 soffi iniziali",
+    "p": [
+     [
+      "Fatto: inizio a premere",
+      "trenta"
+     ]
+    ]
+   },
+   {
+    "id": "trenta",
+    "t": "30 spinte, poi 2 soffi",
+    "d": "Bambino: affonda un terzo del torace, al massimo 6 cm. Neonato: due pollici, mani intorno al torace.",
+    "s": 120,
+    "r": "Cambio! Se siete in due, tocca all’altro.",
+    "b": 110,
+    "n": "Massaggio con soffi",
+    "p": [
+     [
+      "Riprende a respirare",
+      "fianco"
+     ],
+     [
+      "Ho un defibrillatore",
+      "dae"
+     ],
+     [
+      "Non ce la faccio più",
+      "stop"
+     ]
+    ]
+   },
+   {
+    "id": "dae",
+    "t": "Accendi il defibrillatore",
+    "d": "Segui la voce. Elettrodi sul torace nudo e asciutto. Nessuno tocca la persona durante la scarica.",
+    "n": "Defibrillatore acceso",
+    "p": [
+     [
+      "Ricomincia a premere",
+      "premi"
+     ],
+     [
+      "Riprende a respirare",
+      "fianco"
+     ]
+    ]
+   },
+   {
+    "id": "stop",
+    "t": "Hai fatto tutto",
+    "d": "Senza defibrillatore e ospedale spesso non basta, anche facendo tutto bene. Non è colpa tua. Se è molto fredda o è annegata in acqua gelida, continuate finché potete.",
+    "n": "Massaggio interrotto",
+    "p": [
+     [
+      "Riprendo a premere",
+      "premi"
+     ],
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "emorragia",
+  "titolo": "Perde molto sangue",
+  "sotto": "Premere, riempire, laccio",
+  "icona": "cross",
+  "scheda": "emorragia",
+  "fonte": "Italian Resuscitation Council, linee guida ERC 2025; TCCC; HealthLink BC; UK Defence, Tourniquet Use",
+  "passi": [
+   {
+    "id": "premi",
+    "t": "Premi forte sulla ferita",
+    "d": "Panno pulito e tutto il tuo peso. Non sollevarlo per guardare. Se si inzuppa, un altro sopra.",
+    "s": 900,
+    "n": "Premo sulla ferita",
+    "p": [
+     [
+      "Si è fermato",
+      "fascia"
+     ],
+     [
+      "Continua a uscire",
+      "dove"
+     ],
+     [
+      "C’è un oggetto dentro",
+      "oggetto"
+     ]
+    ]
+   },
+   {
+    "id": "oggetto",
+    "t": "Non toglierlo",
+    "d": "Premi ai due lati dell’oggetto. Poi bloccalo con panni arrotolati, così non si muove.",
+    "p": [
+     [
+      "Si è fermato",
+      "caldo"
+     ],
+     [
+      "Continua a uscire",
+      "dove"
+     ]
+    ]
+   },
+   {
+    "id": "dove",
+    "t": "È un braccio o una gamba?",
+    "d": "Il laccio serve solo lì, se la vita è a rischio.",
+    "p": [
+     [
+      "Sì: metto un laccio",
+      "laccio"
+     ],
+     [
+      "No",
+      "riempi"
+     ]
+    ]
+   },
+   {
+    "id": "riempi",
+    "t": "Riempi la ferita",
+    "d": "Inguine, ascella, spalla: spingi garza o panno pulito in fondo, finché non ce ne sta più. Poi premi forte. Torace e pancia non si riempiono.",
+    "s": 900,
+    "n": "Ferita riempita",
+    "p": [
+     [
+      "Si è fermato",
+      "fascia"
+     ],
+     [
+      "È il torace o la pancia",
+      "scheda:pancia-torace"
+     ]
+    ]
+   },
+   {
+    "id": "laccio",
+    "t": "Metti il laccio",
+    "d": "5-7 cm sopra la ferita, mai su gomito o ginocchio. Fascia larga 5 cm, un nodo, un bastone, un altro nodo. Gira finché il sangue si ferma, poi blocca il bastone.",
+    "p": [
+     [
+      "Si è fermato",
+      "ora"
+     ],
+     [
+      "Esce ancora",
+      "ancora"
+     ]
+    ],
+    "f": "laccio"
+   },
+   {
+    "id": "ancora",
+    "t": "Stringi di più",
+    "d": "Fa molto male: è normale. Se non basta, metti un secondo laccio subito sopra il primo.",
+    "p": [
+     [
+      "Si è fermato",
+      "ora"
+     ]
+    ]
+   },
+   {
+    "id": "ora",
+    "t": "Scrivi l’ora sulla pelle",
+    "d": "L’ho segnata nel diario e ti avviso fra 1 ora e 40. Non allentarlo ogni tanto: fa perdere altro sangue.",
+    "n": "LACCIO MESSO",
+    "a": [
+     100,
+     "Laccio: fra 20 minuti sono 2 ore. Apri Guidami, Ho messo un laccio."
+    ],
+    "p": [
+     [
+      "Continua",
+      "caldo"
+     ]
+    ]
+   },
+   {
+    "id": "fascia",
+    "t": "Fascia stretto",
+    "d": "Sopra il panno, senza toglierlo. Le dita devono restare calde e rosa: se no, allenta un poco.",
+    "n": "Sangue fermato, fasciata",
+    "p": [
+     [
+      "Continua",
+      "caldo"
+     ],
+     [
+      "Ricomincia a uscire",
+      "premi"
+     ]
+    ]
+   },
+   {
+    "id": "caldo",
+    "t": "Sdraiata e al caldo",
+    "d": "Coperta sopra e sotto. Piccoli sorsi se è sveglia. Guarda respiro e fasciatura ogni 15 minuti.",
+    "s": 900,
+    "r": "Controlla respiro, colore e fasciatura.",
+    "p": [
+     [
+      "È pallida, fredda, confusa",
+      "shock"
+     ],
+     [
+      "Ricomincia a uscire",
+      "premi"
+     ],
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   },
+   {
+    "id": "shock",
+    "t": "È shock",
+    "d": "Piedi più in alto, vestiti slacciati, ben coperta. Se non risponde ma respira, sul fianco. Se un ospedale funziona, anche lontano, parti subito.",
+    "n": "Segni di shock",
+    "p": [
+     [
+      "Non risponde più",
+      "subito#respira"
+     ],
+     [
+      "Portami a un ospedale",
+      "porta:H"
+     ],
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "laccio",
+  "titolo": "Ho messo un laccio",
+  "sotto": "Dopo quanto e come toglierlo",
+  "icona": "tempo",
+  "scheda": "emorragia",
+  "fonte": "Linee guida TCCC sul laccio in assenza di evacuazione",
+  "passi": [
+   {
+    "id": "quanto",
+    "t": "Da quanto tempo?",
+    "d": "Guarda l’ora scritta sulla pelle o nel diario.",
+    "p": [
+     [
+      "Meno di 2 ore",
+      "stato"
+     ],
+     [
+      "Fra 2 e 6 ore",
+      "dubbio"
+     ],
+     [
+      "Più di 6 ore",
+      "lascia"
+     ]
+    ]
+   },
+   {
+    "id": "dubbio",
+    "t": "È rischioso",
+    "d": "Fra 2 e 6 ore si può provare solo se nessun medico è raggiungibile e la persona sta bene.",
+    "p": [
+     [
+      "Provo",
+      "stato"
+     ],
+     [
+      "Lo lascio",
+      "lascia"
+     ]
+    ]
+   },
+   {
+    "id": "stato",
+    "t": "Come sta?",
+    "d": "Non provare se è pallida, fredda e confusa, o se la parte è staccata.",
+    "p": [
+     [
+      "È sveglia e rosa",
+      "riempi"
+     ],
+     [
+      "Sta male",
+      "lascia"
+     ]
+    ]
+   },
+   {
+    "id": "riempi",
+    "t": "Riempi la ferita",
+    "d": "Garza o panno pulito in fondo, premi forte, poi fascia stretto sopra.",
+    "p": [
+     [
+      "Fatto",
+      "allenta"
+     ]
+    ]
+   },
+   {
+    "id": "allenta",
+    "t": "Allenta piano",
+    "d": "Non toglierlo: lascialo intorno, lento. Guarda la fasciatura per qualche minuto.",
+    "n": "Laccio allentato",
+    "p": [
+     [
+      "Non sanguina",
+      "bene"
+     ],
+     [
+      "Sanguina",
+      "stringi"
+     ]
+    ]
+   },
+   {
+    "id": "stringi",
+    "t": "Stringilo di nuovo",
+    "d": "Scrivi la nuova ora. Non riprovare di continuo: ogni volta perde altro sangue.",
+    "n": "LACCIO STRETTO DI NUOVO",
+    "p": [
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   },
+   {
+    "id": "bene",
+    "t": "Tienilo pronto",
+    "d": "Lascia il laccio lento al suo posto. Ricontrolla ogni 15 minuti.",
+    "s": 900,
+    "r": "Controlla la fasciatura.",
+    "p": [
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   },
+   {
+    "id": "lascia",
+    "t": "Lascialo stretto",
+    "d": "Dopo 6 ore scioglierlo può uccidere, anche se l’arto può andare perso. Tieni la persona al caldo e portala da un medico, se ne esiste uno.",
+    "p": [
+     [
+      "Portami a un ospedale",
+      "porta:H"
+     ],
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "soffocamento",
+  "titolo": "Sta soffocando",
+  "sotto": "Colpi, compressioni, neonati",
+  "icona": "cross",
+  "scheda": "soffocamento",
+  "fonte": "Italian Resuscitation Council, linee guida ERC 2025",
+  "passi": [
+   {
+    "id": "tosse",
+    "t": "Riesce a tossire?",
+    "d": "O a parlare, o a piangere.",
+    "p": [
+     [
+      "Sì",
+      "tossisci"
+     ],
+     [
+      "No",
+      "eta"
+     ]
+    ]
+   },
+   {
+    "id": "tossisci",
+    "t": "Falla tossire",
+    "d": "Incoraggiala. Niente colpi sulla schiena finché tossisce.",
+    "p": [
+     [
+      "Si è liberata",
+      "dopo"
+     ],
+     [
+      "Non tossisce più",
+      "eta"
+     ]
+    ]
+   },
+   {
+    "id": "eta",
+    "t": "Quanti anni ha?",
+    "d": "",
+    "p": [
+     [
+      "Più di 1 anno",
+      "colpi"
+     ],
+     [
+      "Meno di 1 anno",
+      "neonato"
+     ]
+    ]
+   },
+   {
+    "id": "colpi",
+    "t": "5 colpi sulla schiena",
+    "d": "Piegala in avanti. Colpi decisi fra le scapole, con il palmo.",
+    "n": "Colpi alla schiena",
+    "p": [
+     [
+      "Si è liberata",
+      "dopo"
+     ],
+     [
+      "Non basta",
+      "pancia"
+     ],
+     [
+      "Perde coscienza",
+      "cade"
+     ]
+    ],
+    "f": "soffocamento"
+   },
+   {
+    "id": "pancia",
+    "t": "5 strette alla pancia",
+    "d": "Da dietro: pugno fra ombelico e sterno, l’altra mano sopra. Tira verso di te e verso l’alto.",
+    "n": "Compressioni alla pancia",
+    "p": [
+     [
+      "Si è liberata",
+      "dopo"
+     ],
+     [
+      "Non basta",
+      "colpi"
+     ],
+     [
+      "Perde coscienza",
+      "cade"
+     ]
+    ],
+    "f": "soffocamento"
+   },
+   {
+    "id": "neonato",
+    "t": "5 colpi sulla schiena",
+    "d": "A pancia in giù sull’avambraccio, testa più bassa del torace. Colpi fra le scapole.",
+    "n": "Colpi alla schiena",
+    "p": [
+     [
+      "Si è liberato",
+      "dopo"
+     ],
+     [
+      "Non basta",
+      "petto"
+     ],
+     [
+      "Perde coscienza",
+      "rcp#soffi"
+     ]
+    ],
+    "f": "neonato"
+   },
+   {
+    "id": "petto",
+    "t": "5 spinte sul petto",
+    "d": "Supino sulle tue ginocchia. Due pollici al centro del torace. Mai sulla pancia.",
+    "n": "Spinte sul petto",
+    "p": [
+     [
+      "Si è liberato",
+      "dopo"
+     ],
+     [
+      "Non basta",
+      "neonato"
+     ],
+     [
+      "Perde coscienza",
+      "rcp#soffi"
+     ]
+    ],
+    "f": "neonato"
+   },
+   {
+    "id": "cade",
+    "t": "A terra, massaggio",
+    "d": "Appoggiala sulla schiena. Prima dei soffi guarda in bocca: togli l’oggetto solo se lo vedi.",
+    "n": "Ha perso coscienza",
+    "p": [
+     [
+      "Inizio a premere",
+      "rcp#premi"
+     ]
+    ]
+   },
+   {
+    "id": "dopo",
+    "t": "Tienila d’occhio",
+    "d": "Per qualche giorno: dolore forte alla pancia, vomito con sangue, tosse che non passa o febbre sono segnali gravi.",
+    "n": "Si è liberata",
+    "p": [
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ustioni",
+  "titolo": "Si è bruciata",
+  "sotto": "20 minuti di acqua, poi coprire",
+  "icona": "cross",
+  "scheda": "ustioni",
+  "fonte": "NHS, ustioni; Medici Senza Frontiere; Hesperian, Where There Is No Doctor",
+  "passi": [
+   {
+    "id": "causa",
+    "t": "Che cosa l’ha bruciata?",
+    "d": "Prima allontanala. Se è la corrente, staccala prima di toccarla.",
+    "p": [
+     [
+      "Fuoco o acqua bollente",
+      "acqua"
+     ],
+     [
+      "Una sostanza chimica",
+      "chimica"
+     ],
+     [
+      "La corrente",
+      "corrente"
+     ]
+    ]
+   },
+   {
+    "id": "corrente",
+    "t": "Respira e risponde?",
+    "d": "La corrente può fermare il cuore anche se la pelle sembra a posto.",
+    "p": [
+     [
+      "Sì",
+      "acqua"
+     ],
+     [
+      "No",
+      "subito#respira"
+     ]
+    ]
+   },
+   {
+    "id": "chimica",
+    "t": "Sciacqua per un’ora",
+    "d": "Prima spazzola via la polvere asciutta e togli i vestiti contaminati. Poi molta acqua che scorre.",
+    "s": 3600,
+    "n": "Lavaggio ustione chimica",
+    "p": [
+     [
+      "Fatto",
+      "grave"
+     ]
+    ]
+   },
+   {
+    "id": "acqua",
+    "t": "Acqua fresca, 20 minuti",
+    "d": "Che scorre, non ghiacciata. Togli anelli, orologio e vestiti, ma non quello che è attaccato. Il resto del corpo al caldo.",
+    "s": 1200,
+    "n": "Raffreddamento ustione",
+    "p": [
+     [
+      "Fatto",
+      "grave"
+     ],
+     [
+      "Ha voce roca o tosse",
+      "gola"
+     ]
+    ]
+   },
+   {
+    "id": "gola",
+    "t": "La gola può chiudersi",
+    "d": "Ha respirato fumo o calore. Tienila seduta e guarda il respiro. Se un ospedale funziona, parti adesso.",
+    "n": "Fumo respirato",
+    "p": [
+     [
+      "Portami a un ospedale",
+      "porta:H"
+     ],
+     [
+      "Continuo",
+      "grave"
+     ]
+    ]
+   },
+   {
+    "id": "grave",
+    "t": "È grave?",
+    "d": "Più grande di due palmi, bianca o nera, su viso, mani, genitali o articolazioni, oppure è un bambino piccolo.",
+    "p": [
+     [
+      "Sì",
+      "bere"
+     ],
+     [
+      "No",
+      "copri"
+     ]
+    ]
+   },
+   {
+    "id": "bere",
+    "t": "Falla bere",
+    "d": "Fino a 4 litri al giorno. In 1 litro d’acqua: mezzo cucchiaino di sale, mezzo di bicarbonato, 2-3 cucchiai di zucchero. A piccoli sorsi, se è sveglia.",
+    "n": "Ustione grave",
+    "p": [
+     [
+      "Continua",
+      "copri"
+     ]
+    ]
+   },
+   {
+    "id": "copri",
+    "t": "Copri senza stringere",
+    "d": "Pellicola da cucina appoggiata, oppure garza pulita. Niente creme, olio o burro. Non bucare le bolle.",
+    "n": "Ustione coperta",
+    "p": [
+     [
+      "Come la curo nei giorni",
+      "scheda:ustioni"
+     ],
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "freddo",
+  "titolo": "È gelata",
+  "sotto": "Ipotermia e dita congelate",
+  "icona": "cross",
+  "scheda": "freddo",
+  "fonte": "Italian Resuscitation Council, linee guida ERC 2025; Wilderness Medical Society; NHS",
+  "passi": [
+   {
+    "id": "dove",
+    "t": "Al riparo dal vento",
+    "d": "Qualcosa sotto: cartone, foglie, zaino. Muovila con delicatezza e tienila sdraiata.",
+    "p": [
+     [
+      "Continua",
+      "sveglia"
+     ]
+    ]
+   },
+   {
+    "id": "sveglia",
+    "t": "È sveglia?",
+    "d": "Se risponde a fatica o ha smesso di tremare è più grave.",
+    "p": [
+     [
+      "Sì, e trema",
+      "asciutta"
+     ],
+     [
+      "Sì, ma non trema",
+      "asciutta"
+     ],
+     [
+      "No",
+      "polso"
+     ]
+    ]
+   },
+   {
+    "id": "polso",
+    "t": "Respira? Ha polso?",
+    "d": "Cerca il polso sul collo per 1 minuto intero: con il freddo è lentissimo.",
+    "s": 60,
+    "p": [
+     [
+      "Sì",
+      "fianco"
+     ],
+     [
+      "No",
+      "rcp"
+     ]
+    ]
+   },
+   {
+    "id": "asciutta",
+    "t": "Via i vestiti bagnati",
+    "d": "Asciugala e coprila tutta, testa compresa. Fuori, un telo che ferma il vento.",
+    "p": [
+     [
+      "Continua",
+      "scalda"
+     ]
+    ]
+   },
+   {
+    "id": "scalda",
+    "t": "Scalda il centro",
+    "d": "Bottiglie calde avvolte in un panno su ascelle, petto e schiena. Non su mani e piedi. Niente bagno caldo.",
+    "s": 1200,
+    "r": "Guarda la pelle sotto le bottiglie: si ustiona facilmente.",
+    "n": "Riscaldamento",
+    "p": [
+     [
+      "Continua",
+      "bevi"
+     ]
+    ]
+   },
+   {
+    "id": "bevi",
+    "t": "Bevande calde e dolci",
+    "d": "Solo se è sveglia e deglutisce bene. Poi cibo. Niente alcol. Riposo 30 minuti prima di alzarsi.",
+    "s": 1800,
+    "p": [
+     [
+      "Ha le dita bianche e dure",
+      "dita"
+     ],
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   },
+   {
+    "id": "dita",
+    "t": "Possono gelare di nuovo?",
+    "d": "Se sì, non scongelarle: farlo due volte è peggio.",
+    "p": [
+     [
+      "Sì: camminiamo",
+      "no"
+     ],
+     [
+      "No, siamo al caldo",
+      "tiepida"
+     ]
+    ]
+   },
+   {
+    "id": "no",
+    "t": "Prima un posto caldo",
+    "d": "Tienile coperte e asciutte. Non strofinare. Se sono i piedi, cammina il meno possibile.",
+    "p": [
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   },
+   {
+    "id": "tiepida",
+    "t": "Acqua tiepida, 30 minuti",
+    "d": "Mai bollente. Farà male. Niente fuoco, stufe o sfregamenti. Poi garza asciutta fra le dita.",
+    "s": 1800,
+    "n": "Dita in acqua tiepida",
+    "p": [
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fianco",
+  "titolo": "Svenuta ma respira",
+  "sotto": "Metterla sul fianco",
+  "icona": "cross",
+  "scheda": "laterale",
+  "fonte": "Italian Resuscitation Council, linee guida ERC 2025; Hesperian, Where There Is No Doctor",
+  "passi": [
+   {
+    "id": "trauma",
+    "t": "È caduta o ha preso un colpo?",
+    "d": "Se la schiena o il collo possono essere rotti, muoverla è un rischio.",
+    "p": [
+     [
+      "No",
+      "uno"
+     ],
+     [
+      "Sì",
+      "ferma"
+     ]
+    ]
+   },
+   {
+    "id": "ferma",
+    "t": "Non muoverla",
+    "d": "Tieni ferma la testa in linea con il corpo. Girala tutta insieme, in più persone, solo se vomita o respira male.",
+    "p": [
+     [
+      "Respira ancora",
+      "guarda"
+     ],
+     [
+      "Non respira più",
+      "rcp#premi"
+     ]
+    ]
+   },
+   {
+    "id": "uno",
+    "t": "Braccio ad angolo retto",
+    "d": "Quello vicino a te, con il palmo in su.",
+    "f": "fianco1",
+    "p": [
+     [
+      "Continua",
+      "due"
+     ]
+    ]
+   },
+   {
+    "id": "due",
+    "t": "L’altra mano alla guancia",
+    "d": "Dorso della mano contro la guancia vicina a te. Tienila lì.",
+    "f": "fianco2",
+    "p": [
+     [
+      "Continua",
+      "tre"
+     ]
+    ]
+   },
+   {
+    "id": "tre",
+    "t": "Piega il ginocchio lontano",
+    "d": "E tiralo verso di te: la persona rotola sul fianco.",
+    "f": "fianco3",
+    "p": [
+     [
+      "Continua",
+      "quattro"
+     ]
+    ]
+   },
+   {
+    "id": "quattro",
+    "t": "Testa indietro",
+    "d": "Bocca verso il basso, anca e ginocchio ad angolo retto. Coprila.",
+    "f": "fianco4",
+    "n": "Messa sul fianco",
+    "p": [
+     [
+      "Continua",
+      "guarda"
+     ]
+    ]
+   },
+   {
+    "id": "guarda",
+    "t": "Controlla il respiro",
+    "d": "Non lasciarla sola. Niente da bere finché non è sveglia. Cambia fianco ogni 2-3 ore.",
+    "s": 120,
+    "r": "Respira ancora?",
+    "p": [
+     [
+      "Si è svegliata",
+      "fine"
+     ],
+     [
+      "Non respira più",
+      "rcp#premi"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "potabile",
+  "titolo": "Acqua da bere",
+  "sotto": "Renderla sicura, con i tempi",
+  "icona": "acqua",
+  "scheda": "potabile",
+  "fonte": "CDC, acqua in emergenza; Ready.gov",
+  "passi": [
+   {
+    "id": "da",
+    "t": "Da dove viene?",
+    "d": "",
+    "p": [
+     [
+      "Rubinetto, pioggia, fiume",
+      "torbida"
+     ],
+     [
+      "Mare o acqua salata",
+      "sale"
+     ],
+     [
+      "Termosifone, auto, chimici",
+      "mai"
+     ]
+    ]
+   },
+   {
+    "id": "mai",
+    "t": "Non berla",
+    "d": "Può contenere antigelo, carburante o prodotti chimici. Bollire non basta. Cercane altra.",
+    "p": [
+     [
+      "Dov’è l’acqua vicina",
+      "porta:W"
+     ],
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   },
+   {
+    "id": "sale",
+    "t": "Il sale ti disidrata",
+    "d": "Bollire non lo toglie. Si può solo distillare, e rende poco.",
+    "p": [
+     [
+      "Come si distilla",
+      "scheda:potabile"
+     ],
+     [
+      "Dov’è l’acqua vicina",
+      "porta:W"
+     ]
+    ]
+   },
+   {
+    "id": "torbida",
+    "t": "È torbida?",
+    "d": "",
+    "p": [
+     [
+      "Sì",
+      "filtra"
+     ],
+     [
+      "No",
+      "modo"
+     ]
+    ]
+   },
+   {
+    "id": "filtra",
+    "t": "Filtrala",
+    "d": "Versala piano in un panno pulito piegato, oppure lasciala depositare.",
+    "p": [
+     [
+      "Continua",
+      "modo"
+     ]
+    ]
+   },
+   {
+    "id": "modo",
+    "t": "Che cosa hai?",
+    "d": "",
+    "p": [
+     [
+      "Fuoco o fornello",
+      "bolli"
+     ],
+     [
+      "Candeggina",
+      "etichetta"
+     ],
+     [
+      "Solo il sole",
+      "sole"
+     ]
+    ]
+   },
+   {
+    "id": "bolli",
+    "t": "Falla bollire forte",
+    "d": "Parti quando fa grosse bolle. 1 minuto. Sopra i 2.000 metri, 3 minuti.",
+    "s": 60,
+    "p": [
+     [
+      "Fatto",
+      "fredda"
+     ],
+     [
+      "Sono sopra i 2.000 metri",
+      "monte"
+     ]
+    ]
+   },
+   {
+    "id": "monte",
+    "t": "3 minuti",
+    "d": "In alto l’acqua bolle meno calda.",
+    "s": 180,
+    "p": [
+     [
+      "Fatto",
+      "fredda"
+     ]
+    ]
+   },
+   {
+    "id": "fredda",
+    "t": "Lasciala raffreddare",
+    "d": "Coperta, poi in contenitori puliti e chiusi. Ora è da bere.",
+    "p": [
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   },
+   {
+    "id": "etichetta",
+    "t": "Leggi l’etichetta",
+    "d": "Solo candeggina semplice, senza profumo né additivi. Quanto ipoclorito c’è?",
+    "p": [
+     [
+      "Dal 5 al 9%",
+      "forte"
+     ],
+     [
+      "Circa 1%",
+      "debole"
+     ],
+     [
+      "Non lo so o è profumata",
+      "modo"
+     ]
+    ]
+   },
+   {
+    "id": "forte",
+    "t": "2 gocce per litro",
+    "d": "4 gocce se è torbida o molto fredda. Mescola e aspetta 30 minuti.",
+    "s": 1800,
+    "p": [
+     [
+      "Fatto",
+      "fredda2"
+     ]
+    ]
+   },
+   {
+    "id": "debole",
+    "t": "10 gocce per litro",
+    "d": "20 gocce se è torbida o molto fredda. Mescola e aspetta 30 minuti.",
+    "s": 1800,
+    "p": [
+     [
+      "Fatto",
+      "fredda2"
+     ]
+    ]
+   },
+   {
+    "id": "fredda2",
+    "t": "Ora è da bere",
+    "d": "Un leggero odore di cloro è normale. Contenitori puliti e chiusi.",
+    "p": [
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   },
+   {
+    "id": "sole",
+    "t": "6 ore di sole pieno",
+    "d": "Bottiglie di plastica trasparente, acqua limpida, sdraiate. Se il cielo è coperto, due giorni interi.",
+    "a": [
+     360,
+     "Acqua al sole: sono passate 6 ore. Se il cielo era sereno è pronta."
+    ],
+    "p": [
+     [
+      "Fine",
+      "fine"
+     ]
+    ]
+   }
+  ]
+ }
+]

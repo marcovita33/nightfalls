@@ -1,0 +1,101 @@
+# Domande di controllo per l'enciclopedia: testo che la risposta deve contenere (| = oppure) ## domanda. Le righe pari non si guardano mentre si regola il motore.
+4.80|4807|4808|4810 ## quanto è alto il monte bianco
+1265 ## quando è nato dante alighieri
+tokyo ## capitale del giappone
+fisic ## chi era albert einstein
+1889|1887 ## quando è stata costruita la torre eiffel
+manzoni ## chi ha scritto i promessi sposi
+leonardo ## chi ha dipinto la gioconda
+milan|abitanti ## quanti abitanti ha milano
+euro ## che moneta si usa in germania
+652|651 ## quanto è lungo il po
+1945 ## quando è finita la seconda guerra mondiale
+bíró|biro ## chi ha inventato la penna a sfera
+meucci|bell ## chi ha inventato il telefono
+diffond|diffusion ## perché il cielo è blu
+satellite ## cos'è la luna
+stella ## che cos'è il sole
+nizza ## dove è nato garibaldi
+1882 ## quando è morto giuseppe garibaldi
+gatt|felid|felin ## cos'è un gatto
+carbonara|guanciale|uov ## ingredienti della carbonara
+parigi ## qual è la capitale della francia
+roma ## capitale d'italia
+8848|8.848 ## altezza dell'everest
+fleming ## chi ha scoperto la penicillina
+fe\b ## simbolo chimico del ferro
+kubrick ## chi ha diretto arancia meccanica
+clorofill|anidride ## cos'è la fotosintesi clorofilliana
+79 ## quando eruttò il vesuvio distruggendo pompei
+nizza|mediterran|sardegna ## dove si trova la corsica
+1912 ## quando è affondato il titanic
+buonarroti|michelangelo ## chi ha scolpito il david
+1969 ## quando è stato il primo uomo sulla luna
+armstrong ## chi è stato il primo uomo sulla luna
+gagarin ## primo uomo nello spazio
+canguro|marsupial ## cos'è un canguro
+vegeta|bamb ## cosa mangia il panda gigante
+marconi ## chi ha inventato la radio
+gutenberg ## chi ha inventato la stampa a caratteri mobili
+sicilia ## dove si trova l'etna
+portoghese ## che lingua si parla in brasile
+beethoven ## chi ha composto l'inno alla gioia
+verdi ## chi ha composto l'aida
+rowling ## chi ha scritto harry potter
+collodi ## autore di pinocchio
+waterloo|sant'elena|1821 ## quando è morto napoleone
+aceto ## cos'è l'acido acetico
+mercurio ## qual è il pianeta più vicino al sole
+giove ## qual è il pianeta più grande del sistema solare
+velocità|300|299 ## qual è la velocità della luce
+100 ## a quanti gradi bolle l'acqua
+adriatico ## dove sfocia il po
+petronio ## chi è il patrono di bologna
+bolognesi|petroniani ## come si chiamano gli abitanti di bologna
+7 dicembre|ambrogio ## santo patrono di milano
+kenya|tanzania ## dove si trova il kilimangiaro
+nilo|amazzoni ## qual è il fiume più lungo del mondo
+russia ## qual è lo stato più grande del mondo
+vaticano ## qual è lo stato più piccolo del mondo
+pacifico ## qual è l'oceano più grande
+sahara|antartide ## qual è il deserto più grande del mondo
+trevi|bernini|piazza navona ## fontana dei quattro fiumi
+1861 ## quando è nata l'unità d'italia
+costituzione ## cos'è la costituzione italiana
+1990 ## in che anno è stata riunificata la germania
+1989 ## quando è caduto il muro di berlino
+gandhi|india ## chi era il mahatma gandhi
+mandela|apartheid ## chi era nelson mandela
+teresa|calcutta ## chi era madre teresa
+cantautor ## chi è fabrizio de andré
+cantautor ## chi è vasco rossi
+svizzer|fisic|web ## chi ha inventato il world wide web
+apple ## chi era steve jobs
+microsoft ## cosa ha fondato bill gates
+finland ## dove ha sede la nokia
+lampad|edison|swan ## chi ha inventato la lampadina
+nobel ## chi era alfred nobel
+pianet ## cos'è saturno
+galass ## cos'è la via lattea
+collasso|gravitazional ## cos'è un buco nero
+acido|dna|genetic ## che cos'è il dna
+globuli|sangue ## cosa sono i globuli rossi
+virus ## cos'è un virus
+206 ## quante ossa ha lo scheletro umano
+cuore|muscol ## che cos'è il cuore
+felin|pantera|ghepardo ## qual è l'animale terrestre più veloce
+balen ## qual è l'animale più grande del mondo
+mammifer ## il delfino è un pesce
+api|nettare ## come si fa il miele
+semi|cacao ## da cosa si ricava il cioccolato
+sabbia|silice ## di cosa è fatto il vetro
+ferro|carbonio ## cos'è l'acciaio
+azoto ## di cosa è fatta l'aria
+arcobaleno|rifrazion|gocce ## come si forma l'arcobaleno
+luna|maree|attrazion ## cosa provoca le maree
+scacch ## come si muove il cavallo negli scacchi
+undici|11 ## quanti giocatori ci sono in una squadra di calcio
+2006|italia ## chi ha vinto i mondiali del 2006
+argentina ## di che nazionalità era maradona
+ciclist ## chi era marco pantani
+motocicl ## chi è valentino rossi

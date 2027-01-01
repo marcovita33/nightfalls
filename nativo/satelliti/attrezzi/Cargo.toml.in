@@ -1,0 +1,13 @@
+[package]
+name = "attrezzi"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[dependencies]
+symdev-elf2e32 = { path = "@SYMDEV@/crates/symdev-elf2e32" }
+symdev-sis = { path = "@SYMDEV@/crates/symdev-sis" }
+symdev-makekeys = { path = "@SYMDEV@/crates/symdev-makekeys" }
+symdev-mif = { path = "@SYMDEV@/crates/symdev-mif" }
+symdev-mbm = { path = "@SYMDEV@/crates/symdev-mbm" }

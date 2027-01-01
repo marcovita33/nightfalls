@@ -1,0 +1,208 @@
+{
+ "id": "ai-casa",
+ "titolo": "Casa, strada ed energia",
+ "icona": "luce",
+ "schede": [
+  {
+   "id": "incidente",
+   "titolo": "Incidente stradale",
+   "parole": [
+    "incidente",
+    "auto",
+    "moto",
+    "scontro",
+    "triangolo",
+    "motociclista",
+    "casco",
+    "investito",
+    "constatazione"
+   ],
+   "fonte": "Quattroruote, guida al soccorso stradale",
+   "url": "https://www.quattroruote.it/guide/primo-soccorso/come-segnalare-un-incidente-stradale-guida-pratica.html",
+   "sezioni": [
+    [
+     "Subito",
+     "1. Fermati in un punto sicuro, quattro frecce accese.\n2. Metti il giubbotto prima di scendere.\n3. Triangolo ad almeno 50 metri, oltre 100 in autostrada.\n4. Spegni il motore dei mezzi coinvolti. Ferma qualcuno che ti aiuti."
+    ],
+    [
+     "I feriti",
+     "Non spostarli, a meno che ci siano fuoco o un altro pericolo immediato. Non togliere il casco a un motociclista. Copri la persona e parlale."
+    ],
+    [
+     "Se non respira",
+     "Se non risponde e non respira normalmente, inizia le compressioni al centro del torace, 100-120 al minuto."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "nube-tossica",
+   "titolo": "Incidente industriale o nube tossica",
+   "parole": [
+    "nube",
+    "tossica",
+    "chimico",
+    "industriale",
+    "fabbrica",
+    "gas",
+    "evacuazione",
+    "fumo"
+   ],
+   "fonte": "Protezione Civile, Io non rischio",
+   "url": "https://iononrischio.protezionecivile.gov.it/en/get-ready/industrial/what-do/",
+   "sezioni": [
+    [
+     "Resta al chiuso",
+     "1. Entra nell'edificio più vicino, non tornare a casa.\n2. Chiudi porte e finestre e tappa le fessure con nastro o panni bagnati.\n3. Spegni ventilazione e condizionatori. Chiudi gas, acqua e corrente.\n4. Niente fiamme e non fumare.\n5. Se senti odori forti, copri naso e bocca con un panno bagnato."
+    ],
+    [
+     "Quando uscire",
+     "Aspetta il cessato allarme. Segui radio e canali ufficiali e usa poco il telefono."
+    ],
+    [
+     "Se ordinano di evacuare",
+     "Porta solo documenti, medicine e occhiali e segui il percorso indicato."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "nucleare",
+   "titolo": "Emergenza nucleare",
+   "parole": [
+    "nucleare",
+    "radiazioni",
+    "radioattività",
+    "iodio",
+    "atomica",
+    "centrale",
+    "fallout",
+    "bomba"
+   ],
+   "fonte": "Protezione Civile e Prefetture, opuscolo informativo",
+   "url": "https://prefettura.interno.gov.it/sites/default/files/101/2023-11/emergenza_radiologica_e_nucleare_-_opuscolo_informativo.pdf",
+   "sezioni": [
+    [
+     "Al chiuso",
+     "Entra subito in un edificio, meglio se in un piano interrato. Chiudi porte e finestre e spegni i condizionatori. Restaci finché le autorità non dicono altro: di solito da poche ore fino a 48 ore."
+    ],
+    [
+     "Se eri fuori",
+     "1. Togli vestiti e scarpe e chiudili in un sacco lontano da tutti.\n2. Fai la doccia con acqua e sapone, capelli compresi, senza graffiare la pelle.\n3. Metti vestiti puliti."
+    ],
+    [
+     "Iodio",
+     "Non prenderlo da solo. Serve solo se lo dicono le autorità sanitarie, per bambini, ragazzi, adulti fino a 40 anni, donne incinte o che allattano."
+    ],
+    [
+     "Cibo e acqua",
+     "Usa il cibo confezionato e l'acqua che hai in casa. Non mangiare prodotti dell'orto o rimasti all'aperto."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "documenti",
+   "titolo": "Documenti persi o rubati",
+   "parole": [
+    "documenti",
+    "carta d'identità",
+    "patente",
+    "portafoglio",
+    "passaporto",
+    "rubato",
+    "smarrito",
+    "bancomat"
+   ],
+   "fonte": "Guida pratica Nightfalls",
+   "url": "",
+   "sezioni": [
+    [
+     "Subito",
+     "1. Blocca carte e bancomat con il numero della tua banca. Salvalo in Memoria prima che serva.\n2. Fai denuncia a Polizia o Carabinieri.\n3. Con la denuncia chiedi il duplicato: carta d'identità in Comune, passaporto in Questura."
+    ],
+    [
+     "Prima che succeda",
+     "Tieni una copia dei documenti nello zaino di emergenza e scrivi i numeri in una nota di Memoria."
+    ]
+   ],
+   "da_verificare": [
+    "*"
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "energia",
+   "titolo": "Energia di scorta: powerbank e sole",
+   "parole": [
+    "powerbank",
+    "power bank",
+    "pannello solare",
+    "batteria",
+    "caricare",
+    "ricaricare",
+    "generatore",
+    "inverter",
+    "autonomia"
+   ],
+   "fonte": "Calcoli; Comune di Ravenna, rischio blackout; IFRC, generatori",
+   "url": "https://comune.ravenna.it/wp-content/uploads/2025/10/Manuale-prot.-civ.-Rischio-blackout-elettrico.pdf",
+   "sezioni": [
+    [
+     "Quante ricariche",
+     "Dividi i mAh del powerbank per i mAh della batteria e togli un terzo per le perdite. Un powerbank da 10.000 mAh dà circa 5 ricariche a una batteria da 1.320 mAh come quella del Nokia 5230."
+    ],
+    [
+     "Quanto dura",
+     "Ore = wattora della batteria diviso i watt dell'apparecchio. Una batteria da 100 Wh tiene accesa una lampada da 5 W per circa 20 ore, un po' meno per le perdite."
+    ],
+    [
+     "Pannello solare",
+     "Mettilo in pieno sole e rivolto verso il sole. Dietro un vetro o con le nuvole rende molto meno. Carica prima il powerbank e poi il telefono, e tieni la batteria all'ombra."
+    ],
+    [
+     "Generatore",
+     "Solo all'aperto e lontano dalle finestre: produce monossido di carbonio. Non collegarlo all'impianto di casa, attacca gli apparecchi direttamente."
+    ]
+   ],
+   "da_verificare": [
+    "Pannello solare"
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "scaldarsi",
+   "titolo": "Scaldarsi senza corrente",
+   "parole": [
+    "freddo",
+    "scaldare",
+    "riscaldamento",
+    "coperte",
+    "casa fredda",
+    "inverno",
+    "stufa"
+   ],
+   "fonte": "National Weather Service e Istituto Superiore di Sanità; Oregon State University",
+   "url": "https://www.weather.gov/safety/winter-during",
+   "sezioni": [
+    [
+     "In casa",
+     "1. State tutti in una sola stanza, piccola e al sole.\n2. Chiudi le altre porte e metti asciugamani sotto le fessure.\n3. Chiudi le tende quando fa buio.\n4. Vestiti a strati, copri testa, mani e piedi.\n5. Mangia e bevi qualcosa di caldo, niente alcol."
+    ],
+    [
+     "Cosa non fare",
+     "Mai bracieri, barbecue, fornelli da campeggio o forno a gas per scaldare: il monossido di carbonio uccide senza odore."
+    ],
+    [
+     "Chi rischia di più",
+     "Controlla spesso neonati e anziani. Se tremano forte, sono confusi o assonnati, è ipotermia: guarda Freddo e ipotermia."
+    ],
+    [
+     "Se dura settimane",
+     "Copri le finestre con coperte o cartone e tappa gli spifferi. Metti tappeti o cartone sul pavimento. Fai entrare il sole di giorno.\nStufa e camino: solo con canna fumaria pulita e legna secca, mai benzina. Tutto ciò che brucia a più di un metro. Non dormire con una stufa accesa."
+    ]
+   ],
+   "avviso": ""
+  }
+ ]
+}

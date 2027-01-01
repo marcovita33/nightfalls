@@ -1,0 +1,212 @@
+{
+ "id": "acqua",
+ "titolo": "Acqua e cibo",
+ "icona": "acqua",
+ "schede": [
+  {
+   "id": "potabile",
+   "titolo": "Rendere potabile l’acqua",
+   "parole": [
+    "bollire",
+    "bere",
+    "acqua sporca",
+    "filtrare",
+    "candeggina",
+    "purificare",
+    "disinfettare",
+    "fiume",
+    "potabile",
+    "potabilizzare"
+   ],
+   "fonte": "CDC, acqua in emergenza; Ready.gov, distillazione; US Army, FM 21-76",
+   "url": "https://www.cdc.gov/water-emergency/about/",
+   "avviso": "Se c'è odore di carburante o di sostanze chimiche non berla: bollire non serve.",
+   "sezioni": [
+    [
+     "Bollire",
+     "1. Se è torbida, filtrala con un panno pulito o lasciala depositare.\n2. Falla bollire forte per 1 minuto. Sopra i 2.000 metri, 3 minuti.\n3. Lasciala raffreddare coperta.\n4. Conservala in contenitori puliti e chiusi."
+    ],
+    [
+     "Se non puoi bollire: candeggina",
+     "Solo candeggina semplice, senza profumo né additivi. Leggi la concentrazione sull'etichetta.\nAl 5-9%: 2 gocce per litro.\nAll'1%: 10 gocce per litro.\nSe l'acqua è torbida o molto fredda, raddoppia. Mescola e aspetta 30 minuti."
+    ],
+    [
+     "Sole",
+     "Bottiglie di plastica trasparente piene di acqua limpida, sdraiate in pieno sole per 6 ore. Due giorni se il cielo è coperto."
+    ],
+    [
+     "Filtri",
+     "Quelli da campeggio fermano batteri e parassiti, non i virus. Dopo il filtro, disinfetta."
+    ],
+    [
+     "Da non bere mai",
+     "Bollire e disinfettare non bastano per queste:\nMare e acqua salata: il sale ti disidrata e può ucciderti.\nUrina: contiene sale e scarti del corpo.\nTermosifoni, caldaia e radiatore dell'auto: possono contenere additivi e antigelo velenosi.\nAcqua con carburante o prodotti chimici: non si può rendere sicura in casa. Cercane altra.\nSolo dall'acqua salata puoi ricavarne di dolce, distillandola:\n1. Riempi a metà una pentola.\n2. Appendi una tazza dritta al manico del coperchio rovesciato, senza che tocchi l'acqua.\n3. Fai bollire per 20 minuti.\n4. Bevi solo le gocce raccolte nella tazza.\nRende poco e consuma molto combustibile."
+    ]
+   ],
+   "figure": {
+    "Da non bere mai": "distillare"
+   }
+  },
+  {
+   "id": "trovare-acqua",
+   "titolo": "Trovare e scegliere l’acqua",
+   "parole": [
+    "fonte",
+    "sorgente",
+    "fontana",
+    "sete",
+    "trovare acqua",
+    "fiume",
+    "pioggia",
+    "cercare acqua",
+    "fontanella"
+   ],
+   "fonte": "CDC, trovare acqua pulita in emergenza",
+   "url": "https://www.cdc.gov/water-emergency/about/how-to-find-clean-water-in-an-emergency.html",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Prima in casa",
+     "Acqua in bottiglia, scaldabagno (stacca corrente e gas, poi apri lo scarico in basso), cubetti di ghiaccio, liquido di frutta e verdura in scatola, cassetta del WC se è limpida e senza prodotti. Mai la tazza del WC né i termosifoni."
+    ],
+    [
+     "Fuori",
+     "Pioggia, fiumi, laghi, sorgenti e pozzi: trattala sempre. Meglio acqua che scorre, a monte di case, campi e animali. Sulla mappa le gocce indicano fontanelle e punti acqua. L'acqua della piscina serve per lavare, non per bere."
+    ],
+    [
+     "Pioggia e neve",
+     "Raccogli la pioggia in contenitori puliti e trattala. Sciogli la neve prima di berla."
+    ]
+   ],
+   "da_verificare": [
+    "Pioggia e neve"
+   ]
+  },
+  {
+   "id": "quanta-acqua",
+   "titolo": "Quanta acqua serve",
+   "parole": [
+    "litri",
+    "scorta",
+    "al giorno",
+    "riserva",
+    "bere",
+    "quanta acqua"
+   ],
+   "fonte": "CDC e FEMA, scorte di acqua",
+   "url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Regola",
+     "Circa 4 litri al giorno a persona, per bere, cucinare e lavarsi il minimo. Di più con il caldo, per chi allatta o è malato."
+    ],
+    [
+     "Scorta",
+     "Almeno 3 giorni: 12 litri a persona. Se puoi, due settimane. Bottiglie chiuse, al buio e al fresco. Aggiungi acqua per gli animali."
+    ],
+    [
+     "Se è poca",
+     "Non razionare l'acqua: bevi quello che ti serve oggi, almeno 2 litri, e cerca altra acqua per domani. Riduci sforzo e sudore. Se hai poco da bere, evita cibi salati, grassi e molto proteici."
+    ]
+   ]
+  },
+  {
+   "id": "frigo",
+   "titolo": "Cibo senza corrente",
+   "parole": [
+    "frigorifero",
+    "freezer",
+    "congelatore",
+    "frigo spento",
+    "cibo",
+    "scongelato",
+    "mangiare",
+    "conservare",
+    "corrente"
+   ],
+   "fonte": "CDC, Keep Food Safe After a Disaster or Emergency",
+   "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Quanto dura",
+     "Frigo chiuso: 4 ore.\nFreezer pieno e chiuso: 48 ore.\nFreezer mezzo pieno: 24 ore.\nApri il meno possibile."
+    ],
+    [
+     "Cosa buttare",
+     "Dopo 4 ore senza freddo: carne, pesce, uova, latte, avanzi, frutta e verdura tagliate. L'odore non basta per capire se è sicuro. Nel dubbio, butta."
+    ],
+    [
+     "Cosa tenere",
+     "Il cibo del freezer con ancora cristalli di ghiaccio si può ricongelare o cuocere."
+    ],
+    [
+     "In che ordine mangiare",
+     "Prima il frigo, poi il freezer, per ultime le scorte secche."
+    ]
+   ]
+  },
+  {
+   "id": "scorte",
+   "titolo": "Scorte di cibo",
+   "parole": [
+    "scorta",
+    "dispensa",
+    "scatolame",
+    "provviste",
+    "cosa comprare",
+    "lunga conservazione",
+    "cucinare senza corrente"
+   ],
+   "fonte": "FEMA, Food and Water in an Emergency; Oregon State University",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Cosa tenere",
+     "Cibo che si mangia senza cuocere: legumi, tonno e verdure in scatola, frutta secca, biscotti, crackers, cioccolato, miele, latte a lunga conservazione. Un apriscatole manuale."
+    ],
+    [
+     "Quanto",
+     "Almeno 3 giorni per persona, meglio due settimane. Circa 2.000 kcal al giorno per un adulto. Consuma e rimpiazza, così non scade."
+    ],
+    [
+     "Cucinare",
+     "Fornello da campeggio solo all'aperto. In casa mai: produce monossido di carbonio."
+    ]
+   ]
+  },
+  {
+   "id": "igiene",
+   "titolo": "Igiene senza acqua",
+   "parole": [
+    "bagno",
+    "wc",
+    "lavarsi",
+    "mani",
+    "sapone",
+    "igiene",
+    "gabinetto",
+    "rifiuti"
+   ],
+   "fonte": "CDC, igiene personale in emergenza; Oregon State University, rifiuti senza fognature",
+   "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Mani",
+     "Lavale con sapone e acqua per almeno 20 secondi, prima di mangiare e dopo il bagno. In alternativa gel con almeno il 60% di alcol."
+    ],
+    [
+     "WC",
+     "Se lo scarico funziona, versa un secchio di acqua non potabile. Altrimenti usa due secchi: vedi WC e rifiuti per settimane."
+    ],
+    [
+     "Rifiuti",
+     "Chiudi i rifiuti in sacchi robusti, lontano da acqua, cibo e animali. Quelli del WC vanno tenuti separati."
+    ]
+   ]
+  }
+ ]
+}

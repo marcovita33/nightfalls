@@ -1,0 +1,263 @@
+# scheda/sezione: domande di addestramento separate da |
+potabile/0: come rendo potabile l'acqua|per quanto tempo devo bollire l'acqua|come si purifica l'acqua del fiume|l'acqua del rubinetto è sicura dopo un'alluvione|come faccio a bere acqua sporca|quanto deve bollire l'acqua per essere sicura|come disinfettare l'acqua
+potabile/1: quante gocce di candeggina per litro|come disinfetto l'acqua con la candeggina|posso usare la varechina nell'acqua da bere|non posso bollire l'acqua cosa faccio|potabilizzare senza fuoco|amuchina nell'acqua
+potabile/2: disinfettare l'acqua col sole|metodo sodis bottiglie al sole|acqua al sole nelle bottiglie di plastica
+potabile/3: il filtro da campeggio basta|un filtro toglie i virus|posso bere l'acqua filtrata|cannuccia filtrante
+trovare-acqua/0: dove trovo acqua in casa se manca|posso bere l'acqua dello scaldabagno|acqua dello sciacquone|manca l'acqua dal rubinetto
+trovare-acqua/1: come trovo acqua nel bosco|dove cercare acqua in natura|acqua di sorgente|ho sete e sono in montagna senza acqua|bere dal torrente
+trovare-acqua/2: posso mangiare la neve|bere acqua piovana|raccogliere la pioggia|sciogliere la neve per bere
+quanta-acqua/0: quanta acqua serve al giorno|quanti litri a persona|quanto devo bere al giorno|di quanta acqua ho bisogno
+quanta-acqua/1: quanta acqua devo tenere di scorta|quante bottiglie servono per tre giorni|scorta d'acqua per la famiglia|come conservo l'acqua
+quanta-acqua/2: ho poca acqua come la razione|devo razionare l'acqua|l'acqua sta finendo
+frigo/0: quanto dura il cibo in frigo senza corrente|quanto resiste il freezer spento|il frigo è spento da tre ore|il congelatore si sta scongelando|frigorifero senza elettricità
+frigo/1: cosa devo buttare dal frigo dopo il blackout|la carne scongelata si può mangiare|posso ricongelare il cibo|il latte è ancora buono
+frigo/2: quali cibi resistono fuori dal frigo|cosa si conserva senza frigo
+frigo/3: cosa mangio per primo se manca la luce|in che ordine consumare il cibo
+scorte/0: che cibo tenere di scorta|cosa mettere in dispensa per le emergenze|cibi a lunga conservazione|cosa comprare prima di un'emergenza
+scorte/1: quanto cibo di scorta serve|per quanti giorni fare scorte
+scorte/2: come cucino senza corrente|cucinare senza gas|posso usare il fornello da campeggio in casa
+igiene/0: come mi lavo le mani senza acqua|disinfettare le mani|sapone e poca acqua|gel per le mani
+igiene/1: il bagno non funziona|il water non scarica|come faccio i bisogni senza acqua|gabinetto di emergenza
+igiene/2: dove metto la spazzatura|gestire i rifiuti in emergenza
+blackout/0: è andata via la luce|cosa faccio se salta la corrente|manca la corrente|blackout cosa fare|si è spento tutto|non c'è elettricità
+blackout/1: cosa fare nelle prime ore di blackout|devo riempire la vasca se manca la luce|come risparmio il telefono senza corrente
+blackout/2: il blackout dura da giorni|la corrente non torna|cosa succede se il blackout continua|uso un apparecchio medico elettrico e manca la corrente
+blackout/3: sono bloccato in ascensore|ascensore fermo|chiuso in ascensore finirà l'aria
+blackout/4: è tornata la corrente|cosa controllare quando torna la luce
+segnalare-guasto/0: chi chiamo se manca la luce|numero guasti enel|segnalare un guasto elettrico|numero e-distribuzione
+segnalare-guasto/1: dove trovo il codice pod
+segnalare-guasto/2: c'è un cavo elettrico a terra|filo della luce caduto in strada|traliccio caduto
+zaino/0: cosa metto nello zaino di emergenza|kit di emergenza|borsa pronta per scappare|cosa portare se devo evacuare
+zaino/1: oggetti utili per lo zaino|coltellino e fischietto
+zaino/2: dove trovo la lista dello zaino|ogni quanto controllare lo zaino
+terremoto/0: cosa faccio durante un terremoto|trema tutto|sta tremando la casa|dove mi riparo se c'è una scossa|scossa di terremoto in casa
+terremoto/1: terremoto mentre sono per strada|scossa all'aperto|terremoto in auto
+terremoto/2: cosa fare dopo una scossa|il terremoto è finito posso rientrare|dopo il terremoto
+terremoto/3: sono sotto le macerie|intrappolato sotto un crollo|come mi faccio sentire sotto le macerie
+terremoto/4: come preparare la casa al terremoto|fissare i mobili|prevenire i danni del terremoto
+alluvione/0: sta entrando acqua in casa|la casa si allaga|alluvione cosa fare|devo salire ai piani alti
+alluvione/1: la strada è allagata|sono fuori e c'è l'alluvione|il fiume sta esondando
+alluvione/2: la macchina è nell'acqua|posso attraversare la strada allagata in auto|sottopasso allagato
+alluvione/3: dopo l'alluvione posso bere dal rubinetto|pulire dopo l'alluvione|cibo toccato dall'acqua dell'alluvione
+alluvione/4: cosa vuol dire allerta arancione|allerta rossa meteo|colori dell'allerta
+incendio/0: c'è un incendio in casa|la casa brucia|scappare dal fumo|incendio nel palazzo|sta andando a fuoco
+incendio/1: sono bloccato dal fuoco|non riesco a uscire c'è fumo sulle scale
+incendio/2: la padella ha preso fuoco|olio in fiamme|fuoco in cucina|posso buttare acqua sull'olio che brucia
+incendio/3: mi sono andati a fuoco i vestiti|persona in fiamme
+incendio/4: incendio nel bosco|fuoco in campagna|incendio boschivo come scappo
+gas/0: sento odore di gas|c'è una fuga di gas|puzza di gas in cucina|perdita di metano
+gas/1: numero pronto intervento gas|chi chiamo per il gas
+gas/2: bombola gpl che perde|gpl è pesante
+maremoto/0: come capisco se arriva uno tsunami|il mare si ritira|segnali del maremoto
+maremoto/1: arriva lo tsunami cosa faccio|allarme maremoto|onda anomala
+maremoto/2: quando posso scendere dopo il maremoto
+neve/0: sono bloccato in macchina nella neve|auto ferma nella bufera|tormenta di neve in auto
+neve/1: come evitare che gelino i tubi|tubature ghiacciate
+neve/2: come camminare sul ghiaccio|si scivola sul ghiaccio
+fulmini/0: come calcolo la distanza del temporale|quanto è lontano il fulmine|secondi tra lampo e tuono
+fulmini/1: temporale in montagna|dove mi riparo dai fulmini|posso stare sotto un albero col temporale|ci sono i fulmini e sono all'aperto
+fulmini/2: posso fare la doccia col temporale|fulmini in casa|staccare la tv col temporale
+batteria/0: la batteria del telefono si scarica|come risparmio batteria|far durare la batteria|autonomia del nokia
+batteria/1: quanto dura il nokia offline|modalità offline batteria
+batteria/2: come ricarico il telefono senza corrente|caricare il nokia dall'auto
+gps-nokia/0: il gps non aggancia|il gps è lento|come trovo prima i satelliti|il gps non prende in casa|quanti satelliti servono
+gps-nokia/1: impostazioni del gps|gps assistito a-gps
+gps-nokia/2: cosa sono le barre dei satelliti|cosa significa il colore delle barre
+gps-nokia/3: il gps funziona senza internet|gps durante il blackout|gps senza sim
+permessi/0: perché il telefono chiede sempre il permesso|troppi avvisi di autorizzazione
+permessi/1: come tolgo le richieste di permesso|chiedi la prima volta
+trasferire/0: come passo i file dal computer|collegare il nokia al pc con il cavo
+trasferire/1: lettore di schede microsd|copiare sulla microsd
+trasferire/2: inviare file col bluetooth
+trasferire/3: posso leggere i pdf|che documenti posso importare
+backup/0: se disinstallo l'app perdo le note|le note si cancellano
+backup/1: come salvo le mie note|esportare le note|copia di sicurezza
+backup/2: le note esportate sono protette
+privacy/0: l'app usa internet|nightfalls si collega alla rete|qualcuno legge i miei dati
+privacy/1: quali dati escono dal telefono
+perso/0: mi sono perso|non so dove sono|ho perso il sentiero|perso nel bosco cosa faccio
+perso/1: devo tornare indietro o restare fermo|si fa buio e mi sono perso
+perso/2: chi chiamo se mi perdo|comunicare la posizione ai soccorsi
+perso/3: come mi faccio trovare|segnale di soccorso in montagna|quanti fischi per chiedere aiuto
+perso/4: segnali con le braccia all'elicottero|braccia a y
+stelle/0: come trovo il nord con il sole|dov'è il sud a mezzogiorno|orientarsi senza bussola
+stelle/1: trovare il nord con l'orologio|orologio come bussola
+stelle/2: trovare il nord con l'ombra di un bastone|metodo del bastone
+stelle/3: come trovo la stella polare|orientarsi di notte|trovare il nord con le stelle|grande carro
+coordinate/0: cosa sono latitudine e longitudine|come si leggono le coordinate
+coordinate/1: convertire gradi minuti secondi in decimali|formato delle coordinate
+coordinate/2: quanto è precisa una coordinata|quante cifre servono nelle coordinate
+distanze/0: quanto ci metto a piedi|quanti chilometri si fanno in un'ora|tempo di salita in montagna
+distanze/1: misurare la distanza contando i passi
+distanze/2: quanto manca al tramonto|stimare le ore di luce con la mano
+distanze/3: stimare una distanza a occhio|misurare la distanza col pollice
+mappa/0: come installo le mappe|dove copio le mappe
+mappa/1: come mi muovo sulla mappa|zoom della mappa
+mappa/2: cosa significano i simboli della mappa
+mappa/3: la mappa chiede sempre il permesso
+riparo/0: come costruisco un riparo|dove dormo nel bosco|passare la notte fuori
+riparo/1: dormire per terra senza sentire freddo|isolarsi dal terreno
+riparo/2: tenersi caldi con i vestiti|foglie nei vestiti
+riparo/3: come accendo un fuoco|fare un falò|accendere il fuoco senza accendino|legna bagnata
+radio-fm/0: la radio non si accende|serve la cuffia per la radio|ascoltare la radio sul nokia
+radio-fm/1: la radio si sente male|fruscio alla radio|migliorare la ricezione radio
+radio-fm/2: che radio ascolto in emergenza|notizie durante il blackout
+morse/0: come si fa l'sos|sos in codice morse|segnale sos con la torcia
+morse/1: alfabeto morse|lettere in morse
+morse/2: numeri in morse
+morse/3: quanto dura un punto e una linea
+segnali/0: farsi sentire dai soccorsi|usare il fischietto
+segnali/1: segnalare con la torcia|segnali luminosi con lo specchio
+segnali/2: scrivere sos a terra|segnali visibili dall'alto
+segnali/3: come faccio atterrare l'elicottero|cosa fare quando arriva l'elicottero
+alfabeto/0: alfabeto nato|alfa bravo charlie|come faccio lo spelling
+alfabeto/1: ancona bologna como|alfabeto telefonico italiano
+pmr/0: come funzionano i walkie talkie|quanta portata hanno i pmr|serve la licenza per i walkie talkie
+pmr/1: quale canale uso sul walkie talkie|canale di emergenza pmr
+pmr/2: come organizzarsi con le radio
+salvavita/0: è saltato il salvavita|scatta il differenziale|il contatore scatta quando accendo il forno
+salvavita/1: il salvavita scatta anche senza niente attaccato
+salvavita/2: è saltato il contatore troppa potenza
+perdita/0: si è rotto un tubo|perdita d'acqua in casa|perde il tubo del bagno
+perdita/1: come tappo un tubo che perde|riparazione provvisoria di un tubo
+perdita/2: il rubinetto gocciola|cambiare la guarnizione
+bici/0: ho bucato la bici|come riparo una foratura|gomma a terra bicicletta
+bici/1: ho bucato e non ho le toppe
+bici/2: è caduta la catena della bici
+auto/0: la macchina non parte|batteria scarica dell'auto|come collego i cavi della batteria|ponte con i cavetti
+auto/1: far partire la moto a spinta|accendere l'auto spingendo
+auto/2: auto in panne|sono fermo in strada con la macchina
+nodi/0: gassa d'amante|nodo che non si scioglie|fare un anello con la corda
+nodi/1: unire due corde|nodo piano
+nodi/2: legare una corda a un palo|nodo parlato
+nodi/3: nodo savoia|nodo a otto
+attrezzi/0: cosa riparo col nastro americano
+attrezzi/1: la vite è spanata|togliere una vite rovinata
+attrezzi/2: il bullone è bloccato|dado arrugginito
+attrezzi/3: attrezzi minimi da avere
+senza-soccorsi: che numero chiamo per l'ambulanza|numero di emergenza|numero dei carabinieri|numero dei pompieri|numero vigili del fuoco
+senza-soccorsi: cosa dico al 112|come faccio una chiamata di soccorso
+senza-soccorsi: posso chiamare il 112 senza campo|chiamare i soccorsi senza credito|112 senza sim
+rcp/0: non respira|è svenuto e non respira|non risponde e non respira cosa faccio|arresto cardiaco|il cuore si è fermato
+rcp/1: come si fa il massaggio cardiaco|quante compressioni al minuto|quanto devo premere sul petto
+rcp/2: respirazione bocca a bocca|quanti soffi e quante compressioni
+rcp/3: come si usa il defibrillatore|dove metto gli elettrodi
+rcp/4: quando smetto il massaggio cardiaco|sono stanco di fare le compressioni
+soffocamento/0: gli è andato qualcosa di traverso ma tossisce
+soffocamento/1: sta soffocando|gli è andato di traverso il cibo|manovra di heimlich|non riesce a respirare ha qualcosa in gola|si sta strozzando
+soffocamento/2: soffocava e ha perso i sensi
+soffocamento/3: il neonato soffoca|bambino piccolo che si strozza|disostruzione pediatrica lattante
+emorragia/0: perde molto sangue|come fermo il sangue|emorragia|si è tagliato una vena|il sangue non si ferma|taglio profondo che sanguina
+emorragia/1: come si mette il laccio emostatico|quando serve il laccio|tourniquet
+emorragia/2: ha un coltello conficcato|devo togliere il vetro dalla ferita|oggetto piantato nella gamba
+ferite/0: come pulisco una ferita|mi sono tagliato un dito|mi sono sbucciato un ginocchio|medicare un taglio|disinfettare una ferita|come si cura una ferita
+ferite/1: ogni quanto cambio la medicazione
+ferite/2: servono i punti|quando andare dal medico per una ferita|ho pestato un chiodo tetano
+ustioni/0: mi sono bruciato|mi sono scottato con l'acqua bollente|cosa faccio per una bruciatura|ustione da olio
+ustioni/1: posso mettere il dentifricio sulla scottatura|ghiaccio sull'ustione|devo bucare la vescica
+ustioni/2: quando è grave un'ustione|ustione sul viso
+fratture/0: si è rotto un braccio|penso di avere una gamba rotta|come si steccca una frattura|osso rotto
+fratture/1: ho preso una storta|caviglia gonfia|distorsione alla caviglia
+fratture/2: è caduto dalle scale e gli fa male la schiena|collo rotto|posso spostare una persona caduta
+ictus/0: come riconosco un ictus|ha la bocca storta|non riesce a parlare e muovere il braccio
+ictus/1: dolore al petto|infarto cosa fare|sintomi dell'infarto|peso sul petto e sudore freddo
+ictus/2: devo dare l'aspirina per l'infarto
+allergia/0: come riconosco uno shock anafilattico|gli si gonfia la gola
+allergia/1: punto da una vespa e respira male|reazione allergica grave|come si usa l'adrenalina|puntura d'ape allergico
+diabete/0: è diabetico e trema|calo di zuccheri|ipoglicemia|glicemia bassa
+diabete/1: attacco d'asma|non ha lo spray per l'asma|respira con fischi
+laterale/0: è svenuto ma respira|posizione laterale di sicurezza|è ubriaco e non si sveglia ma respira
+laterale/1: ha le convulsioni|crisi epilettica|attacco epilettico cosa fare
+freddo/0: ipotermia|trema ed è gelato|persona congelata trovata fuori|ho troppo freddo e sono confuso
+freddo/1: dita congelate|non sento più le dita dei piedi per il freddo|geloni e congelamento
+caldo/0: come riconosco un colpo di calore|sintomi del colpo di sole
+caldo/1: colpo di calore cosa fare|si è sentito male per il caldo|insolazione
+caldo/2: come proteggersi dal caldo|fa troppo caldo in casa
+vipera/0: mi ha morso una vipera|morso di serpente|devo succhiare il veleno
+vipera/1: ho una zecca|come tolgo una zecca|morso di zecca
+vipera/2: puntura di medusa|mi ha punto una medusa
+vipera/3: mi ha morso un cane|morso di gatto|rabbia
+co/0: cos'è il monossido di carbonio|il monossido si sente
+co/1: sintomi da monossido|abbiamo tutti mal di testa in casa|mal di testa vicino alla stufa
+co/2: intossicazione da monossido cosa fare|sospetto monossido in casa
+co/3: posso accendere il barbecue in casa per scaldarmi|braciere in casa|generatore in garage
+avvelenamento/0: ha bevuto la candeggina|avvelenamento cosa fare|il bambino ha ingoiato un detersivo|ha preso troppe pastiglie|devo farlo vomitare
+avvelenamento/1: mi è entrato detersivo negli occhi|acido sulla pelle|prodotto chimico in un occhio
+avvelenamento/2: posso mescolare candeggina e ammoniaca|candeggina e anticalcare
+antiveleni/0: numero centro antiveleni|antiveleni milano|telefono antiveleni pavia
+antiveleni/1: centro antiveleni roma|antiveleni napoli|antiveleni firenze
+antiveleni/2: cosa dico al centro antiveleni
+funghi/0: ho mangiato un fungo velenoso|sto male dopo aver mangiato funghi|intossicazione da funghi
+funghi/1: come capisco se un fungo è buono|chi controlla i funghi|riconoscere i funghi velenosi
+funghi/2: i bambini possono mangiare i funghi
+annegamento/0: qualcuno sta annegando|uno affoga in mare|come salvo una persona in acqua
+annegamento/1: l'ho tirato fuori dall'acqua e non respira|annegato soccorso
+annegamento/2: ha bevuto acqua in piscina ma respira
+trauma-cranico/0: ha battuto la testa e vomita|trauma cranico sintomi gravi|perde sangue dall'orecchio
+trauma-cranico/1: ho preso una botta in testa|è caduto e ha sbattuto la testa
+trauma-cranico/2: può dormire dopo una botta in testa|cosa controllo dopo un trauma cranico
+parto/0: sta per partorire|sta nascendo il bambino in casa|le si sono rotte le acque|parto in casa improvviso
+parto/1: si vede la testa del bambino|il cordone è attorno al collo
+parto/2: è nato il bambino cosa faccio|devo tagliare il cordone ombelicale|il neonato non piange
+parto/3: non esce la placenta|dopo il parto perde sangue
+febbre-bambini/0: mio figlio ha la febbre|bambino con febbre alta|come abbassare la febbre a un bambino
+febbre-bambini/1: quanta tachipirina a un bambino|posso dare ibuprofene al bambino
+febbre-bambini/2: quando preoccuparsi per la febbre di un neonato|febbre e macchie sulla pelle
+febbre-bambini/3: ghiaccio per la febbre|fare la spugnatura
+denti/0: mi è caduto un dente|dente saltato per un colpo|come conservo il dente
+denti/1: è caduto un dente da latte per una botta
+denti/2: mi si è rotto un dente|dente scheggiato
+panico/0: ho un attacco di panico|non riesco a calmarmi|ho l'ansia|mi sento soffocare dalla paura|il cuore batte forte e ho paura
+panico/1: esercizio per calmarsi|tecnica 5 4 3 2 1
+panico/2: come aiuto chi ha un attacco di panico
+momento-buio/0: voglio morire|voglio farla finita|penso al suicidio|non voglio più vivere|voglio farmi del male
+momento-buio/1: con chi posso parlare sto male dentro|numero telefono amico|mi sento solo e disperato
+momento-buio/2: un amico dice che vuole uccidersi|come aiuto chi pensa al suicidio
+svenimento/0: è svenuto|sto per svenire|mi gira la testa e svengo
+svenimento/1: mi esce sangue dal naso|come fermo il sangue dal naso
+folgorazione/0: ha preso la scossa|è rimasto attaccato alla corrente|folgorato dalla presa
+folgorazione/1: persona vicino ai cavi dell'alta tensione
+amputazione/0: si è tagliato un dito di netto|gli si è staccato un dito
+amputazione/1: come conservo il dito tagliato
+disidratazione/0: ho la diarrea|vomito e diarrea cosa bevo|come mi reidrato
+disidratazione/1: come faccio i sali in casa|soluzione reidratante fatta in casa|acqua sale e zucchero
+disidratazione/2: come capisco se sono disidratato|quando preoccuparsi per la diarrea
+farmaci-casa/0: cosa metto nella cassetta del pronto soccorso|kit di primo soccorso
+farmaci-casa/1: che medicine tenere in casa
+farmaci-casa/2: ogni quanto controllo le medicine scadute
+sopravvivenza/0: come sopravvivo nel bosco|cosa faccio prima per sopravvivere|priorità di sopravvivenza|sono disperso
+sopravvivenza/1: sono nel panico nel bosco|disperso come ragiono
+sopravvivenza/2: seguo il torrente per uscire dal bosco
+sopravvivenza/3: posso mangiare le bacche|piante commestibili nel bosco|cosa mangio in natura
+soccorso-montagna/0: chi chiamo in montagna|incidente in montagna|numero del soccorso alpino
+soccorso-montagna/1: in montagna non c'è campo e serve aiuto|sei segnali al minuto
+soccorso-montagna/2: arriva l'elicottero del soccorso alpino
+valanga/0: mi travolge una valanga|sono finito in una valanga
+valanga/1: il mio amico è sotto la valanga|cercare un sepolto con l'artva
+valanga/2: come evitare le valanghe
+orso/0: ho visto un orso|incontro con l'orso
+orso/1: l'orso mi attacca
+orso/2: ho incontrato un lupo|i lupi sono pericolosi
+orso/3: c'è un cinghiale|cinghiale con i piccoli
+vulcano/0: cade cenere dal vulcano|eruzione vulcanica cosa fare|l'etna erutta
+vulcano/1: evacuazione campi flegrei
+vulcano/2: gas vulcanici|sirena a stromboli
+incidente/0: ho fatto un incidente|incidente in macchina|dove metto il triangolo
+incidente/1: c'è un ferito in un incidente|devo togliere il casco al motociclista|hanno investito una persona
+incidente/2: il ferito dell'incidente non respira
+nube-tossica/0: c'è una nube tossica|è esplosa una fabbrica|incidente chimico|fumo tossico fuori
+nube-tossica/1: quando posso uscire dopo la nube
+nube-tossica/2: ci fanno evacuare per l'incidente industriale
+nucleare/0: attacco nucleare|incidente nucleare cosa fare|bomba atomica|radiazioni
+nucleare/1: sono stato esposto alla polvere radioattiva|come mi lavo dalle radiazioni
+nucleare/2: devo prendere le pastiglie di iodio
+nucleare/3: cosa posso mangiare dopo un incidente nucleare
+documenti/0: ho perso i documenti|mi hanno rubato il portafoglio|ho perso la carta d'identità|bloccare il bancomat
+documenti/1: copia dei documenti per sicurezza
+energia/0: quante volte ricarica il power bank|quante ricariche da un powerbank da 10000
+energia/1: quanto dura una batteria con una lampadina
+energia/2: come uso il pannello solare per caricare il telefono
+energia/3: come uso il generatore|collegare il generatore alla casa
+scaldarsi/0: come mi scaldo senza riscaldamento|fa freddo in casa e non c'è corrente|la caldaia non va
+scaldarsi/1: posso scaldarmi col forno|stufa a gas da campeggio in casa
+scaldarsi/2: il nonno è gelato in casa|neonato in una casa fredda

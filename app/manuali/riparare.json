@@ -1,0 +1,221 @@
+{
+ "id": "riparare",
+ "titolo": "Riparare",
+ "icona": "tool",
+ "schede": [
+  {
+   "id": "salvavita",
+   "titolo": "Salta il salvavita",
+   "parole": [
+    "salvavita",
+    "differenziale",
+    "contatore",
+    "scatta",
+    "interruttore",
+    "cortocircuito",
+    "magnetotermico",
+    "quadro elettrico"
+   ],
+   "fonte": "Edilizia.com, salvavita che scatta",
+   "url": "",
+   "avviso": "Puzza di bruciato, fumo, quadro caldo o acqua vicino alle prese: non toccare nulla. Mai aprire il quadro o le prese. Mai con le mani bagnate.",
+   "sezioni": [
+    [
+     "Trova il guasto",
+     "1. Guarda se manca la corrente anche ai vicini: allora il guasto è fuori.\n2. Stacca le spine degli apparecchi: spegnerli non basta.\n3. Abbassa gli interruttori piccoli e rialza il salvavita, una volta sola.\n4. Rialza i piccoli uno alla volta. Quando scatta di nuovo, fermati: quella è la linea guasta. Lasciala giù."
+    ],
+    [
+     "Se scatta con tutte le spine staccate",
+     "Il guasto è nell'impianto: lascia giù quella linea e chiama un elettricista. Non continuare a rialzarlo e non bloccare la leva. Lo stesso se non resta su nemmeno con tutti i piccoli abbassati."
+    ],
+    [
+     "Se scatta il contatore",
+     "Di solito sono troppi apparecchi insieme. Spegni forno, stufa o lavatrice e riarma."
+    ]
+   ],
+   "da_verificare": [
+    "Se scatta il contatore"
+   ]
+  },
+  {
+   "id": "perdita",
+   "titolo": "Perdita d’acqua",
+   "parole": [
+    "tubo",
+    "perdita",
+    "rubinetto",
+    "allagato",
+    "idraulico",
+    "perde acqua",
+    "gocciola"
+   ],
+   "fonte": "Altroconsumo, riparare le perdite d'acqua",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Subito",
+     "1. Chiudi la valvola generale: di solito in bagno o in cucina, sotto il lavandino o vicino al WC.\n2. Se l'acqua è vicina a prese o quadro, non toccarli: stacca la corrente solo se arrivi al quadro restando all'asciutto.\n3. Cerca il punto rotto ad acqua chiusa."
+    ],
+    [
+     "Tampone",
+     "Avvolgi sul punto rotto una striscia di gomma, anche una vecchia camera d'aria, e stringi con fascette. Va bene anche il nastro per tubature. È provvisorio."
+    ],
+    [
+     "Rubinetto che gocciola",
+     "Chiudi l'acqua, svita la testa del rubinetto e cambia guarnizione o cartuccia, portando la vecchia in negozio."
+    ]
+   ],
+   "da_verificare": [
+    "Rubinetto che gocciola"
+   ]
+  },
+  {
+   "id": "bici",
+   "titolo": "Bici: foratura e catena",
+   "parole": [
+    "bici",
+    "bicicletta",
+    "gomma",
+    "foratura",
+    "camera d'aria",
+    "catena",
+    "freni",
+    "bucata"
+   ],
+   "fonte": "Park Tool, riparare una camera d'aria; road.cc e BikeRadar, riparazioni di emergenza",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Foratura",
+     "1. Smonta la ruota e togli un lato del copertone.\n2. Gonfia la camera e cerca il foro con le labbra, l'orecchio o l'acqua.\n3. Carteggia leggero e pulisci.\n4. Colla sottile, più larga della toppa. Aspetta qualche minuto che asciughi.\n5. Premi forte la toppa per più di un minuto, soprattutto ai bordi.\n6. Passa le dita dentro il copertone: la spina è ancora lì?\n7. Rimonta e gonfia. La pressione è scritta sul fianco."
+    ],
+    [
+     "Senza toppe",
+     "Taglia la camera nel punto del foro e annoda forte i due capi, poi gonfia piano. Senza camera, riempi il copertone di erba ben pressata: ne serve tanta. Vai piano, solo per rientrare."
+    ],
+    [
+     "Catena caduta",
+     "Spingi avanti il cambio per allentarla, appoggiala sui denti in basso e gira i pedali a mano."
+    ]
+   ],
+   "da_verificare": [
+    "Catena caduta"
+   ]
+  },
+  {
+   "id": "auto",
+   "titolo": "Auto e moto che non partono",
+   "parole": [
+    "auto",
+    "moto",
+    "batteria scarica",
+    "cavi",
+    "non parte",
+    "motorino",
+    "macchina",
+    "ruota"
+   ],
+   "fonte": "TCS, cavi d'avviamento; The AA, avvio a spinta; Sicurauto e Codice della Strada, art. 162",
+   "url": "",
+   "avviso": "Batteria gelata, gonfia o che perde liquido: non collegarla.",
+   "sezioni": [
+    [
+     "Batteria scarica: cavi",
+     "1. Le due batterie devono avere la stessa tensione, di solito 12 V. Tutto spento.\n2. Rosso al + scarico, rosso al + carico.\n3. Nero al - carico, nero a un pezzo di metallo nudo del motore scarico, non alla sua batteria: una scintilla può incendiare il gas.\n4. Tieni i cavi lontani da ventola e cinghie. Accendi l'auto carica, poi l'altra.\n5. Stacca prima i neri, poi i rossi."
+    ],
+    [
+     "A spinta",
+     "Solo se è la batteria e solo con cambio manuale. Quadro acceso, seconda, frizione giù. Spingi a passo di corsa, lascia la frizione e ripremila appena parte. Non funziona su molte auto con avvio senza chiave o freno a mano elettrico. Senza motore il freno è duro: mai in discesa ripida o nel traffico."
+    ],
+    [
+     "Fermo in strada",
+     "Quattro frecce, giubbotto prima di scendere, triangolo ad almeno 50 metri. In autostrada aspetta lontano dalla strada, dietro il guard rail, ma prima guarda che di là non ci sia un vuoto. Non spingere l'auto."
+    ]
+   ]
+  },
+  {
+   "id": "nodi",
+   "titolo": "Quattro nodi utili",
+   "parole": [
+    "nodo",
+    "corda",
+    "legare",
+    "bolina",
+    "gassa",
+    "piano",
+    "cima"
+   ],
+   "fonte": "Guida pratica Nightfalls",
+   "url": "",
+   "avviso": "Non usare questi appunti per arrampicare o sollevare persone.",
+   "sezioni": [
+    [
+     "Gassa d'amante",
+     "Un anello che non si stringe.\nFai un occhiello sul tratto lungo. Il capo libero entra dal basso, passa dietro al tratto lungo e rientra nell'occhiello dall'alto. Stringi."
+    ],
+    [
+     "Nodo piano",
+     "Per chiudere un pacco o una fasciatura. Destro sopra sinistro, poi sinistro sopra destro. Non usarlo per unire due corde che devono reggere un peso: può sciogliersi."
+    ],
+    [
+     "Parlato",
+     "Per legare a un palo. Un giro, incrocia sopra, un secondo giro e infila il capo sotto l'incrocio. Tira tutti e due i capi. Sotto carico può scivolare."
+    ],
+    [
+     "Savoia",
+     "Ferma la corda. Forma un otto: occhiello, giro dietro, capo dentro l'occhiello."
+    ]
+   ],
+   "da_verificare": [
+    "*"
+   ],
+   "figure": {
+    "Gassa d'amante": "gassa",
+    "Nodo piano": "piano",
+    "Parlato": "parlato",
+    "Savoia": "savoia"
+   }
+  },
+  {
+   "id": "attrezzi",
+   "titolo": "Riparazioni di fortuna",
+   "parole": [
+    "nastro",
+    "colla",
+    "attrezzi",
+    "riparare",
+    "vite",
+    "fascetta",
+    "strappo",
+    "aggiustare"
+   ],
+   "fonte": "Bob Vila, vite spanata; This Old House, bullone bloccato",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Nastro americano",
+     "Sigilla teli, tubi non in pressione, scarpe, manici. Asciuga e scalda la superficie prima."
+    ],
+    [
+     "Vite spanata",
+     "Metti un elastico largo fra cacciavite e vite, premi forte e gira piano. Va bene anche un po' di paglietta d'acciaio. Se la testa sporge, prendila con una pinza."
+    ],
+    [
+     "Dado bloccato",
+     "Olio penetrante e pazienza. Qualche colpetto di martello sul lato, poi la chiave. Se non cede, altro olio e più attesa."
+    ],
+    [
+     "Kit minimo",
+     "Nastro, fascette, coltellino, pinza, cacciavite, filo di ferro, corda, colla, ago e filo robusto."
+    ]
+   ],
+   "da_verificare": [
+    "Nastro americano",
+    "Kit minimo"
+   ]
+  }
+ ]
+}

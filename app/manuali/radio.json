@@ -1,0 +1,168 @@
+{
+ "id": "radio",
+ "titolo": "Radio e segnali",
+ "icona": "radio",
+ "schede": [
+  {
+   "id": "radio-fm",
+   "titolo": "Radio FM sul Nokia",
+   "parole": [
+    "radio",
+    "fm",
+    "auricolari",
+    "cuffie",
+    "antenna",
+    "stazione",
+    "frequenza",
+    "ascoltare radio"
+   ],
+   "fonte": "Nokia, Manuale d'uso del Nokia 5230, 2010",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Serve il cavo",
+     "Collega gli auricolari: il filo fa da antenna. Poi puoi passare all'altoparlante. La prima volta la Radio del Nokia può cercare da sola le stazioni della zona."
+    ],
+    [
+     "Si sente male",
+     "Mettiti in uno spazio aperto o vicino a una finestra, distendi il cavo e cambia posizione. Nelle opzioni della Radio attiva le frequenze alternative: passa da sola a quella che si sente meglio."
+    ],
+    [
+     "In emergenza",
+     "Rai Radio 1 dà le notizie nazionali. La frequenza cambia da zona a zona: segnala ora in Memoria. La radio dell'auto funziona anche senza corrente in casa."
+    ]
+   ],
+   "da_verificare": [
+    "In emergenza"
+   ]
+  },
+  {
+   "id": "morse",
+   "titolo": "Codice Morse",
+   "parole": [
+    "morse",
+    "sos",
+    "punto linea",
+    "segnale",
+    "alfabeto morse",
+    "codice"
+   ],
+   "fonte": "ITU-R M.1677, International Morse code",
+   "url": "https://www.itu.int/rec/R-REC-M.1677",
+   "avviso": "",
+   "sezioni": [
+    [
+     "SOS",
+     "... --- ...\nTre brevi, tre lunghi, tre brevi, senza pause fra le lettere. In Strumenti > SOS lo fa lo schermo."
+    ],
+    [
+     "Lettere",
+     "A .-   B -...   C -.-.\nD -..   E .   F ..-.\nG --.   H ....   I ..\nJ .---   K -.-   L .-..\nM --   N -.   O ---\nP .--.   Q --.-   R .-.\nS ...   T -   U ..-\nV ...-   W .--   X -..-\nY -.--   Z --.."
+    ],
+    [
+     "Numeri",
+     "1 .----   2 ..---\n3 ...--   4 ....-\n5 .....   6 -....\n7 --...   8 ---..\n9 ----.   0 -----"
+    ],
+    [
+     "Ritmo",
+     "La linea dura tre punti. Fra i segni un punto, fra le lettere tre, fra le parole sette."
+    ]
+   ]
+  },
+  {
+   "id": "segnali",
+   "titolo": "Farsi vedere e sentire",
+   "parole": [
+    "segnale",
+    "fischietto",
+    "specchio",
+    "luce",
+    "elicottero",
+    "aiuto",
+    "farsi trovare",
+    "fumo"
+   ],
+   "fonte": "Segnale alpino di soccorso; Scout Resources; Valtellina Mobile, elicottero e Soccorso alpino; Manuale di sopravvivenza multiservizio USA",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Suono",
+     "6 fischi in un minuto, uno ogni 10 secondi, poi 1 minuto di pausa. Ripeti. Chi ti ha sentito risponde con 3 segnali al minuto. Senza fischietto usa voce, luce o colpi."
+    ],
+    [
+     "Luce",
+     "Lo stesso ritmo vale con la luce: 6 lampi al minuto, oppure SOS. Di giorno riflette il sole qualunque pezzo di vetro o metallo lucido: punta il riflesso verso chi cerca."
+    ],
+    [
+     "A terra",
+     "V: serve aiuto. X: serve un medico. Più grande che puoi, linee dritte, con pietre, rami o vestiti che contrastano con il terreno."
+    ],
+    [
+     "Con l'elicottero",
+     "Braccia alzate a Y: sì, serve aiuto. Un braccio su e uno giù: no. Uno solo segnala, con le spalle al vento. Togli zaini, vestiti e tutto ciò che può volare, accovacciati e non avvicinarti, soprattutto da dietro o dal lato a monte."
+    ]
+   ],
+   "figure": {
+    "A terra": "segnali-terra",
+    "Con l'elicottero": "elicottero"
+   }
+  },
+  {
+   "id": "alfabeto",
+   "titolo": "Alfabeto per telefono e radio",
+   "parole": [
+    "alfabeto",
+    "nato",
+    "fonetico",
+    "compitare",
+    "alfa",
+    "bravo",
+    "lettere"
+   ],
+   "fonte": "NATO, alfabeto fonetico; Italy Review, alfabeto italiano",
+   "url": "https://www.nato.int/",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Internazionale",
+     "A Alfa, B Bravo, C Charlie, D Delta, E Echo, F Foxtrot, G Golf, H Hotel, I India, J Juliett, K Kilo, L Lima, M Mike, N November, O Oscar, P Papa, Q Quebec, R Romeo, S Sierra, T Tango, U Uniform, V Victor, W Whiskey, X X-ray, Y Yankee, Z Zulu."
+    ],
+    [
+     "Italiano",
+     "Ancona, Bologna, Como, Domodossola, Empoli, Firenze, Genova, acca, Imola, i lunga, kappa, Livorno, Milano, Napoli, Otranto, Palermo, cu, Roma, Salerno, Torino, Udine, Venezia, doppia vu, ics, ipsilon, zeta. Le città cambiano da zona a zona: per S va bene anche Savona o Siena."
+    ]
+   ]
+  },
+  {
+   "id": "pmr",
+   "titolo": "Walkie-talkie PMR446",
+   "parole": [
+    "walkie talkie",
+    "pmr",
+    "ricetrasmittente",
+    "canale",
+    "radio portatile",
+    "cb"
+   ],
+   "fonte": "Wikipedia, PMR446; CEPT ECC, decisione (15)05",
+   "url": "https://docdb.cept.org/",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Cosa sono",
+     "Radio portatili da 0,5 watt. Portata reale: poche centinaia di metri in città, qualche chilometro in vista."
+    ],
+    [
+     "Canali",
+     "I primi 8: 446,00625 - 446,01875 - 446,03125 - 446,04375 - 446,05625 - 446,06875 - 446,08125 - 446,09375 MHz. Le radio più recenti ne hanno 16, fino a 446,19375. Se una radio ne ha 8, usate uno dei primi 8."
+    ],
+    [
+     "Accordatevi prima",
+     "Stesso canale, stesso tono, un orario fisso per ascoltare, per esempio i primi 5 minuti di ogni ora. Così risparmiate batteria."
+    ]
+   ]
+  }
+ ]
+}

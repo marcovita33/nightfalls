@@ -1,0 +1,1 @@
+package javax.bluetooth; public class DiscoveryAgent{public static final int GIAC=0x9E8B33;public boolean startInquiry(int a,DiscoveryListener l)throws BluetoothStateException{return false;}public boolean cancelInquiry(DiscoveryListener l){return false;}public int searchServices(int[] a,UUID[] u,RemoteDevice d,DiscoveryListener l)throws BluetoothStateException{return 0;}}

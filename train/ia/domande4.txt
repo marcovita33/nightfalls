@@ -1,0 +1,153 @@
+# scheda/sezione: seconda raccolta, situazioni di ogni giorno raccontate in modi diversi.
+potabile/0: l'acqua della fontana sa di terra|ho riempito la borraccia al torrente|acqua torbida del canale|come uccido i germi nell'acqua|l'acqua della cisterna è buona|bollire l'acqua basta|a che temperatura muoiono i microbi dell'acqua|acqua del lago per cucinare|si può bere l'acqua del condizionatore|purificare acqua in emergenza
+potabile/1: ho le pastiglie di cloro|quanta varechina ci vuole|acqua che sa di cloro|niente fuoco ma ho la candeggina
+potabile/3: borraccia con filtro|filtrare con un panno|filtro a carbone
+trovare-acqua/0: dai tubi non arriva più niente|hanno chiuso l'acquedotto|acqua di riserva in casa|recuperare acqua dai termosifoni|dal rubinetto non scende una goccia
+trovare-acqua/1: come trovo una sorgente|cerco da bere in campagna|seguo gli animali per trovare l'acqua
+trovare-acqua/2: raccogliere la pioggia|posso mangiare la neve|sciogliere la neve per bere
+quanta-acqua/0: quanto devo bere al giorno|quanti litri servono a testa|acqua per il cane|acqua per tre persone per quattro giorni
+quanta-acqua/2: mi resta mezzo litro|come faccio durare l'acqua|razionare l'acqua
+frigo/0: per quanto resta freddo il frigo senza corrente|autonomia del freezer pieno|posso aprire il frigorifero durante il blackout
+frigo/1: il prosciutto è andato a male|carne tiepida la mangio|si sono sciolti i surgelati|il gelato si è sciolto e ricongelato|avanzi rimasti sul tavolo tutta la notte|pesce puzzolente
+frigo/2: il burro resiste fuori dal frigo|quali cibi stanno senza frigo|la marmellata va in frigo
+scorte/0: cosa metto in dispensa|cibo per una settimana senza uscire|alimenti a lunga conservazione|pasta, tonno e poi|viveri per la famiglia
+scorte/2: cucinare senza gas|fornellino in casa|cosa mangio se non posso cucinare
+igiene/0: non ho sapone|come pulisco le mani|gel disinfettante o sapone|come mi lavo con una bottiglia
+igiene/1: il water non scarica|come faccio i bisogni senza acqua|gabinetto di emergenza|secchio come bagno
+igiene/2: dove metto l'immondizia se non la ritirano|spazzatura che puzza
+blackout/0: si è spento tutto anche dai vicini|il quartiere è senza elettricità|non si accende niente|è saltata la rete elettrica|la città è al buio|come capisco se è un guasto mio o di tutti
+blackout/1: cosa stacco durante il blackout|candele o torcia|senza luce da due ore
+blackout/2: siamo senza corrente da un giorno|blackout di più giorni|se la corrente non torna per una settimana
+blackout/3: bloccato nell'ascensore|la cabina è ferma e siamo in tre dentro|le porte dell'ascensore non si aprono|suono l'allarme dell'ascensore
+segnalare-guasto/0: a chi segnalo un guasto elettrico|numero del pronto intervento luce|numero di e-distribuzione|avvisare il fornitore di energia
+segnalare-guasto/2: c'è un filo dell'alta tensione a terra|traliccio caduto|cavi scoperti in strada|un palo della luce è crollato|filo elettrico che pende
+zaino/0: cosa infilo nello zaino|devo evacuare che cosa porto|abbiamo dieci minuti per andarcene|preparare la borsa per scappare|cose da portare se lascio la casa|valigia di emergenza
+terremoto/0: scossa forte adesso|balla tutto|mi butto fuori o sto dentro durante la scossa|cadono le cose dagli scaffali|oscilla il palazzo
+terremoto/2: la scossa è finita|temo altre scosse|dopo la scossa cosa controllo|ho sentito una scossa poco fa|esco dopo il terremoto
+terremoto/3: ho le gambe bloccate dai detriti|la casa mi è crollata addosso|siamo sepolti|non riesco a muovermi, sono sotto un muro
+alluvione/0: il fiume ha rotto l'argine|entra acqua dalla porta|il seminterrato si riempie|acqua alta in casa
+alluvione/1: la strada è un fiume|sono per strada e l'acqua sale|attraverso il ponte con la piena
+alluvione/2: recupero l'auto dal box allagato|scendo in garage a prendere la moto|l'acqua arriva alle portiere
+alluvione/4: è uscita l'allerta della protezione civile|codice arancione|cosa vuol dire allerta gialla
+incendio/0: brucia la cucina|c'è un incendio al piano di sotto|si è incendiata la tenda|sento odore di bruciato e vedo fumo
+incendio/1: il corridoio è pieno di fumo|le scale sono invase dal fumo|il fuoco blocca l'uscita|mi chiudo in stanza con il fuoco fuori
+incendio/2: la padella ha preso fuoco|fiamme dal fornello|l'olio per friggere si è acceso|spengo la pentola con l'acqua
+incendio/4: brucia la pineta|il fuoco si avvicina al campeggio|le fiamme corrono sull'erba secca|incendio vicino alla spiaggia
+gas/0: puzza di uova marce in cucina|ho lasciato aperto il fornello|sento odore di metano|sibila il tubo del gas|odore strano vicino alla caldaia
+maremoto/0: il mare è sparito|l'acqua si è ritirata di colpo dalla riva|ho sentito un terremoto e sono al mare|onda enorme in arrivo
+neve/0: fermi in coda sotto la neve|la bufera ci ha bloccati in autostrada|dormire in auto con la neve
+neve/1: siamo isolati in casa per la neve|il tetto è carico di neve
+fulmini/1: tuona e sono sulla cresta|temporale mentre cammino|sono in bici e lampeggia|in tenda col temporale
+fulmini/2: posso fare la doccia col temporale|stacco la tv col temporale
+batteria/0: il telefonino si spegne subito|mi resta una tacca|come risparmio la carica|la carica dura poco|il cellulare è quasi scarico
+batteria/2: come ricarico senza corrente|ricaricare il nokia in auto
+gps-nokia/0: la posizione non si trova|il gps è lento|quanto ci mette ad agganciare i satelliti|resta fermo su ricerca satelliti|il gps non funziona dentro casa
+gps-nokia/2: cosa significano le barrette dei satelliti|quanti satelliti servono
+permessi/0: il telefono mi chiede sempre il permesso|continua a chiedere consenti accesso
+permessi/1: come tolgo le richieste di autorizzazione|smettere di confermare ogni volta
+trasferire/0: collegare il nokia al computer|cavo usb telefono pc|copiare un libro sul telefono
+trasferire/2: mandare un file col bluetooth
+trasferire/3: aprire un pdf sul nokia|formato dei documenti
+backup/1: come salvo una copia delle note|non voglio perdere le mie note|copia di sicurezza
+privacy/0: l'app va su internet|la app è sicura|mi tracciano
+perso/0: non riconosco più il posto|cammino da ore senza trovare la strada|ho sbagliato sentiero|continuo a passare dallo stesso punto|non so da che parte andare
+perso/1: resto fermo o cammino se mi sono perso|conviene scendere a valle
+perso/2: chi avviso se mi sono smarrito
+stelle/0: dove tramonta il sole|punti cardinali senza bussola|dov'è il sud
+stelle/1: trovare il nord con l'orologio
+stelle/2: bastone e ombra
+stelle/3: qual è la stella del nord|grande carro
+coordinate/0: cosa vogliono dire latitudine e longitudine|come leggo le coordinate|che cosa sono i gradi e i primi
+coordinate/1: come detto la mia posizione|formato delle coordinate|gradi decimali
+distanze/0: quanto ci metto a fare dieci chilometri a piedi|tempo di cammino in salita|a che velocità si cammina
+distanze/2: quanto manca al buio|quante ore di luce restano
+distanze/3: stimare la distanza con il pollice|quanto è lontana quella casa
+mappa/0: la mappa è vuota|come installo le mappe|mappe sulla scheda di memoria
+mappa/1: come ingrandisco la mappa|spostare la mappa
+riparo/0: non torno prima di notte, dove dormo|costruire una capanna|passare la notte all'aperto senza sacco a pelo
+riparo/1: come mi isolo dal terreno|letto di foglie
+riparo/2: ho i vestiti bagnati e fa freddo
+riparo/3: accendere il fuoco con la legna umida|come faccio un falò|fiammiferi bagnati
+radio-fm/0: la radio dice di collegare le cuffie|la fm non parte
+radio-fm/1: si sente male la stazione
+radio-fm/2: che stazione ascolto in emergenza|notizie senza internet
+morse/0: tre punti tre linee tre punti|segnale sos con il fischietto|far lampeggiare la torcia per aiuto|come si batte un sos
+morse/1: alfabeto morse|come si scrive a in morse
+segnali/0: fischiare per farsi trovare|quanti fischi per chiedere aiuto
+segnali/2: scrivere aiuto per terra|segnali con i sassi
+segnali/3: come faccio cenno all'elicottero|braccia a y
+alfabeto/0: alfa bravo charlie|alfabeto della nato|sillabare al telefono|compitare un nome
+alfabeto/1: ancona bari como|a come ancona
+pmr/0: a che distanza arrivano i walkie talkie|radioline|serve la licenza per i walkie talkie
+pmr/1: che canale uso|canale di emergenza radio
+salvavita/0: la luce salta sempre|il differenziale scatta|salta la corrente solo da me|quale elettrodomestico fa saltare la luce
+salvavita/2: ho acceso troppi elettrodomestici|supero la potenza del contatore
+perdita/0: gocciola il soffitto|tubo scoppiato|dove si chiude l'acqua di casa|il lavello perde
+perdita/1: come tappo un tubo bucato|nastro sul tubo
+perdita/2: il rubinetto gocciola|cambiare la guarnizione
+bici/0: ruota sgonfia|mettere la toppa|bucatura
+bici/2: è uscita la catena|la catena della bici si è incastrata
+auto/0: non si mette in moto|collegare due batterie|il motorino d'avviamento fa clic|macchina morta stamattina
+auto/1: partire a spinta
+auto/2: ho l'auto in avaria|gomma scoppiata in tangenziale
+nodi/0: un nodo che non si scioglie|legare una corda a un albero|ormeggiare il gommone|nodo per tirare su una persona
+nodi/1: unire due corde|annodare due cime
+nodi/2: fissare la corda a un palo
+attrezzi/0: aggiustare con lo scotch|nastro telato
+attrezzi/1: la vite gira a vuoto|vite rovinata
+attrezzi/2: il bullone non si svita|dado arrugginito
+attrezzi/3: attrezzi da tenere in casa|cassetta degli attrezzi
+rcp/0: papà non si sveglia e non respira|si è accasciato e non dà segni|non c'è polso|non vedo il torace alzarsi|il vicino è caduto e non risponde a niente|è diventato grigio e non respira|emette un gemito e poi più nulla|la mamma è per terra immobile
+soffocamento/1: un'oliva in gola|non riesce più a respirare mentre mangia|si porta le mani al collo|il cibo gli chiude la gola|sta diventando viola a tavola
+emorragia/0: il taglio non smette di sanguinare|perdo molto sangue dalla gamba|si è squarciato la mano|fiotto di sangue dal braccio|c'è sangue dappertutto|ferita da motosega
+ferite/0: taglio con la carta|scheggia nel dito|caduta in bici, gamba graffiata|come si pulisce una ferita|ferita piccola|escoriazione sul gomito
+ferite/2: striscia rossa sul braccio|da quanto non faccio il tetano
+ustioni/0: vapore bollente sul braccio|ha messo la mano sulla stufa|caffè bollente sulla gamba|mi sono bruciata i capelli e la fronte|il sole mi ha bruciato la schiena|scottata con la piastra|bolla dopo la scottatura
+fratture/0: ha un osso fuori posto|non riesce ad appoggiare il piede dopo la caduta|polso gonfio dopo la caduta|ha sentito crac
+fratture/1: caviglia storta giocando a calcio|ginocchio gonfio|ghiaccio sulla caviglia
+ictus/0: straparla e ha un braccio molle|sorride storto|non trova le parole di colpo|non riesce a sollevare la mano destra|ha un lato addormentato
+ictus/1: ho male al petto|dolore al braccio sinistro|fitte al torace e nausea|mi sento schiacciare il torace|penso di avere un infarto
+allergia/0: orticaria e respiro corto|dopo l'antibiotico si è riempito di macchie|lingua gonfia|mi ha punto un calabrone e mi gira la testa|la faccia si gonfia a vista d'occhio
+diabete/0: ha il diabete e parla strano|zucchero basso|diabetico svenuto|do lo zucchero al diabetico
+diabete/1: respira col fischio|ha l'asma e non trova il ventolin|non riesce a buttare fuori l'aria
+laterale/0: è incosciente ma respira|russa e non si sveglia|ha bevuto troppo e non reagisce|posizione di sicurezza
+laterale/1: si contorce per terra|attacco con bava alla bocca|si è irrigidita e trema tutta|gli metto qualcosa tra i denti
+freddo/0: è bagnato fradicio e trema|assiderato|è pallido, gelido e assonnato|ha passato la notte al gelo|barbone gelato in strada
+freddo/1: le orecchie sono diventate bianche|strofino le dita gelate con la neve|piedi insensibili dal gelo
+caldo/0: è confuso dopo ore al sole|muratore svenuto sotto il sole|pelle rossa e calda, non suda|crampi e mal di testa per il caldo|delira per il caldo
+vipera/0: serpente|un serpentello mi ha morsicato il piede|come riconosco una vipera
+vipera/1: insetto attaccato alla pelle|zecca nel cane e addosso a me
+vipera/2: tentacoli sulla gamba|qualcosa mi ha bruciato in mare
+co/1: siamo tutti intontiti in casa|la caldaia fa una fiamma gialla|nausea a tutta la famiglia con il camino acceso
+avvelenamento/0: ha ingoiato del sapone|il piccolo ha assaggiato lo sgorgatore|ha bevuto da una bottiglia di solvente|ha mandato giù le pasticche del nonno|ha leccato il veleno per topi|ho bevuto per sbaglio l'ammoniaca|la bimba ha mangiato una pianta del salotto
+antiveleni/1: numero antiveleni di napoli|antiveleni foggia|centro veleni di roma
+antiveleni/0: antiveleni torino|antiveleni bergamo|antiveleni pavia
+annegamento/0: un bagnante chiede aiuto|si sbraccia in acqua e va sotto|un bambino è caduto nel canale|uno nuota ma non torna indietro|onde alte e un amico al largo
+denti/0: mi è volato via un dente|una pallonata mi ha tolto un dente|dente davanti perso
+denti/2: si è rotto un pezzo di dente|dente spezzato
+svenimento/0: è impallidita e si è afflosciata|è caduto a terra ma si è svegliato subito|giramento di testa quando mi alzo|ha perso i sensi per pochi secondi
+amputazione/0: la mola gli ha tagliato due dita|si è tranciato un dito nella porta|ha perso un dito col tagliaerba
+farmaci-casa/0: che medicinali conviene avere|cosa non deve mancare tra cerotti e garze|armadietto del bagno
+farmaci-casa/1: quali medicine portare in viaggio
+sopravvivenza/0: siamo tagliati fuori da tutto|priorità in caso di emergenza nella natura|da cosa comincio se sono solo nel nulla
+sopravvivenza/1: non riesco a ragionare per la paura nel bosco
+incidente/0: tamponamento|si sono scontrate due macchine|un'auto si è ribaltata|è successo un incidente davanti a me|un furgone contro un albero
+documenti/0: mi hanno scippato|ladro mi ha preso il portafogli|bloccare il bancomat|denuncia di smarrimento|sono stato derubato
+scaldarsi/0: la caldaia non parte e si gela|coperte e una stanza sola|come tengo calda la casa senza corrente
+energia/2: ricaricare con il sole|pannello solare per il telefono
+energia/3: uso un generatore|gruppo elettrogeno
+nucleare/0: nube radioattiva|incidente in una centrale nucleare|chiudo le finestre per le radiazioni
+nube-tossica/0: odore chimico in tutta la città|è esplosa una cisterna|colonna di fumo nero dalla zona industriale
+vulcano/0: l'etna erutta e cade polvere nera|respirare con la cenere
+orso/1: l'orso mi viene incontro|un orso mi attacca
+orso/2: branco di lupi
+soccorso-montagna/0: mi sono fatto male in ferrata|escursionista ferito|bloccato su una parete
+valanga/2: controllo il pericolo valanghe|bollettino valanghe
+momento-buio/0: la mia vita non ha senso|ho pensieri brutti|sono disperato
+panico/0: respiro troppo veloce|sto impazzendo dalla paura|batte forte il cuore e tremo di ansia
+disidratazione/0: vomito da stamattina|scarica continua|ho preso un virus intestinale
+febbre-bambini/0: bimbo caldo e fiacco|la bambina ha trentotto e mezzo|come abbasso la febbre al figlio
+parto/0: il bambino sta arrivando e siamo a casa|contrazioni fortissime|si vede la testa del bambino
+trauma-cranico/0: caduto dal motorino senza casco|ha preso una pallonata in testa ed è strano|sonnolenza dopo un colpo in testa
+senza-soccorsi: a chi telefono in un'emergenza|chiamo il 118 o il 112
+senza-soccorsi: come spiego dove mi trovo ai soccorritori

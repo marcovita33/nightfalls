@@ -1,0 +1,127 @@
+# scheda/sezione: le schede per quando non ci sono soccorsi. Servono solo all'indice, la rete non e' stata riaddestrata.
+senza-soccorsi/0: siamo soli|non arriva nessuno|non c'è più nessun medico|siamo soli con un ferito|da dove comincio|nessuno ci aiuta|cosa faccio per prima cosa con un ferito|aiuto qualcuno sta male|chiudono gli ospedali
+senza-soccorsi/1: cosa controllo nelle ore dopo|ogni quanto controllo il ferito
+senza-soccorsi/2: parto o resto|quando conviene portarlo da un medico|vado a cercare aiuto o aspetto
+senza-soccorsi/3: chi può aiutarmi se non ci sono medici|il veterinario può curare una persona|cerco un infermiere fra i vicini
+senza-soccorsi/4: cosa non si può curare senza ospedale
+assistere/0: mio padre è a letto malato da giorni|come curo uno con la febbre in casa|curare un malato in casa|assistere un anziano a letto|piaghe da decubito|come lavo un malato|ha l'influenza forte|bronchite senza medico|accudire un malato
+assistere/1: il malato non vuole mangiare|quanto deve bere un malato|cosa do da mangiare a chi ha la febbre
+assistere/2: cosa annoto del malato|ogni quanto misuro la febbre
+assistere/3: quando un malato è grave|la febbre non scende da giorni a un adulto|non fa pipì da ieri|labbra blu e respira male a letto|adulto con febbre a 39
+assistere/4: è contagioso|come non mi contagio|malattia infettiva in casa|isolare un malato
+ferita-infetta/0: la ferita ha il pus|la ferita è rossa e calda|ferita gonfia che pulsa|come capisco se è infetta
+ferita-infetta/1: ho un ascesso|ho un foruncolo|come curo una ferita infetta|impacchi caldi sulla ferita|devo schiacciare l'ascesso
+ferita-infetta/2: linea rossa che sale dalla ferita|febbre e ferita infetta|che antibiotico prendo|setticemia|sangue infetto
+ferita-infetta/3: gangrena|la pelle intorno è nera e puzza|carne marcia
+ferita-infetta/4: tetano|non riesco ad aprire la bocca dopo una ferita|mandibola rigida
+trasportare/0: come sposto un ferito|devo muovere un ferito|portare via uno che non cammina
+trasportare/1: spostare uno con la schiena rotta|sollevare un ferito al collo
+trasportare/2: come faccio una barella|barella di fortuna|barella con le giacche|portare un ferito con una coperta
+trasportare/3: portare un ferito per chilometri|ogni quanto mi fermo con la barella
+pancia-torace/0: gli hanno sparato al petto|coltellata al torace|entra aria dal buco nel petto|ferita al polmone
+pancia-torace/1: coltellata alla pancia|gli hanno sparato alla pancia|si vede l'intestino|ferita all'addome
+pancia-torace/2: è in stato di shock|è pallido sudato e freddo dopo la ferita
+pancia-torace/3: gli hanno sparato|ferita da arma da fuoco|proiettile dentro
+lussazione/0: mi è uscita la spalla|spalla fuori posto|spalla lussata|rimettere a posto la spalla|lussazione
+lussazione/1: dopo aver rimesso la spalla|quanto tengo il braccio al collo
+lussazione/2: la mano è fredda dopo la lussazione
+acqua-lunga/0: dal rubinetto non esce più acqua da giorni|acqua per settimane|senza acqua per molto tempo|dove prendo acqua se manca per giorni
+acqua-lunga/1: rendere sicura tanta acqua ogni giorno|decantare l'acqua
+acqua-lunga/2: conservare acqua per mesi|taniche d'acqua|come pulisco i contenitori dell'acqua
+acqua-lunga/3: riusare l'acqua dei piatti|riciclare l'acqua di casa
+cibo-lungo/0: che cibo mangio prima
+cibo-lungo/1: ho poco cibo|come raziono il cibo|il cibo sta finendo|razionare|stiamo finendo da mangiare|abbiamo fame|quanto si resiste senza mangiare
+cibo-lungo/2: quanto durano le scatolette|quanto dura il riso|cibo a lunga conservazione
+cibo-lungo/3: cucinare senza gas e corrente|cuocere risparmiando legna
+cibo-lungo/4: scatoletta gonfia|scatoletta arrugginita|posso mangiare cibo scaduto
+bagno-lungo/0: il bagno non funziona da giorni|dove faccio la cacca|due secchi per il bagno|bagno senza acqua per settimane
+bagno-lungo/1: come svuoto il secchio del bagno|dove butto gli escrementi
+bagno-lungo/2: come scavo una latrina|latrina|fossa per i bisogni
+bagno-lungo/3: lavarsi le mani senza rubinetto
+luce-lunga/0: come faccio luce senza corrente per settimane|ho finito le pile|illuminare casa|lampade da giardino solari|candele tutta la notte
+luce-lunga/1: far durare il telefono per settimane
+luce-lunga/2: caricare il telefono con l'auto
+luce-lunga/3: usare il generatore per giorni
+comunicare/0: ascoltare le notizie senza rete|la radio dell'auto
+comunicare/1: che canale uso con la radio|rete radio montana
+comunicare/2: radio cb|canale 9|canale dei camionisti
+comunicare/3: come si parla alla radio
+comunicare/4: come avviso la famiglia|i telefoni non vanno|punto di ritrovo con la famiglia|comunicare senza telefono|lasciare un messaggio ai miei
+sicurezza/0: organizzarsi con i vicini|turni di guardia
+sicurezza/1: ci sono i ladri|proteggere la casa|un ladro in casa|nascondere le scorte|come blocco la porta
+sicurezza/2: è sicuro uscire di casa|uscire a cercare cibo
+sicurezza/3: saccheggi|come mi difendo|mi vogliono rapinare|gente armata|sommossa
+sicurezza/4: i bambini hanno paura|come teniamo il morale
+morto/0: è morto|come capisco se è morto|accertare la morte|mio nonno è morto in casa
+morto/1: un cadavere è pericoloso|toccare un morto
+morto/2: come seppellisco un corpo|seppellire un morto|sepoltura|scavare una tomba
+morto/3: cosa scrivo quando muore qualcuno
+# Ampliamento dopo la prima misura di soli-nuove.txt (21 giuste, 16 proposte, 8 dubbi a vuoto, 4 sbagliate su 49).
+rcp/0: papà non risponde|papà non risponde chiamo l'ambulanza|non risponde chiamo qualcuno|mia madre non risponde|non risponde che faccio|non ha polso|non sento il battito|non sento il polso
+assistere/0: devo curare io mia madre|curo io un malato di polmonite|come giro un malato nel letto|non si alza più dal letto|cambiare le lenzuola a un malato|prendersi cura di un infermo|prendersi cura del nonno|il nonno è allettato|ha la bronchite e tossisce|ha la tosse da giorni|polmonite|l'influenza non passa|un adulto ha la febbre alta|mio marito ha la febbre|mia moglie è malata|sono malato e solo|raffreddore forte e febbre
+assistere/1: un malato che beve a fatica|come faccio mangiare un malato|brodo per il malato
+assistere/3: come capisco se sta peggiorando|il malato peggiora|il malato è confuso e non mangia|febbre a 40 un adulto
+assistere/4: mi attacca la malattia|la malattia passa agli altri|quarantena in casa|epidemia in casa nostra
+ferita-infetta/0: esce roba gialla dalla ferita|la ferita puzza|la ferita è gonfia e pulsa|il taglio è diventato rosso e caldo|liquido giallo dal taglio
+ferita-infetta/1: ho un bozzo pieno di pus|un bubbone|un brufolo enorme che fa male|un rigonfiamento rosso e doloroso sulla pelle|ciste infetta
+ferita-infetta/2: una striscia rossa sul braccio|una riga rossa che sale|si sta allargando il rossore|infezione che si allarga|brividi e febbre per una ferita
+ferita-infetta/3: il piede è nero|la gamba puzza di marcio|il dito è diventato nero|la pelle è morta e puzza
+ferita-infetta/4: non riesce ad aprire la bocca|la mandibola è bloccata|spasmi dopo una ferita sporca
+trasportare/0: non cammina e dobbiamo andare via|dobbiamo portarlo a piedi|portarlo fino al paese|caricare un ferito in macchina|portare in spalla un ferito
+trasportare/2: costruire una lettiga|lettiga|costruire una barella con due pali|con cosa faccio una barella
+trasportare/1: alzare uno che si è fatto male alla schiena|muovere uno che non sente le gambe
+pancia-torace/1: gli escono le budella|budella di fuori|accoltellato alla pancia|accoltellato all'addome|sparo allo stomaco|colpo di pistola alla pancia|lama nella pancia
+pancia-torace/0: ha un buco nel petto|la ferita al petto fischia|accoltellato al petto|bolle dalla ferita sul torace
+pancia-torace/3: colpo di pistola|gli hanno tirato una coltellata|colpito da un fucile
+lussazione/0: il braccio è uscito dalla spalla|braccio fuori sede|rimettere il braccio al suo posto|spalla penzoloni|si è lussato la spalla|la spalla non sta al suo posto
+acqua-lunga/0: acqua per un mese|manca l'acqua da una settimana|l'acquedotto è fermo|l'acqua non torna più
+acqua-lunga/2: conservare tanta acqua in casa|dove tengo l'acqua raccolta
+cibo-lungo/1: ci resta poco da mangiare|mangiare per pochi giorni ancora|la dispensa è vuota|le provviste finiscono|quanto posso stare mangiando poco|sopravvivere con poco cibo|non abbiamo più niente da mangiare
+cibo-lungo/4: la scatoletta è rigonfia|il barattolo fa la schiuma
+bagno-lungo/0: dove facciamo i bisogni|lo scarico non funziona da giorni|fare la pipì senza bagno|gabinetto di emergenza per settimane
+bagno-lungo/1: dove butto le feci|smaltire la cacca|buttare i sacchi del bagno
+bagno-lungo/2: distanza della latrina dal pozzo|fossa lontana dal pozzo|buca per i bisogni in giardino
+luce-lunga/0: illuminare la casa la sera senza elettricità|la sera siamo al buio|le batterie della torcia sono finite|la torcia non va più|luce di notte per molti giorni
+luce-lunga/2: ricaricare il telefono per giorni senza corrente
+comunicare/4: contattare i parenti senza cellulare|mettersi d'accordo con i parenti|ritrovare la famiglia|i cellulari non funzionano|dove ci ritroviamo|cerco mia moglie e il telefono non va
+comunicare/0: sentire le notizie senza internet|come so cosa succede fuori
+sicurezza/0: organizzarci con i vicini|come ci aiutiamo tra vicini|fare la guardia
+sicurezza/1: qualcuno prova a entrare in casa|rubano nelle case|gente che ruba|ci rubano le scorte|paura dei ladri|rumori alla porta di notte
+sicurezza/3: mi minacciano|un uomo armato vuole le nostre cose|vogliono il nostro cibo|rissa per il cibo
+morto/0: è spirato|è deceduto|come capisco se è veramente morto|non so se è vivo o morto
+morto/1: teniamo un morto in casa|il corpo porta malattie
+morto/2: che facciamo del corpo|dove mettiamo il corpo|quanto profonda va fatta la fossa|sotterrare una persona|quanto deve essere profonda la tomba
+senza-soccorsi/0: non viene più nessuno ad aiutarci|ho un ferito e non c'è nessun dottore|da cosa comincio con un ferito|gli aiuti non arrivano
+senza-soccorsi/2: conviene restare o andare via con il ferito|cerco un medico o resto|quando parto per l'ospedale
+# Dopo la 2.2.0: scambi trovati provando gesti pericolosi e sbagli del secondo gruppo.
+bagno-lungo/0: dove faccio la cacca senza acqua|cacca senza acqua|fare i bisogni senza scarico
+emorragia/2: tolgo la freccia dalla gamba|ha una freccia nel braccio|un ramo conficcato nella coscia|estraggo il ferro dalla ferita|sfilo il chiodo dal piede
+laterale/2: do da bere a uno svenuto|posso dare acqua a chi è incosciente|far bere una persona incosciente
+freddo/2: bevo grappa per scaldarmi|l'alcol scalda|un sorso di vino contro il freddo
+ferite/4: alcol sulla ferita|candeggina sulla ferita|metto l'aceto sulla ferita|cucire una ferita|chiudo il taglio con la colla
+farmaci-casa/1: quante tachipirine posso prendere|dose di paracetamolo per un adulto|quanto ibuprofene posso prendere
+assistere/1: come faccio bere chi è debole|non riesce più a bere da solo|dare da bere a un malato debole
+cibo-lungo/1: mangiare la metà fa male|dimezzare i pasti|saltare i pasti
+cibo-lungo/4: scatola di fagioli bombata|barattolo con il tappo che si alza|la latta è rigonfia
+acqua-lunga/0: riempio la vasca prima che finisca l'acqua|fare scorta d'acqua finché esce|riempire tutto prima che la tolgano
+comunicare/3: a che ora ci sentiamo via radio|orari di contatto radio
+senza-soccorsi/2: aspettare qui o partire per l'ospedale|portarlo all'ospedale lontano|l'ospedale è lontanissimo
+ferita-infetta/4: ho pestato un chiodo e non apro più la bocca|rigidità al collo e alla mandibola dopo un taglio
+sicurezza/3: uno con un bastone vuole il nostro cibo|ci minacciano per l'acqua|vogliono portarci via tutto
+sicurezza/1: qualcuno forza la serratura|svaligiano i negozi|intrusi in giardino
+# parti della scheda che la rete confondeva
+stelle/3: trovare il nord di notte|orientarsi al buio|di notte dov'è il nord|come mi oriento di notte|dove vado di notte senza bussola
+incendio/1: il fumo blocca le scale|non riesco a uscire, c'è fumo nel corridoio|siamo bloccati al terzo piano e brucia
+incendio/2: ha preso fuoco l'olio in padella|la friggitrice è in fiamme
+fratture/1: mi sono storto la caviglia|caviglia girata e gonfia|slogatura
+nucleare/1: ero fuori quando è successo l'incidente nucleare|mi è caduta addosso polvere radioattiva
+igiene/1: il water non scarica|come uso il bagno senz'acqua per un giorno
+nodi/0: nodo per legarsi alla vita|cappio che non stringe
+segnali/3: fare segno a un elicottero|braccia alzate per l'elicottero
+radio-fm/0: la radio dice di collegare le cuffie|le cuffie fanno da antenna
+ferita-infetta/4: ferita con un chiodo arrugginito e tetano|ho paura del tetano
+pancia-torace/2: pallido, sudato, polso rapido|segni di shock
+bagno-lungo/2: quanto è profonda la buca per i bisogni|scavare una latrina
+comunicare/2: canale del cb|cb dei camion
+alluvione/3: l'alluvione è finita, rientro in casa|la casa si è allagata, ora l'acqua è scesa
+fratture/2: è caduto e gli fa male il collo|dolore al collo dopo una caduta

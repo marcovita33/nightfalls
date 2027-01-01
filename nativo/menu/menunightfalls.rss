@@ -1,0 +1,15 @@
+// Nome e icona mostrati nel menu del telefono.
+NAME NFMN
+
+#include <appinfo.rh>
+
+RESOURCE LOCALISABLE_APP_INFO r_app_localisable_app_info
+    {
+    short_caption = "Menu Nightfalls";
+    caption_and_icon = CAPTION_AND_ICON_INFO
+        {
+        caption = "Menu Nightfalls";
+        number_of_icons = 1;
+        icon_file = "\\resource\\apps\\menunightfalls_aif.mif";
+        };
+    }

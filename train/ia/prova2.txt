@@ -1,0 +1,77 @@
+# Secondo gruppo di controllo, scritto dopo aver finito le domande di addestramento e misurato una volta sola.
+potabile: abbiamo solo acqua di stagno|per quanti minuti la faccio bollire
+trovare-acqua: borraccia vuota in mezzo alla campagna
+quanta-acqua: quante bottiglie compro per cinque giorni in due
+frigo: gli yogurt sono ancora buoni dopo una notte senza luce|la bistecca nel congelatore si è ammorbidita
+scorte: legumi in scatola, riso, che altro prendo
+igiene: come mi pulisco se l'acqua è poca|la tazza del bagno è piena e non scende
+blackout: le lampadine non si accendono in nessuna casa della via|siamo appesi tra il terzo e il quarto piano
+segnalare-guasto: un albero è finito sui fili della luce
+zaino: l'esercito ci fa sgomberare, che mi porto dietro
+terremoto: i bicchieri tintinnano e il muro ondeggia|mi è caduto addosso il solaio
+alluvione: la cantina si sta riempiendo|il sottopasso è pieno d'acqua, passo lo stesso con l'auto?
+incendio: è partito un incendio dalla friggitrice|fumo denso sul pianerottolo|mi sta bruciando la manica
+gas: sento una puzza strana e i fornelli sono spenti ma aperti
+maremoto: la spiaggia si è allungata di colpo e il mare è lontano
+neve: l'auto è sepolta e nevica ancora
+fulmini: siamo in cima e si sentono i tuoni
+batteria: come arrivo a domani con il 10 per cento di carica
+gps-nokia: aspetto da venti minuti e non aggancia nessun satellite
+trasferire: vorrei mettere un manuale in pdf sul telefono
+backup: se perdo il telefono perdo anche gli appunti?
+perso: ho lasciato il sentiero e ora è tutto uguale|sono solo nel bosco e non so tornare alla macchina
+stelle: è notte e voglio andare verso nord
+coordinate: come leggo questi numeri con i gradi
+distanze: tra quanto fa buio
+riparo: ci tocca dormire fuori e non abbiamo la tenda|come accendo la legna senza accendino
+radio-fm: si sente solo fruscio alla radio
+morse: come si fa la esse in morse
+segnali: come attiro l'attenzione di un elicottero
+alfabeto: come detto il mio cognome alla radio
+pmr: le ricetrasmittenti quanto lontano arrivano
+salvavita: ogni volta che accendo il phon va via la luce solo da me
+perdita: piove dal soffitto del bagno perché c'è un tubo rotto
+bici: ho preso un chiodo con la ruota davanti
+auto: giro la chiave e non succede niente
+nodi: come fisso la cima alla bitta
+attrezzi: non riesco a togliere una vite perché la testa è consumata
+rcp: il signore del terzo piano è steso a terra e non respira|premo al centro del petto ma quanto veloce
+soffocamento: ha una caramella in gola e non esce la voce|si è strozzata con l'uva e non riesce a tossire
+emorragia: dal polpaccio esce sangue a schizzi|la benda è già zuppa di sangue
+ferite: mi sono fatto un taglietto con la latta|la crosta è gonfia e giallastra
+ustioni: ho preso la teglia senza guanto|le è arrivato addosso il brodo bollente
+fratture: è inciampata e il polso ha una forma strana|ho poggiato male la caviglia sul marciapiede
+ictus: di colpo la zia non riesce a parlare e le pende un labbro|papà ha un peso sul petto e suda
+allergia: dopo un'ape gli si chiude la gola|ha la bocca gonfia dopo le arachidi
+diabete: mio fratello ha fatto troppa insulina|non trova l'inalatore e respira a fatica
+laterale: ha gli spasmi e la bava|non risponde ma il respiro è regolare
+freddo: lo abbiamo ripescato dal fiume a gennaio ed è gelido|ho le punte delle dita bianche e senza sensibilità
+caldo: ha corso a mezzogiorno in agosto e ora sragiona
+vipera: qualcosa mi ha morso tra i sassi e ci sono due segni|ho trovato un parassita piantato nella gamba
+co: con la stufetta accesa ci è venuto a tutti mal di testa
+avvelenamento: mia figlia ha succhiato una capsula del detersivo|il nonno ha preso il doppio delle pastiglie
+antiveleni: che numero faccio a Milano se uno ha preso un veleno
+funghi: ieri abbiamo cenato con i funghi e oggi vomitiamo
+annegamento: il bagnante non riesce più a tornare
+parto: le contrazioni sono vicinissime e l'ospedale è lontano
+febbre-bambini: la neonata ha trentotto e cinque
+trauma-cranico: ha preso una testata e adesso vomita
+denti: il dente davanti è uscito tutto intero
+panico: mi sembra di morire ma il medico dice che è ansia
+momento-buio: non vedo più una via d'uscita e penso di uccidermi
+svenimento: si è accasciata in chiesa per il caldo e poi si è ripresa|perdo sangue da una narice
+folgorazione: ha infilato un cacciavite nella presa ed è volato indietro
+amputazione: come trasporto la falange tagliata
+disidratazione: vado in bagno di continuo e sono debole
+farmaci-casa: che cosa metto nella scatola dei medicinali
+sopravvivenza: l'aereo è caduto nella giungla, che faccio
+soccorso-montagna: il mio compagno di cordata si è rotto una gamba in quota
+valanga: la neve si è staccata e ha coperto un amico
+orso: un orso bruno a venti metri da me
+vulcano: scende polvere scura dal cratere
+incidente: una moto è finita contro un guardrail
+nube-tossica: c'è stata un'esplosione all'impianto chimico
+nucleare: le sirene annunciano radiazioni
+documenti: mi è sparito il portafoglio con la patente
+energia: con una batteria esterna quante volte carico il telefono
+scaldarsi: i caloriferi sono gelidi e fuori nevica

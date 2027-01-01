@@ -1,0 +1,166 @@
+{
+ "id": "ai-fuori",
+ "titolo": "Montagna e natura",
+ "icona": "map",
+ "schede": [
+  {
+   "id": "sopravvivenza",
+   "titolo": "Sopravvivere fuori: le priorità",
+   "parole": [
+    "sopravvivere",
+    "sopravvivenza",
+    "bosco",
+    "dispersi",
+    "priorità",
+    "natura",
+    "isolato"
+   ],
+   "fonte": "US Forest Service e National Weather Service",
+   "url": "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+   "sezioni": [
+    [
+     "In che ordine",
+     "1. Fermati e metti al sicuro te e gli altri.\n2. Cura le ferite, anche piccole.\n3. Proteggiti da freddo, vento o sole.\n4. Fatti trovare: fai segnali, resta visibile.\n5. Trova acqua.\n6. Il cibo viene per ultimo."
+    ],
+    [
+     "Fermati e pensa",
+     "La cosa più pericolosa è il panico. Siediti, bevi, ricorda da dove sei passato. Non muoverti finché non hai una ragione precisa per farlo."
+    ],
+    [
+     "Quando restare fermo",
+     "Se sta facendo buio, se sei ferito, se sei stanco o se non sei sicuro della strada. Seguire un torrente in discesa è l'ultima scelta: è pericoloso."
+    ],
+    [
+     "Piante e bacche",
+     "Non mangiare piante, bacche o funghi che non conosci con certezza."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "soccorso-montagna",
+   "titolo": "Chiedere soccorso in montagna",
+   "parole": [
+    "montagna",
+    "soccorso alpino",
+    "elicottero",
+    "georesq",
+    "escursione",
+    "rifugio",
+    "sentiero"
+   ],
+   "fonte": "Corpo Nazionale Soccorso Alpino e Speleologico, Geopop",
+   "url": "https://www.geopop.it/emergenza-in-montagna-quale-numero-chiamare-e-come-comunicare-con-lelisoccorso/",
+   "sezioni": [
+    [
+     "Chi chiamare",
+     "Se il telefono prende, chiama il rifugio più vicino o chi può raggiungerti. Leggi le coordinate dalla schermata GPS. Di' quante persone siete, chi è ferito, che tempo fa e se vicino ci sono cavi o teleferiche."
+    ],
+    [
+     "Se non prende",
+     "Fai 6 segnali al minuto, uno ogni 10 secondi, con fischietto, luce o voce. Pausa di un minuto e ripeti. Chi ti ha sentito risponde con 3 segnali al minuto."
+    ],
+    [
+     "Quando arriva l'elicottero",
+     "Metti le braccia a Y: vuol dire sì, serve aiuto. Tieni il vento alle spalle, fissa gli oggetti leggeri e non avvicinarti finché non te lo dicono. Un braccio su e uno giù vuol dire no."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "valanga",
+   "titolo": "Valanga",
+   "parole": [
+    "valanga",
+    "slavina",
+    "artva",
+    "sepolto",
+    "neve",
+    "sci",
+    "travolto"
+   ],
+   "fonte": "Soccorso Alpino, vademecum valanghe",
+   "url": "https://www.montagna.tv/116812/",
+   "sezioni": [
+    [
+     "Se ti travolge",
+     "Stacca gli sci, cerca di restare in superficie e proteggi bocca e naso con le mani per tenerti uno spazio d'aria."
+    ],
+    [
+     "Se un compagno è sepolto",
+     "1. Guarda dove è sparito. Controlla che non scenda altra neve.\n2. Cerca subito: i primi 15 minuti sono decisivi. Metti l'ARTVA in ricezione, guarda e ascolta.\n3. Sonda, poi scava dal lato a valle.\n4. Libera per primi bocca, naso e torace. Se non respira, inizia la rianimazione."
+    ],
+    [
+     "Prima di uscire",
+     "Leggi il bollettino valanghe. Ognuno porta ARTVA acceso, pala e sonda. Distanza di almeno 10 metri fra le persone, uno alla volta nei tratti ripidi."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "orso",
+   "titolo": "Orso, lupo e cinghiale",
+   "parole": [
+    "orso",
+    "lupo",
+    "cinghiale",
+    "animali selvatici",
+    "incontro",
+    "branco",
+    "aggressione"
+   ],
+   "fonte": "Provincia autonoma di Trento, Grandi carnivori",
+   "url": "https://grandicarnivori.provincia.tn.it/",
+   "sezioni": [
+    [
+     "Orso",
+     "Non correre. Se non ti ha visto, torna indietro in silenzio. Se ti ha visto, resta fermo e parla con voce calma, poi allontanati piano."
+    ],
+    [
+     "Se l'orso attacca",
+     "Sdraiati a faccia in giù, mani intrecciate dietro il collo, zaino sulle spalle. Resta immobile finché non se n'è andato. Poi cura le ferite: sono morsi, vanno lavate a lungo e lasciate aperte."
+    ],
+    [
+     "Lupo",
+     "Parla forte, resta calmo e allontanati senza correre. Tieni il cane al guinzaglio."
+    ],
+    [
+     "Cinghiale",
+     "Non avvicinarti, soprattutto se ci sono i piccoli, e non dargli cibo. Lasciagli una via di fuga e allontanati piano. Tieni il cane al guinzaglio."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "vulcano",
+   "titolo": "Eruzione e cenere",
+   "parole": [
+    "vulcano",
+    "eruzione",
+    "cenere",
+    "lava",
+    "etna",
+    "vesuvio",
+    "campi flegrei",
+    "stromboli"
+   ],
+   "fonte": "Protezione Civile, Io non rischio",
+   "url": "https://eventi.protezionecivile.gov.it/static/c2828dd8a06a45e69e3be33238647783/sfogliabile-multirischio-inr_0.pdf",
+   "sezioni": [
+    [
+     "Se cade cenere",
+     "Resta al chiuso con porte e finestre chiuse. Se devi uscire copri naso e bocca con una mascherina e proteggi gli occhi."
+    ],
+    [
+     "Se arriva l'ordine di evacuare",
+     "Parti subito e segui i percorsi indicati. Porta documenti, medicine, acqua."
+    ],
+    [
+     "Gas e isole",
+     "Evita cantine, garage e punti bassi: lì si accumulano i gas. A Stromboli, se c'è un'esplosione o la sirena, allontanati dalla costa e vai verso l'alto."
+    ]
+   ],
+   "avviso": ""
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "id": "nokia",
+ "titolo": "Il tuo Nokia",
+ "icona": "tel",
+ "schede": [
+  {
+   "id": "batteria",
+   "titolo": "Far durare la batteria",
+   "parole": [
+    "batteria",
+    "autonomia",
+    "carica",
+    "scarica",
+    "risparmio",
+    "durata",
+    "caricare"
+   ],
+   "fonte": "Nokia, Manuale d'uso del Nokia 5230, 2010",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Consuma meno",
+     "Luminosità al minimo, luce che si spegne presto, Bluetooth spento, GPS solo quando serve. Nelle impostazioni di rete scegli solo GSM: cercare il 3G consuma. Chiudi le app con una pressione lunga del tasto Menu. Senza campo usa il profilo Offline."
+    ],
+    [
+     "Con profilo Offline",
+     "GPS, mappe, manuali e note funzionano. Chiamate e messaggi no, tranne il numero di emergenza."
+    ],
+    [
+     "Ricaricare",
+     "Spento carica più in fretta. Al freddo tieni il telefono in una tasca interna. Dopo mesi fermo, lascialo in carica qualche minuto prima di accenderlo."
+    ]
+   ],
+   "da_verificare": [
+    "Ricaricare"
+   ]
+  },
+  {
+   "id": "gps-nokia",
+   "titolo": "GPS più veloce",
+   "parole": [
+    "gps",
+    "satelliti",
+    "non prende",
+    "posizione",
+    "agganciare",
+    "lento",
+    "segnale gps",
+    "antenna",
+    "non trova"
+   ],
+   "fonte": "Nokia, Manuale d'uso del Nokia 5230, 2010",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Aggancio",
+     "All'aperto, con il cielo libero e fermo. Servono almeno 4 satelliti per la prima posizione. La prima volta può richiedere diversi minuti."
+    ],
+    [
+     "Impostazioni",
+     "Menu > Impostazioni > Telefono > Posizione, oppure Applicazioni > Posizione: nei metodi lascia attivo GPS integrato. Il GPS assistito è più rapido ma usa la rete dati."
+    ],
+    [
+     "Leggere le barre",
+     "Ogni barra è un satellite. Alta e piena: segnale buono. Se sono vuote, spostati da muri e alberi."
+    ],
+    [
+     "In un blackout",
+     "I satelliti continuano a funzionare: non dipendono dalla corrente della tua zona."
+    ]
+   ],
+   "da_verificare": [
+    "*"
+   ]
+  },
+  {
+   "id": "permessi",
+   "titolo": "Troppe richieste di permesso",
+   "parole": [
+    "permesso",
+    "consenti",
+    "autorizzazione",
+    "chiede sempre",
+    "sicurezza",
+    "avviso",
+    "impostazioni applicazione"
+   ],
+   "fonte": "Nokia, Manuale d'uso del Nokia 5230, 2010",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Perché",
+     "Nightfalls non ha una firma a pagamento, quindi Symbian chiede conferma per file e posizione."
+    ],
+    [
+     "Come ridurle",
+     "Impostazioni > Gestione applicazioni > App. installate. Seleziona Nightfalls, poi Opzioni > Impostazioni. Scegli «Chiedi la prima volta» per lettura e scrittura dati utente e per la posizione. I nomi dei menu possono cambiare con la versione."
+    ]
+   ],
+   "da_verificare": [
+    "*"
+   ]
+  },
+  {
+   "id": "trasferire",
+   "titolo": "Passare file dal PC",
+   "parole": [
+    "pc",
+    "computer",
+    "bluetooth",
+    "cavo",
+    "usb",
+    "copiare",
+    "trasferire",
+    "file",
+    "memoria di massa",
+    "microsd"
+   ],
+   "fonte": "Nokia, Manuale d'uso del Nokia 5230, 2010",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Cavo",
+     "Collega il cavo micro USB e scegli Memoria di massa. La microSD appare come un disco. Espelli prima di staccare."
+    ],
+    [
+     "Lettore di schede",
+     "È il modo più veloce per le mappe. Spegni il telefono, oppure premi il tasto di accensione e scegli Rimuovi memory card. Poi togli la scheda e copia la cartella Nightfalls."
+    ],
+    [
+     "Bluetooth",
+     "Va bene per il JAR e i testi. Il file arriva in Messaggi > Ricevuti."
+    ],
+    [
+     "Documenti",
+     "Nightfalls importa TXT, MD e CSV in UTF-8. Converti prima PDF e Word in testo."
+    ]
+   ],
+   "da_verificare": [
+    "Bluetooth"
+   ]
+  },
+  {
+   "id": "backup",
+   "titolo": "Salvare le tue note",
+   "parole": [
+    "backup",
+    "esportare",
+    "perdere note",
+    "copia",
+    "salvare",
+    "cancellare",
+    "disinstallare"
+   ],
+   "fonte": "Guida pratica Nightfalls",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Perché",
+     "Se disinstalli l'app, note, luoghi e liste si cancellano."
+    ],
+    [
+     "Come",
+     "Memoria > Esporta scrive tutto in un file TXT nella cartella Nightfalls della microSD. Copialo ogni tanto sul PC."
+    ],
+    [
+     "Attenzione",
+     "Il file si legge senza password e contiene anche le posizioni salvate."
+    ]
+   ]
+  },
+  {
+   "id": "privacy",
+   "titolo": "Privacy di Nightfalls",
+   "parole": [
+    "privacy",
+    "dati",
+    "internet",
+    "sicurezza",
+    "posizione",
+    "condividere",
+    "offline"
+   ],
+   "fonte": "Guida pratica Nightfalls",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Niente rete",
+     "L'app non usa Internet. Domande, note e posizioni restano nel telefono."
+    ],
+    [
+     "Cosa esce",
+     "Solo quello che esporti tu o che detti a qualcuno."
+    ]
+   ]
+  }
+ ]
+}

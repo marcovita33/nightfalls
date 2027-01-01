@@ -1,0 +1,47 @@
+# Emergenze, gruppo C: scritte in fretta, sgrammaticate, vaghe o lunghe. Scritto senza guardare le risposte, poi usato per correggere.
+rcp: aiuto nn respira|mio padre e morto forse nn so cosa fare è li per terra/laterale/svenimento|nn ce battito|stavamo guardando la partita e di colpo è caduto giu con gli occhi aperti e fa versi strani ogni tanto/laterale/svenimento
+soffocamento: si strozza!!|a mangiato troppo in fretta e nn respira piu diventa blu|la nocciolina è andata nel tubo sbagliato
+emorragia: sangue dappertutto|si è aperto il polso con un vetro|nn si ferma il sangue
+ferite: taglio profondo da punti?/emorragia|taglietto|graffio di gatto infetto/vipera/ferita-infetta
+ustioni: brucia tantissimo ho preso il tubo della marmitta|vescica da scottatura|olio caldo in faccia
+fratture: credo sia rotto|caviglia gonfia|nn muove piu il collo dopo il tuffo|spalla uscita/lussazione
+ictus: nonna parla strano|dolore petto|infarto|mio nonno ha la faccia storta e nn capisce quello che gli dico
+allergia: si gonfia tutto|shock anafilattico|puntura calabrone nn respira/vipera/rcp
+diabete: zuccheri bassi|asma forte|diabetico svenuto/laterale/svenimento
+laterale: trema per terra e si morde la lingua|epilessia|svenuto ma il petto si alza e si abbassa
+freddo: assideramento|labbra blu dal freddo|dita congelate
+caldo: colpo di calore|troppo sole sta male|sviene dal caldo/svenimento
+vipera: serpente!|zecca|punto da un riccio di mare|morso cane
+co: stufa a pellet mal di testa nausea tutti in casa|monossido|sonnolenza strana dopo aver acceso il barbecue dentro
+avvelenamento: a bevuto detersivo/antiveleni|pasticche ingoiate dal bimbo/antiveleni|veleno per topi/antiveleni
+senza-soccorsi: ambulanza|numero emergenza|soccorsi
+funghi: funghi velenosi|mal di pancia dopo i funghi
+annegamento: sta annegando|affoga
+trauma-cranico: botta in testa|testata contro il palo e vede doppio|caduta dalle scale ha un bernoccolo enorme
+parto: partorisce|contrazioni forti siamo a casa da soli
+febbre-bambini: febbre bimbo|bambino 40 di febbre trema
+denti: dente rotto
+panico: ansia forte|attacco di panico
+momento-buio: voglio morire|nn ce la faccio piu|basta mi ammazzo
+svenimento: sangue naso|sto per svenire
+folgorazione: corrente presa in mano|folgorato
+amputazione: dito staccato
+disidratazione: diarrea|vomito da ieri
+incidente: incidente in autostrada|uno in moto è volato sull'asfalto
+incendio: fuoco|casa in fiamme|fumo ovunque nn vedo niente|la pentola ha preso fuoco|incendio boschivo vicino
+gas: puzza gas|sento il gas cosa nn devo fare
+terremoto: terremoto adesso|scossa/folgorazione|bloccato sotto le macerie|dopo il terremoto
+alluvione: esondazione|acqua in strada fino alle ginocchia|sono in auto e sale l'acqua
+maremoto: tsunami|mare che si ritira
+neve: auto bloccata neve
+fulmini: temporale in montagna|fulmine
+valanga: slavina
+orso: orso|lupi|cinghiali
+nube-tossica: nube chimica|fumo tossico dalla fabbrica
+nucleare: bomba atomica|radiazioni
+vulcano: eruzione
+perso: mi sono perso|perso nel bosco senza campo/segnali/soccorso-montagna/senza-soccorsi
+soccorso-montagna: elicottero come mi vedono/segnali/perso
+blackout: ascensore bloccato|nn ce luce
+segnalare-guasto: cavi elettrici caduti/folgorazione
+potabile: acqua sporca da bere|purificare acqua

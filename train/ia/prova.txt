@@ -1,0 +1,77 @@
+# Domande di controllo, mai usate per addestrare. scheda: domande | ...
+potabile: l'acqua del pozzo è torbida, posso berla?|come elimino i batteri dall'acqua|ho solo acqua di lago
+trovare-acqua: i rubinetti sono asciutti, dove prendo da bere?
+quanta-acqua: siamo in quattro, quanti litri per una settimana?
+frigo: il freezer è senza elettricità da ieri, butto tutto?|la mozzarella è stata fuori mezza giornata|quante ore reggono gli alimenti al freddo se si spegne
+scorte: che scatolette conviene comprare
+igiene: come si fa per la cacca se non c'è acqua|mani sporche e niente lavandino
+blackout: siamo rimasti al buio in tutto il quartiere|e adesso senza luce che si fa?|l'ascensore si è piantato con me dentro
+segnalare-guasto: un cavo della corrente penzola sul marciapiede
+zaino: devo lasciare casa in fretta, che prendo?
+terremoto: il lampadario balla e i mobili si muovono|sono incastrato sotto i calcinacci|c'è stata una forte scossa un minuto fa, ora?
+alluvione: il torrente è uscito dagli argini|garage pieno d'acqua, scendo a prendere la macchina?|protezione civile dice codice rosso
+incendio: l'olio della friggitrice brucia|c'è fumo nel corridoio e non posso scendere|le fiamme sono vicine alla tenda in pineta
+gas: in cucina c'è puzza di metano
+maremoto: l'acqua del mare è sparita dalla spiaggia
+neve: siamo fermi in autostrada sotto la nevicata
+fulmini: tuona forte e sono in cima alla montagna|conto sei secondi tra il lampo e il tuono
+batteria: il cellulare muore subito
+gps-nokia: non vedo satelliti|perché la posizione ci mette tanto ad arrivare
+trasferire: come metto i miei testi dal portatile al telefono
+backup: non voglio perdere i miei appunti
+perso: non riconosco più la strada del ritorno nel bosco|sto girando in tondo tra gli alberi
+stelle: come capisco dov'è il nord di notte|non ho la bussola, il sole è alto
+coordinate: che numeri devo leggere per dire dove sono
+distanze: quanto cammino in due ore
+riparo: devo dormire all'aperto stanotte|i fiammiferi sono umidi, come faccio il fuoco
+radio-fm: la radio gracchia
+morse: come lampeggio per chiedere aiuto
+alfabeto: come detto il cognome lettera per lettera
+pmr: fin dove arrivano le ricetrasmittenti
+salvavita: appena attacco la lavatrice salta la luce
+perdita: esce acqua da sotto il lavandino
+bici: la ruota della bicicletta è sgonfia
+auto: giro la chiave e il motore fa clic
+nodi: come lego la barca al palo
+attrezzi: la testa della vite si è rovinata
+senza-soccorsi: come chiamo i pompieri|serve un'ambulanza
+rcp: mio padre è a terra e non dà segni di vita|ha fatto un rantolo e non si muove più|a che ritmo si schiaccia il torace
+soffocamento: un pezzo di carne gli blocca la gola|il bimbo di sei mesi ha ingoiato una moneta e diventa blu|si tiene la gola e non parla
+emorragia: la gamba zampilla sangue|ho una ferita che continua a sanguinare forte|stringo una cintura sopra il taglio?
+ferite: graffio sporco di terra|il taglio è rosso, caldo e pulsa|ho messo il piede su un chiodo arrugginito
+ustioni: mi è caduto il caffè bollente sulla mano|ho toccato la piastra del ferro da stiro
+fratture: credo che il polso sia spezzato|la caviglia si è girata e si è gonfiata
+ictus: la nonna parla strano e ha mezza faccia ferma|sento una morsa al petto e al braccio sinistro
+allergia: dopo le noccioline gli si è gonfiata la lingua
+diabete: mio zio diabetico è sudato e confuso|fischia quando respira e ha finito l'inalatore
+laterale: ha bevuto troppo, dorme e non si sveglia ma il respiro c'è|si irrigidisce e scuote tutto il corpo
+freddo: l'ho trovato in mezzo alla neve che batte i denti e farfuglia|le punte delle dita sono bianche e dure
+caldo: ha lavorato sotto il sole, scotta e straparla
+vipera: un serpente mi ha pizzicato la caviglia|ho un insetto attaccato alla pelle dopo la passeggiata nell'erba|bruciore dopo il bagno, credo una medusa
+co: ci gira la testa a tutti da quando è accesa la stufa|accendo la carbonella in salotto per scaldare?
+avvelenamento: la bambina ha mandato giù lo sgrassatore|mi è schizzato acido in un occhio
+antiveleni: chi chiamo a Napoli per un avvelenamento
+funghi: dopo il risotto ai porcini raccolti da noi vomitiamo tutti
+annegamento: un ragazzo è in difficoltà tra le onde
+trauma-cranico: è caduto dal letto e ha picchiato la nuca
+parto: mia moglie ha le contrazioni fortissime e non arriviamo in ospedale|il piccolo è uscito, che faccio col cordone
+febbre-bambini: la piccola scotta, 39 e mezzo
+denti: ho perso un incisivo giocando a pallone
+panico: mi manca l'aria e tremo dalla paura
+momento-buio: non ha più senso andare avanti, vorrei sparire|mi voglio ammazzare
+svenimento: sanguino dalle narici|è diventata bianca ed è crollata, ma ora respira
+folgorazione: è attaccato al filo elettrico e non si stacca
+amputazione: la sega gli ha portato via un pollice
+disidratazione: ho la pancia sciolta da due giorni
+farmaci-casa: cosa tengo nell'armadietto dei medicinali
+sopravvivenza: siamo isolati da tutto, da dove cominciamo|questi frutti rossi si mangiano?
+soccorso-montagna: ferito sul sentiero, chi avviso
+valanga: la slavina ha sepolto mio fratello
+orso: davanti a me c'è un orso
+vulcano: piove cenere sulla città
+incidente: due auto si sono scontrate davanti a me|motociclista a terra con il casco
+nube-tossica: l'aria fuori ha un odore chimico fortissimo dopo un'esplosione
+nucleare: se scoppia una centrale atomica
+documenti: mi hanno borseggiato
+energia: quante cariche fa una batteria esterna da 20000 mah
+scaldarsi: i termosifoni sono freddi e fuori gela

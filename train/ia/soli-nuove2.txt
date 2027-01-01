@@ -1,0 +1,15 @@
+# Secondo gruppo, misurato una volta: 25 giuste, 15 proposte, 1 dubbio a vuoto, 6 sbagliate su 47. Poi la rete lo ha imparato: non e' piu' una misura.
+assistere: zio ha una brutta influenza e non c'è il dottore|gli sono venute piaghe sulla schiena a forza di stare sdraiato|come faccio bere chi è debolissimo|mia sorella ha la tosse e la febbre da una settimana|il malato può attaccarla a tutti noi
+ferita-infetta: il taglio di ieri è bollente e pulsa|mi è venuto un brufolone pieno di pus|la carne attorno alla ferita è diventata nera|si sono gonfiate le ghiandole dopo il taglio|come evito il tetano/ferite
+trasportare: non può camminare, come lo porto via|barella improvvisata con due rami|in quanti serve per sollevare un ferito
+pancia-torace: una lama gli è entrata nello stomaco/emorragia|ferita aperta sul petto con bolle d'aria|è stato colpito da un proiettile
+lussazione: la spalla è saltata fuori|braccio slogato dalla spalla|dopo che la spalla è rientrata cosa faccio
+acqua-lunga: siamo senz'acqua da dieci giorni|come riempio le scorte d'acqua prima che finisca/quanta-acqua|posso riusare l'acqua dei piatti nel water/igiene
+cibo-lungo: abbiamo quasi finito le provviste|dimezzare i pasti fa male|la scatola di fagioli è bombata, la mangio|come cucino se manca il gas/scorte
+bagno-lungo: il water non scarica da una settimana/igiene|dove svuoto il secchio dei bisogni/igiene|come faccio una fossa per la toilette/igiene
+luce-lunga: siamo al buio da giorni, come facciamo luce/blackout|la torcia è scarica e non ho batterie|lampade solari del giardino in casa
+comunicare: come trovo mio fratello se i telefoni sono morti|a che ora ci sentiamo via radio|lasciare biglietti per i familiari
+sicurezza: stanno svaligiando i negozi della via|sento rumori alla porta, forse ladri|un tizio con un bastone vuole il nostro cibo|come facciamo la guardia a turno
+morto: è deceduto un vicino, dove lo mettiamo|bisogna sotterrare la nonna|un corpo in casa fa ammalare
+senza-soccorsi: gli ospedali sono tutti chiusi|ho un ferito e nessuno che ci aiuti, da cosa parto|è meglio aspettare qui o partire per l'ospedale
+rcp: sembra morto ma è appena caduto/morto|il cuore non batte più

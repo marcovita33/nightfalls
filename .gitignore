@@ -1,0 +1,9 @@
+build/
+lib/
+*.class
+__pycache__/
+weights/
+local/
+.env
+card/
+rom.bin

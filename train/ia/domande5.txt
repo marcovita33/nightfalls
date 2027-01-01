@@ -1,0 +1,24 @@
+# scheda/sezione: aggiunte dopo la misura del gruppo B delle emergenze. Servono solo all'indice, la rete non e' stata riaddestrata.
+momento-buio/0: mi butto dal balcone|mi sto per buttare di sotto|mi voglio buttare dal ponte|mi butto sotto un treno|mi taglio le vene|voglio uccidermi|voglio togliermi la vita|penso di suicidarmi|ho deciso di farla finita|non ha più senso vivere|sarebbe meglio se non ci fossi|sono stanco di vivere|ho preso le pillole per morire|nessuno sentirebbe la mia mancanza|vorrei non svegliarmi più|ho pensieri di suicidio|mi faccio del male|mi taglio le braccia
+momento-buio/2: mio fratello vuole buttarsi dal tetto|mia figlia si taglia|minaccia di uccidersi|ha scritto un biglietto di addio|un amico vuole togliersi la vita
+senza-soccorsi: chi chiamo se uno si fa male|chi devo chiamare per un ferito|a chi telefono in caso di emergenza|numero dei pompieri|numero della polizia
+senza-soccorsi: come chiamo aiuto se il telefono non ha linea|non c'è campo e devo chiamare il 112|chiamare il 112 senza sim
+parto/1: esce la testa del bambino|si vede la testa del bimbo|il bambino sta uscendo|ha il cordone attorno al collo
+avvelenamento/0: ha inghiottito il detersivo dei piatti|ha bevuto un liquido per pulire|ha bevuto lo sgorgante|ha ingoiato una pila a bottone|ha preso un flacone di sonniferi
+avvelenamento/1: mi è andato lo sgrassatore in un occhio|candeggina negli occhi
+soffocamento/1: diventa viola e non tossisce|ha ingoiato una caramella e diventa blu|la nocciolina è andata di traverso e non respira
+emorragia/2: ha una scheggia infilata nella gamba|ha un vetro piantato nel braccio|tolgo il coltello dalla ferita
+emorragia/1: dove stringo la cinghia per fermare il sangue
+laterale/1: sta avendo una crisi epilettica|si agita a terra e perde bava
+svenimento/1: epistassi|epistassi che non passa|mi esce sangue dal naso
+incendio/3: ho la camicia che brucia|mi brucia la manica|le vanno a fuoco i capelli
+co/2: ho lasciato il motore acceso in garage e ho la nausea|braciere in camera e non si sveglia
+maremoto/1: sta arrivando un'onda gigante|dopo la scossa il mare fa un rumore strano
+fulmini/1: sono in cima alla montagna e tuona|temporale mentre faccio il bagno
+alluvione/2: la strada è un torrente e sono al volante
+potabile/0: ho solo acqua del fiume, come la bevo
+nucleare/1: ero fuori quando è passata la nube radioattiva
+amputazione/1: come conservo il dito staccato
+annegamento/2: ripescata dall'acqua, respira ma tossisce
+nube-tossica/0: è uscito cloro da una fabbrica
+terremoto/2: c'è appena stata una scossa forte, cosa faccio adesso

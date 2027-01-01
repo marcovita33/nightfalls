@@ -1,0 +1,48 @@
+# Emergenze, gruppo A: scritto senza guardare le risposte, poi usato per correggere. Dove due schede vanno bene sono separate da /.
+rcp: papà è crollato in salotto e non dà segni di vita|il cuore si è fermato, cosa faccio|come si preme sul petto|la nonna non reagisce e il petto non si muove
+soffocamento: mio figlio ha ingoiato una caramella e diventa viola|gli è andato di traverso un boccone e non riesce a parlare|il neonato ha qualcosa in gola|si tiene la gola con le mani a tavola
+emorragia: il sangue esce a fiotti dalla coscia|ha un coltello piantato nella pancia, lo tolgo?|quando si mette il laccio emostatico|ho tagliato una vena e non smette
+ferite: mi sono sbucciato il ginocchio|la ferita è gonfia e fa pus/ferita-infetta|ho pestato un chiodo arrugginito|mi sono tagliato con il coltello da cucina, è poca roba
+ustioni: ho toccato la piastra del forno|mi è caduta l'acqua della pasta sul piede|posso mettere il dentifricio su una scottatura|mi è schizzato acido sulla mano/avvelenamento
+fratture: il polso è storto dopo la caduta|ho preso una storta alla caviglia|è caduto dalla scala e gli fa male la schiena|credo di essermi rotto un braccio
+ictus: la bocca gli pende da un lato|improvvisamente parla come un ubriaco e non alza un braccio|sento un peso sul petto e il braccio sinistro formicola|mio marito suda freddo e ha male al torace
+allergia: l'ha punto un'ape e gli si gonfia la faccia|ha mangiato noccioline e non respira bene|come si usa l'adrenalina autoiniettabile|gli si chiude la gola dopo un antibiotico
+diabete: è diabetico e trema e suda|non trovo lo spray e mi manca il fiato, sono asmatico|ha la glicemia bassissima
+laterale: è incosciente ma respira|ha le convulsioni|sta avendo una crisi epilettica|come metto uno sul fianco
+freddo: trema tantissimo dopo essere caduto nel lago gelato|non sento più le dita dei piedi e sono bianche|è congelato e parla a fatica
+caldo: è stato ore sotto il sole e ora delira|ha la pelle bollente e secca dopo aver lavorato nei campi|insolazione
+vipera: mi ha morso un serpente|ho una zecca attaccata alla gamba|mi ha punto una medusa|il cane del vicino mi ha azzannato il polpaccio
+co: abbiamo tutti mal di testa con la stufa accesa|la caldaia scarica male e mi gira la testa|abbiamo acceso il braciere in camera e la mamma non si sveglia
+avvelenamento: il bambino ha bevuto la candeggina/antiveleni|ha preso troppe pastiglie/antiveleni/momento-buio|ho mischiato candeggina e acido e tossisco|mi è entrato del detersivo negli occhi
+senza-soccorsi: che numero faccio per l'ambulanza|cosa dico all'operatore del 112|come chiamo aiuto se il telefono non ha linea/segnali/soccorso-montagna
+antiveleni: numero del centro antiveleni di milano|a chi telefono se il bimbo ha mangiato una pianta velenosa/avvelenamento
+funghi: ho mangiato dei funghi raccolti da me e vomito
+annegamento: c'è uno in mare che va sotto|l'abbiamo tirato fuori dalla piscina e non respira
+trauma-cranico: è caduto dalla bici e ha battuto la testa|dopo il colpo alla nuca continua a vomitare|ha sbattuto la fronte e non ricorda niente
+parto: le si sono rotte le acque e siamo bloccati|sta nascendo il bambino in macchina
+febbre-bambini: la bimba ha 39 e mezzo|mio figlio scotta, quanta tachipirina
+denti: mi è saltato via un dente giocando a calcio
+panico: mi batte forte il cuore, ho paura di morire e tremo/ictus|non riesco a calmarmi e respiro troppo in fretta
+momento-buio: non voglio più vivere|un mio amico dice che vuole ammazzarsi|ho voglia di farmi del male
+svenimento: è diventata bianca ed è svenuta in fila/laterale|mi cola sangue dal naso da mezz'ora
+folgorazione: ha preso la corrente toccando la presa|è attaccato a un filo elettrico
+amputazione: si è tagliato via un dito con la sega
+disidratazione: ho la dissenteria da due giorni|il bambino vomita tutto quello che beve
+incidente: due macchine si sono scontrate davanti a me|posso togliere il casco al motociclista ferito
+incendio: brucia la cucina|ho l'olio in fiamme nella padella|c'è fuoco nel bosco e sono circondato|non posso uscire per il fumo sulle scale|mi hanno preso fuoco i vestiti
+gas: c'è puzza di gas in casa|ho lasciato il gas aperto tutta la notte
+terremoto: trema tutto|sono rimasto sotto le macerie|c'è appena stata una scossa forte, cosa faccio adesso
+alluvione: l'acqua sta entrando in casa|la macchina si è fermata nell'acqua che sale|il fiume sta uscendo dagli argini
+maremoto: sta arrivando un'onda gigante|il mare si è ritirato
+neve: sono bloccato in macchina nella bufera
+fulmini: sono in cima alla montagna e tuona|dove mi riparo dai lampi
+valanga: il mio amico è sotto la neve
+orso: ho un orso davanti|un cinghiale mi punta
+nube-tossica: è esplosa una fabbrica e c'è fumo giallo|dicono di chiuderci in casa per una nube chimica
+nucleare: è scoppiata una centrale nucleare|devo prendere le pastiglie di iodio
+vulcano: piove cenere dal vulcano
+perso: mi sono smarrito nel bosco e fa buio/riparo/sopravvivenza|non ritrovo il sentiero
+soccorso-montagna: come faccio segno all'elicottero/segnali/perso|sono ferito in montagna e non prende/segnali/perso
+blackout: sono chiuso in ascensore|è andata via la luce in tutto il quartiere
+segnalare-guasto: c'è un cavo della luce per terra/folgorazione
+potabile: ho solo acqua del fiume, come la bevo

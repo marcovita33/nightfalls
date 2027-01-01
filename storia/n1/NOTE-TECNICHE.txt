@@ -1,0 +1,40 @@
+BLACKOUT N1  /  1.1.0  /  Sorgenti e verifiche
+
+Sul Nokia basta Blackout-N1.jar. Gli altri file servono per studiare la versione, verificare la conversione o riutilizzarne le parti in futuro.
+
+RETE LOCALE
+
+Transformer.java contiene il decodificatore e i prodotti matrice-vettore. N1.java prepara l’ingresso, controlla il tema, avvia il modello al primo uso, gestisce la generazione interrompibile, impagina le parole e misura i tempi. Le procedure di scelta del modo e riconoscimento del tema sono regole. Gli output indicati come testo generato provengono dal decodificatore. L’ingresso relativo alla durata usa un segnaposto che il controller sostituisce con il numero ricevuto. Le letture da archivio, i messaggi di aiuto e lo stato del modello sono separati dalla generazione.
+
+Modello causale a due blocchi, con 4 teste di attenzione da 16 valori. Dimensione interna 64, livello feed-forward 128, attivazione ReLU, normalizzazione prima di ciascun sottoblocco. Posizioni apprese. Vocabolario di 738 token inclusi i simboli di controllo. Contesto complessivo di 64 token. I 164.096 parametri sono memorizzati a 8 bit con una scala in virgola mobile per ogni riga. I prodotti interni usano attivazioni arrotondate a ±16.383 e accumulatori interi. Attenzione, cache chiavi e valori e normalizzazione usano float.
+
+La risorsa n1.bin è contenuta nel JAR e si legge come voce di un file ZIP. Misura 179.208 byte. Include il vocabolario, le scale e le matrici. La dimensione su disco non misura la RAM. La sola cache chiavi e valori richiede altri 65.536 byte. Si aggiungono vettori, stringhe, oggetti Java, lettore, archivio e memoria della macchina virtuale. L’app stima la differenza di heap Java al primo caricamento. Se la raccolta dei rifiuti cambia il dato può risultare poco utile.
+
+La misura del tempo copre ingresso ed emissione, senza caricare i pesi. Il primo token viene misurato dall’avvio del calcolo. Per un confronto usa la stessa domanda sullo stesso telefono dopo una prima prova. Il valore sull’emulatore non predice la velocità del Nokia.
+
+ADDESTRAMENTO E CONTROLLO
+
+La cartella train contiene gli esempi sintetici originali e il codice che genera i pesi. I 5.050 esempi sono combinazioni di formulazioni, non 5.050 argomenti distinti. Il modello non deriva da un grande modello preaddestrato. Pesi ottimizzati con AdamW per 1.650 passi. Per rifare l’esperimento usa una cartella di lavoro separata con Python, NumPy e PyTorch 2.6.0 CPU, crea la cartella weights e lancia python train/learn.py. Il seme è 5230. Hardware o librerie diversi possono cambiare il risultato. L’architettura e le dimensioni sono fissate nel decodificatore.
+
+Per il solo confronto numerico basta un JDK. Esegui i due comandi dalla cartella estratta, lasciando intatto il JAR.
+
+javac -encoding UTF-8 -cp Blackout-N1.jar Confronto.java
+java -cp ".;Blackout-N1.jar" Confronto riferimento.tsv
+
+Su Linux e macOS sostituisci il punto e virgola del classpath con i due punti. Il test esegue il decodificatore direttamente dal JAR e confronta gli identificativi dei token con quelli emessi prima della quantizzazione. Usa gli stessi ingressi, senza la normalizzazione aggiuntiva dell’interfaccia. Le 22 sequenze coincidono integralmente. È un controllo della conversione Java, non una valutazione dell’accuratezza delle risposte. Alcuni esempi hanno formulazioni simili ai dati di addestramento. Una risposta identica al modello iniziale può comunque essere sbagliata.
+
+ALTRE FUNZIONI
+
+Blackout.java contiene la MIDlet, il modello dei documenti, la ricerca per parole e il lettore touch. Actions.java gestisce tastiera, menu e lavoro in background. Personal.java gestisce il lettore UTF-8 tramite JSR-75, l’esportazione e la memoria RMS. Geo.java usa la JSR-179 solo su richiesta. Calc.java gestisce le espressioni e le conversioni. Brain.java sceglie la funzione appropriata, legge l’indice e seleziona gli estratti. Rank.java è il modello lineare per i testi.
+
+Il modello di selezione è stato adattato con regressione logistica su 93 formulazioni italiane di esempio, associate a paragrafi pertinenti e non pertinenti. I parametri sono convertiti in interi. Brain applica anche regole per quantità, note e fonti. I test sono funzionali, senza una misura indipendente della precisione. Chiedi restituisce estratti o definizioni. Genera produce testo mediante N1.
+
+Per lo scambio futuro usa documenti in testo UTF-8 senza formattazione necessaria. Distanzia i paragrafi con un ritorno a capo. I file possono essere letti sul PC in un secondo momento. I nomi di luogo e le coordinate sono informazioni private. Il profilo di scambio è testuale, senza protocollo di rete.
+
+Il JAR è anche il contenitore delle risorse. Le sue voci di dati sono riutilizzabili in una nuova compilazione. Il file guide.json rappresenta le guide leggibili in forma strutturata. In book.dat gli interi sono senza segno a 16 bit, big endian. Una stringa è una lunghezza in byte seguita dai relativi byte UTF-8. L’intestazione contiene il numero di documenti e il totale delle sezioni. Seguono titolo, fonte, numero di sezioni del documento e coppie titolo-testo di ogni sezione.
+
+La risorsa lookup contiene un conteggio a 32 bit e chiavi numeriche ordinate a 32 bit. Le risorse d0…d127 contengono le singole voci. Brain.hash e Brain.fetch descrivono esattamente il formato. La chiave viene sempre ricontrollata in chiaro. La risorsa stats contiene due stringhe con i conteggi. L’archivio può essere estratto dal JAR con un lettore ZIP. Non contiene documenti o posizioni dell’utente.
+
+Per ricompilare servono le API CLDC 1.1 e MIDP 2.0, le interfacce JSR-75 e JSR-179 e una toolchain Java ME con preverifica CLDC. Per questa versione il bytecode è stato riportato al formato 45.3 con ProGuard in modalità microedition. Non includere nel JAR le classi delle API o dell’emulatore. Mantieni i nomi della MIDlet, le risorse e gli attributi del manifesto. Le librerie di sviluppo non sono incluse nel pacchetto.
+
+Il telefono fisico, la finestra dei permessi, la memoria effettiva del firmware e l’antenna richiedono una prova sul dispositivo. I controlli nell’emulatore non equivalgono a una certificazione per Symbian.

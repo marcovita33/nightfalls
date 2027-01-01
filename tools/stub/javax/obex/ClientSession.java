@@ -1,0 +1,1 @@
+package javax.obex; public interface ClientSession extends javax.microedition.io.Connection{HeaderSet createHeaderSet();HeaderSet connect(HeaderSet h)throws java.io.IOException;HeaderSet disconnect(HeaderSet h)throws java.io.IOException;Operation put(HeaderSet h)throws java.io.IOException;}

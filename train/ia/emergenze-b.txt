@@ -1,0 +1,48 @@
+# Emergenze, gruppo B: misurato una volta sola il 22 dicembre 2026, prima di entrare nell indice (94 giuste, 20 proposte, 2 dubbi, 2 sbagliate su 118; motore precedente 108, 5, 0, 5).
+rcp: un signore è cascato per strada, lo scuoto e non fa niente, niente fiato|quante spinte al minuto sul torace|mia moglie è a terra immobile e non sento il respiro|come si adopera il defibrillatore
+soffocamento: la bimba si sta strozzando con l'uva|ha un pezzo di carne bloccato e non esce aria|come si fa la manovra di heimlich|un bebè di sei mesi soffoca col latte
+emorragia: perde un sacco di sangue dal braccio|ha una scheggia di vetro grossa infilata nella gamba|la fasciatura si inzuppa di continuo|dove stringo la cinghia per bloccare il sangue
+ferite: con cosa pulisco un taglietto|il graffio è rosso e caldo dopo tre giorni|mi serve l'antitetanica?|mi sono grattugiato il gomito sull'asfalto
+ustioni: mi sono bruciato con l'olio bollente|la bambina si è rovesciata il tè addosso|devo bucare le bolle della bruciatura|mi sono versato lo sgorgante sulle mani/avvelenamento
+fratture: la gamba fa un angolo strano|il piede si è gonfiato dopo che è girato male|ha fatto un volo e non sente più le gambe|come blocco un osso rotto
+ictus: ha mezza faccia paralizzata|mia zia di colpo dice parole senza senso|fitta al petto che va alla mandibola|penso sia un infarto
+allergia: è pieno di bolle e gli manca il respiro dopo i gamberi|mi si gonfiano lingua e labbra|puntura di vespa e ora sta malissimo
+diabete: ha fatto l'insulina e non ha mangiato, è confuso|attacco d'asma senza ventolin|ipoglicemia cosa gli do
+laterale: non si sveglia però il respiro c'è|si agita a terra con la schiuma alla bocca|è ubriaco fradicio e dorme, può soffocare col vomito
+freddo: siamo zuppi e lui non smette di tremare, è assonnato|ho il naso e le orecchie congelate|come riscaldo una persona assiderata
+caldo: il nonno in casa a 38 gradi è confuso|ho corso sotto il sole e mi gira la testa, scotto|colpo di sole cosa fare
+vipera: una biscia con la testa a triangolo mi ha morsicato la caviglia|come stacco la zecca al bambino|un tentacolo mi ha bruciato il braccio al mare|morso di cane randagio
+co: ci sentiamo tutti storditi vicino al camino|ha suonato il rilevatore di monossido|ho lasciato il motore acceso nel garage chiuso e mi viene da vomitare
+avvelenamento: ha inghiottito il liquido dei piatti/antiveleni|mia sorella ha buttato giù un flacone di sonniferi/antiveleni/momento-buio|ho respirato i vapori di un solvente|spruzzo di sgrassatore in un occhio
+senza-soccorsi: chi chiamo se qualcuno si fa male|che informazioni vogliono i soccorritori|posso fare il 112 senza credito
+antiveleni: hai il telefono dell'antiveleni di roma|mio figlio ha succhiato una pila a chi telefono/avvelenamento
+funghi: dopo il risotto ai porcini stiamo tutti male
+annegamento: un ragazzo sta affogando nel lago|ripescata dall'acqua, respira ma tossisce
+trauma-cranico: il bimbo è caduto dal fasciatoio di testa|gli esce sangue dall'orecchio dopo un urto|può dormire dopo una zuccata
+parto: mia moglie ha le doglie ogni due minuti e non c'è l'ambulanza|esce la testa del bambino
+febbre-bambini: il piccolo ha la febbre alta e non mangia|neonato di due mesi con 38
+denti: si è spezzato un incisivo
+panico: mi sento soffocare dall'ansia|il mio ragazzo sta avendo una crisi di panico
+momento-buio: vorrei sparire per sempre|mi sto per buttare di sotto|mia figlia si taglia le braccia e dice che è stanca di vivere
+svenimento: mi sento mancare e vedo nero/laterale|epistassi che non passa
+folgorazione: mio fratello è rimasto fulminato dal phon nella vasca|scossa dalla lavatrice, sta male
+amputazione: la falange è rimasta nella macchina, come la conservo
+disidratazione: vado in bagno di continuo e sono debolissimo|come preparo una soluzione con sale e zucchero
+incidente: ho investito un pedone|dopo un tamponamento dove metto il triangolo
+incendio: va a fuoco il palazzo|la friggitrice è in fiamme, butto acqua?|la porta scotta e dietro c'è fumo|il fuoco delle sterpaglie viene verso di noi|ho la camicia che brucia
+gas: odore di uova marce vicino ai fornelli|perde la bombola
+terremoto: il lampadario oscilla e il pavimento si muove|sono intrappolato sotto un muro crollato|la scossa è finita, posso rientrare
+alluvione: la strada è un torrente e sono al volante|il seminterrato si allaga|allerta rossa per pioggia
+maremoto: allarme tsunami sulla spiaggia|dopo la scossa il mare fa un rumore strano
+neve: siamo fermi in autostrada sepolti dalla neve
+fulmini: temporale mentre faccio il bagno al mare|fulmini vicini e sono in un campo
+valanga: una slavina ha travolto lo sciatore
+orso: ci segue un lupo|ho incontrato un'orsa coi cuccioli
+nube-tossica: è uscito cloro da un'industria|camion di sostanze chimiche ribaltato, odore forte
+nucleare: allarme radioattività|ero fuori quando è passata la nube radioattiva
+vulcano: l'etna sta eruttando, respiro cenere
+perso: non so più dove sono, sono in mezzo agli alberi|abbiamo perso la strada durante la gita
+soccorso-montagna: mi sono rotto una gamba su un sentiero in quota, chi viene/fratture/senza-soccorsi|chiamare il soccorso alpino
+blackout: l'ascensore si è bloccato con me dentro|manca la corrente e la mamma usa il respiratore
+segnalare-guasto: il traliccio è caduto in strada con i fili/folgorazione
+potabile: posso bere l'acqua del pozzo

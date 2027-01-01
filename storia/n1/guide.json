@@ -1,0 +1,193 @@
+[
+  {
+    "title": "GPS senza rete",
+    "kind": "gps",
+    "source": "Nokia, Manuale d’uso del Nokia 5230, ed. italiana 2010, pp. 115–117 e 122. Prova e annotazioni originali.",
+    "sections": [
+      [
+        "Come si leggono le barre?",
+        "Ogni barra rappresenta un satellite. La sua altezza indica la forza del segnale. Quando si colora, il Nokia ha raccolto dati utilizzabili da quel satellite.\n\nPer la prima posizione GPS servono di norma quattro satelliti. Dopo, in certe condizioni, possono bastarne tre.\n\nSe leggi ancora «Attesa GPS», esci all’aperto e lascia il telefono fermo con il cielo libero. Poi controlla se compaiono latitudine e longitudine."
+      ],
+      [
+        "Una prova senza Internet",
+        "Apri Applicazioni > Posizione > Ricerca posiz. e cerca i metodi di ricerca della posizione. Lascia attivo solo il GPS integrato. Prendi nota delle impostazioni iniziali se pensi di ripristinarle.\n\nIn Dati GPS apri lo stato dei satelliti. Controlla se cambia il colore delle barre. Il primo calcolo può richiedere diversi minuti.\n\nPer confrontare due prove, annota ora, ambiente, tempo di attesa e precisione indicata sullo schermo."
+      ],
+      [
+        "Cosa significa «179 m»?",
+        "Se la voce Precis. mostra 179 m, la posizione è ancora molto incerta. Il valore esprime una stima dell’errore orizzontale. Il punto reale potrebbe anche essere più lontano.\n\nLa voce Prec. alt. riguarda la quota. Un valore di 6 m in quel campo non rende più precisa la posizione sulla strada.\n\nRipeti la lettura a cielo aperto. Per ricordare un ingresso, conserva anche una foto e il nome della traversa."
+      ],
+      [
+        "Perché vedo una mappa vuota?",
+        "Il GPS fornisce coordinate. Per disegnare le strade servono anche dati cartografici della zona.\n\nSe in Ovi Mappe vedi un punto e una stella su fondo vuoto, prova a cambiare scala. Se appare solo il profilo dei continenti, potresti avere solo una panoramica generale. Una stella salvata indica un luogo memorizzato.\n\nControlla le coordinate in Dati GPS separatamente. La scritta 0,0 KB indica il traffico dati mostrato dall’app e da sola non dice quali mappe siano installate."
+      ]
+    ]
+  },
+  {
+    "title": "Coordinate e mappe",
+    "kind": "map",
+    "source": "Esempi di calcolo originali. Coordinate fittizie. Per i formati del 5230 vedi Nokia, Manuale d’uso, 2010, pp. 116–118.",
+    "sections": [
+      [
+        "Da gradi a numeri decimali",
+        "Prendi un valore alla volta. Somma i gradi, i minuti divisi per 60 e i secondi divisi per 3600. Applica infine il segno meno per sud o ovest.\n\nEsempio per 40° 15' 18\" N\n40 + 15/60 + 18/3600 = 40,255°.\n\nEsempio per 8° 30' 0\" O\n8 + 30/60 = 8,5°. Verso ovest il valore diventa -8,5°.\n\nSe il programma usa il punto decimale, trascrivi 40.255 e -8.5 nei due campi."
+      ],
+      [
+        "Controlla prima di copiare",
+        "Usa prima la latitudine e poi la longitudine se i campi sono in questo ordine. Per evitare scambi, scrivi sempre N, S, E oppure O accanto ai valori in gradi. Nei programmi inglesi la W indica ovest.\n\nMinuti e secondi devono essere inferiori a 60. La latitudine è compresa fra -90 e 90 gradi. La longitudine fra -180 e 180 gradi.\n\nAttenzione a 40° 30'. Sono 40,5 gradi. Scrivere 40,30 cambia la posizione."
+      ],
+      [
+        "Misurare la distanza su carta",
+        "Su una carta in scala 1 a 25.000, un centimetro corrisponde a 25.000 centimetri reali, cioè 250 metri. Su una carta in scala 1 a 50.000 lo stesso centimetro vale 500 metri.\n\nEsempio. Un tratto di 3,2 cm alla prima scala misura circa 800 m. Se il sentiero curva, usa un filo per seguirlo e poi misura il filo disteso.\n\nSe la carta è stata ridimensionata, misura la barra grafica della scala sulla copia che hai in mano."
+      ]
+    ]
+  },
+  {
+    "title": "Radio FM",
+    "kind": "radio",
+    "source": "Nokia, Manuale d’uso del Nokia 5230, ed. italiana 2010, pp. 89–90. Prove di ricezione originali.",
+    "sections": [
+      [
+        "A cosa serve il cavo?",
+        "Gli auricolari con filo compatibili fanno da antenna per la radio FM del Nokia. Collegali prima di aprire Musica > Radio e lasciali inseriti anche quando usi l’altoparlante.\n\nSe senti solo fruscio, allunga il cavo e riprova vicino a una finestra. Per capire se cambia qualcosa, mantieni la stessa frequenza e sposta un solo elemento per volta."
+      ],
+      [
+        "Ritrovare una frequenza",
+        "Nelle opzioni della radio cerca Sintonizza stazioni. Nel relativo menu puoi impostare la frequenza con la ricerca manuale. Usa Salva per aggiungere una stazione all’elenco dei canali.\n\nAnnota la frequenza esatta indicata dal display. Per esempio, 98,5 MHz e 98,05 MHz sono valori diversi. L’esempio è inventato e non indica un’emittente locale."
+      ],
+      [
+        "Preparare un elenco locale",
+        "Fai una scansione in un punto dove ricevi bene. Per ogni stazione annota frequenza, nome, luogo e data. Aspetta che venga annunciato il nome della radio prima di identificarla.\n\nProva le stesse frequenze in due stanze. Segna dove la voce è più comprensibile. Tieni nella tua scheda solo i risultati che hai verificato.\n\nPuoi scrivere la scheda sul PC e inserirla nell’archivio come documento di testo."
+      ]
+    ]
+  },
+  {
+    "title": "File tra PC e Nokia",
+    "kind": "pc",
+    "source": "Nokia, Manuale d’uso del Nokia 5230, ed. italiana 2010, pp. 138–143 e 150–151. Procedura di prova originale.",
+    "sections": [
+      [
+        "Trasferire via Bluetooth",
+        "Sul Nokia apri Impostazioni > Connettività > Bluetooth. Attiva il Bluetooth e, se necessario, rendi il telefono visibile per il tempo necessario al collegamento.\n\nSu Windows apri il trasferimento file Bluetooth e scegli l’invio. Seleziona il Nokia, poi un piccolo file di prova. Conferma la ricezione solo se riconosci il PC.\n\nSul telefono guarda in Messaggi > Ricevuti. A trasferimento finito puoi disattivare la visibilità."
+      ],
+      [
+        "Usare la scheda con il cavo",
+        "Per la modalità Archivio di massa occorrono una scheda di memoria compatibile inserita e un cavo dati USB.\n\nCollega il Nokia al PC, seleziona Archivio di massa e cerca l’unità rimovibile. Copia un file di prova in una cartella riconoscibile. Espelli l’unità da Windows prima di scollegare il cavo.\n\nSe il PC chiede di formattare una scheda con dati che vuoi tenere, annulla. Verifica prima di disporre di una copia leggibile."
+      ],
+      [
+        "Aprire un pacchetto JAR",
+        "Il file JAR contiene l’app Java. Trasferiscilo intero, senza estrarlo. Sul telefono puoi selezionarlo da Gestione file o dal messaggio Bluetooth ricevuto.\n\nPrima di installare, verifica che il pacchetto provenga da chi ti aspetti. L’assenza di una firma può generare un avviso. Se hai dubbi sull’origine, annulla.\n\nIl lettore BLACKOUT usa i testi inclusi nel pacchetto. Per leggerli non richiede un account, una connessione a Internet o accesso ai contatti."
+      ]
+    ]
+  },
+  {
+    "title": "Quaderno da campo",
+    "kind": "note",
+    "source": "Modelli ed esempi originali di BLACKOUT. Luoghi e codici sono inventati.",
+    "sections": [
+      [
+        "Ritrovare un oggetto",
+        "Dai un nome breve alla scatola e metti la stessa sigla sia sull’etichetta sia nel testo. Aggiungi i sinonimi che useresti cercando l’oggetto a memoria.\n\nEsempio. Cavo dati, micro USB, Nokia. Scatola B3, ripiano alto, busta gialla. Controllato a dicembre.\n\nSe presti il cavo, aggiorna subito il documento originale. Una copia già trasferita sul telefono conserva il vecchio contenuto."
+      ],
+      [
+        "Ricordare un punto",
+        "Registra il nome del posto, un dettaglio visibile e il percorso di ritorno. Se usi il GPS, annota anche la precisione mostrata. Conserva sul telefono una foto dell’ingresso e trascrivi nella nota il nome del file.\n\nEsempio. Parcheggio nord, cancello blu, seconda fila. Entrata pedonale dietro l’edicola. Foto 0142.\n\nProva a ricostruire il percorso leggendo solo la nota il giorno dopo. Aggiungi il dettaglio che ti è mancato."
+      ],
+      [
+        "Preparare una scheda guasto",
+        "Scrivi in alto il modello esatto. Subito sotto, riporta il messaggio di errore senza abbreviarlo. Tieni separati i sintomi e le possibili spiegazioni.\n\nPer ogni prova registra in quest’ordine la modifica effettuata, il risultato e come hai ripristinato lo stato precedente. Cambia una sola cosa alla volta.\n\nAlla fine aggiungi le parole che potresti cercare tra qualche mese, per esempio «nessun segnale» oppure «schermo bianco»."
+      ]
+    ]
+  },
+  {
+    "title": "Guida al lettore",
+    "kind": "book",
+    "source": "BLACKOUT • Guida a questa versione del lettore.",
+    "sections": [
+      [
+        "Cercare dentro i testi",
+        "Apri Menu e scegli Cerca nei testi. Scrivi una o più parole. Vedrai un estratto di ogni sezione che contiene tutte le parole, anche se sono in ordine diverso. La ricerca ignora maiuscole e accenti italiani.\n\nApri un risultato per leggere il passaggio evidenziato. Per tornare ai risultati usa Esiti. Tocca la X accanto alla ricerca per rivedere tutti i documenti."
+      ],
+      [
+        "Leggere sul Nokia",
+        "Apri Indice per cambiare documento. Mentre leggi, usa le frecce o scorri con il dito per sfogliare le pagine. Tocca Aa per cambiare la dimensione del testo.\n\nIl segnalibro conserva la sezione corrente. La ritrovi nella scheda Salvati dell’indice. Toccalo di nuovo per rimuoverla. Per chiudere scegli Menu, poi Esci.\n\nSe aggiorni o rimuovi l’app potresti perdere la posizione di lettura, i testi e i segnalibri. Conserva gli originali."
+      ],
+      [
+        "Aggiungere un manuale",
+        "Usa Indice e poi + File. Scegli la memoria del telefono o la scheda, una cartella e un documento di testo semplice UTF-8. Vanno bene TXT, MD e CSV fino a 160 KiB ciascuno. I fogli CSV appaiono come testo. Le scansioni, i PDF e i DOCX richiedono prima una conversione in testo.\n\nL’app chiede il permesso di leggere i file quando serve. Copia il testo scelto nella sua memoria privata. Resta disponibile se sfili la scheda. Se modifichi l’originale, rimuovi la copia e importalo di nuovo."
+      ],
+      [
+        "Archivio personale",
+        "Il limite scelto per le copie e le note insieme è di 480 KiB, inclusi i titoli. Lo spazio effettivo dipende dal Nokia. Per rimuovere un testo aprilo, poi scegli Rimuovi copia locale dal menu. Il file originale resta dov’è. Prima di rimuovere una nota aprila e scegli Menu > Esporta testo in TXT. Seleziona una cartella e tocca Salva qui in TXT. Esporta un testo per volta. Le posizioni esportate sono coordinate in chiaro e vanno trattate come dati personali.\n\nPer riutilizzare i documenti altrove conserva i file di partenza. Per preparare moduli compatibili usa UTF-8, un titolo per argomento e un paragrafo per ogni risposta. Le righe corte aiutano il riconoscimento."
+      ],
+      [
+        "Domande e memoria",
+        "Tocca Chiedi. Puoi digitare una domanda o un calcolo, oppure scrivere «ricorda che» seguito dal testo da conservare. Anche le note entrano nella ricerca. Se compare Fonte, il pulsante apre il passaggio originale.\n\nPer cercare la risposta solo nelle guide e nelle tue note, inizia con «nei testi». Per le definizioni chiedi «Cos’è…» e il nome preciso di un argomento. Per un calcolo puoi scrivere 15% di 220 oppure 12 km in m. Inserisci i numeri senza separatore delle migliaia. Il calcolatore accetta la virgola o il punto decimale."
+      ],
+      [
+        "Come vengono scelti i testi",
+        "Un modello lineare assegna un punteggio ai paragrafi in base alle parole condivise, alla loro posizione e al tipo di richiesta. Il modello è stato addestrato su un piccolo insieme di domande e testi di esempio. Può selezionare un passaggio poco pertinente. Controlla la fonte.\n\nLe definizioni includono una selezione di dati strutturati di Wikidata (CC0), indicati con un codice Q. Per le capitali il riferimento è la proprietà P36. Simboli e numeri atomici vengono dalla tavola periodica PubChem. Le schede sono statiche e possono essere superate."
+      ]
+    ]
+  },
+  {
+    "title": "Il Nokia 5230",
+    "kind": "pc",
+    "source": "Nokia, Manuale d’uso del 5230 (2010), pp. 150–151. Scheda Nokia 5230, GSMchoice. Guida originale al lettore.",
+    "sections": [
+      [
+        "Che cos’è Symbian?",
+        "Symbian è il sistema operativo del Nokia 5230. Gestisce memoria, schermo, file e applicazioni. Il sistema è Symbian 9.4 e l’interfaccia si chiama S60 quinta edizione.\n\nQuesto lettore è un programma Java ME eseguito dal telefono. Per usarlo puoi lasciare intatto il firmware originale."
+      ],
+      [
+        "Una microSD più grande aiuta?",
+        "Il Nokia 5230 dispone di 128 MB di RAM totali, condivisi tra sistema e applicazioni. La RAM serve durante i calcoli. La microSD conserva file anche a telefono spento.\n\nUna microSD più capiente dà spazio ad altri testi, foto e audio. La potenza di calcolo e la RAM del Nokia rimangono le stesse."
+      ],
+      [
+        "Come si aggiorna un documento?",
+        "Per aggiornare un testo conserva una copia leggibile fuori dall’app. Importa la nuova versione con un nome riconoscibile. Controlla una riga che dovrebbe essere cambiata. Dopo la verifica puoi rimuovere la vecchia copia dall’archivio.\n\nSe il documento è molto lungo, dividilo per argomenti distinti prima di copiarlo."
+      ]
+    ]
+  },
+  {
+    "title": "Terra e spazio",
+    "kind": "gps",
+    "source": "GPS.gov, The Global Positioning System. NASA Science, Moon Facts. NASA Space Place, Why Is the Sky Blue?",
+    "sections": [
+      [
+        "Come funziona il GPS?",
+        "I satelliti GPS trasmettono la propria posizione e l’ora. Il ricevitore del Nokia ascolta i segnali e calcola dove si trova. Il telefono non deve inviare una richiesta ai satelliti e può ricevere i segnali senza Internet."
+      ],
+      [
+        "Cosa succede se manca la corrente?",
+        "Un blackout locale non spegne i satelliti GPS in orbita. Una rete di stazioni a terra aggiorna i dati di navigazione e controlla orbite e orologi. Un’interruzione prolungata di quei controlli potrebbe far peggiorare la precisione. Non si può garantire il funzionamento per sempre."
+      ],
+      [
+        "Quanto dista la Luna?",
+        "La distanza media fra la Terra e la Luna è di circa 384.400 km. Varia durante l’orbita. Per un confronto, un segnale che viaggiasse a 300.000 km al secondo impiegherebbe circa 1,28 secondi per arrivare sulla Luna alla distanza media."
+      ],
+      [
+        "Perché il cielo è blu?",
+        "Il cielo appare blu perché le molecole dell’aria diffondono la luce blu più intensamente di quella rossa. La luce diffusa arriva ai nostri occhi da tutto il cielo. Al tramonto il percorso nell’atmosfera si allunga e la luce diretta del Sole appare più rossa."
+      ]
+    ]
+  },
+  {
+    "title": "Calcoli pratici",
+    "kind": "book",
+    "source": "Formule ed esempi originali. Le stime non includono perdite, deviazioni o tempi di pausa.",
+    "sections": [
+      [
+        "Come calcolo il tempo di viaggio?",
+        "Dividi la distanza per la velocità media mantenendo unità coerenti. Per percorrere 12 km a 4 km/h servono 3 ore. Aggiungi le pause a parte.\n\nPer passare da ore decimali a minuti moltiplica la parte dopo la virgola per 60. Un tempo di 1,75 ore equivale a un’ora e 45 minuti."
+      ],
+      [
+        "Come calcolo una percentuale?",
+        "Per ottenere il 15% di 240, calcola 240 per 15 diviso 100. Il risultato è 36. Per sottrarre il 15% da 240 puoi usare 240*(1-15/100). Per aggiungerlo usa 240*(1+15/100)."
+      ],
+      [
+        "Quanto spazio occupa un file?",
+        "Un kilobyte decimale vale 1000 byte. Un kibibyte vale 1024 byte. Un megabyte contiene 1.000.000 di byte. Un mebibyte ne contiene 1.048.576.\n\nPer convertire nel lettore puoi scrivere 160 KiB in byte. Il limite di 160 KiB corrisponde a 163.840 byte."
+      ]
+    ]
+  }
+]

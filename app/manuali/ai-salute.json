@@ -1,0 +1,458 @@
+{
+ "id": "ai-salute",
+ "titolo": "Salute e persone",
+ "icona": "cross",
+ "schede": [
+  {
+   "id": "antiveleni",
+   "titolo": "Numeri dei centri antiveleni",
+   "parole": [
+    "antiveleno",
+    "centro antiveleni",
+    "numero",
+    "telefono",
+    "intossicazione",
+    "veleno"
+   ],
+   "fonte": "Istituto Superiore di Sanità",
+   "url": "https://www.iss.it/consigli-al-consumatore/-/asset_publisher/JHgxEFj4YPn0/content/id/5097617",
+   "avviso": "Se la persona non risponde o respira male, prima occupati del respiro.",
+   "sezioni": [
+    [
+     "Nord",
+     "Rispondono 24 ore su 24.\nMilano Niguarda: 02 66101029.\nPavia: 0382 24444.\nBergamo: 800 883300.\nVerona: 800 011858."
+    ],
+    [
+     "Centro e Sud",
+     "Rispondono 24 ore su 24.\nFirenze Careggi: 055 7947819.\nRoma Gemelli: 06 3054343.\nRoma Umberto I: 06 49978000.\nRoma Bambino Gesù, per i bambini: 06 68593726.\nNapoli Cardarelli: 081 5453333.\nFoggia: 800 183459."
+    ],
+    [
+     "Cosa dire",
+     "Tieni in mano la confezione: marca, nome del prodotto e quanto ne contiene. Di' chi è la persona, quanto ha preso e da quanto tempo."
+    ]
+   ]
+  },
+  {
+   "id": "funghi",
+   "titolo": "Intossicazione da funghi",
+   "parole": [
+    "funghi",
+    "fungo",
+    "velenosi",
+    "amanita",
+    "commestibili",
+    "micologo"
+   ],
+   "fonte": "Regione Lombardia, decalogo sui funghi; MSD Manuale, avvelenamento da funghi",
+   "url": "https://www.regione.lombardia.it/",
+   "avviso": "Nessuna prova casalinga dice se un fungo è velenoso.",
+   "sezioni": [
+    [
+     "Se stai male dopo averli mangiati",
+     "Vai subito al pronto soccorso, anche se i disturbi sono leggeri o arrivano dopo molte ore. Porta gli avanzi del pasto e i funghi rimasti. Avvisa chi ha mangiato con te."
+    ],
+    [
+     "Prima di mangiarli",
+     "Falli controllare gratis dall'Ispettorato micologico della tua ASL. Non fidarti di app, foto o consigli sui social. Nel dubbio non mangiarli."
+    ],
+    [
+     "Chi non deve mangiarli",
+     "Meglio non darli a bambini, donne in gravidanza e persone con problemi di salute. Agli altri in piccole quantità e ben cotti."
+    ],
+    [
+     "Senza medico",
+     "Bere molto a piccoli sorsi, con zucchero e sale come per la diarrea. Non far vomitare e non dare alcol.\nSe il vomito comincia 6 ore o più dopo il pasto, il fungo può essere mortale. Con l'Amanita phalloides i disturbi si calmano per qualche giorno, poi cede il fegato: stare meglio non vuol dire essere guariti. Pelle gialla, sangue o confusione sono segni gravissimi e senza ospedale non c'è cura.\nSe il malessere arriva presto, di solito passa entro un giorno."
+    ]
+   ]
+  },
+  {
+   "id": "annegamento",
+   "titolo": "Persona che annega",
+   "parole": [
+    "annegare",
+    "affogare",
+    "affogando",
+    "piscina",
+    "mare",
+    "lago",
+    "nuotare"
+   ],
+   "fonte": "Italian Resuscitation Council, Linee guida ERC 2025; Wilderness Medical Society, annegamento",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf",
+   "sezioni": [
+    [
+     "In acqua",
+     "Non tuffarti se non sei addestrato. Chiama aiuto a voce e lancia un salvagente, una corda o qualcosa che galleggia. Porgi un bastone o un remo restando a terra."
+    ],
+    [
+     "Fuori dall'acqua",
+     "1. Se non risponde e non respira normalmente, dai 5 soffi bocca a bocca.\n2. Poi alterna 30 compressioni e 2 soffi.\n3. Se arriva un defibrillatore, asciuga il torace e usalo.\n4. Se non sai fare i soffi, fai solo le compressioni."
+    ],
+    [
+     "Se respira",
+     "Mettila sul fianco, toglile i vestiti bagnati e coprila. Serve sempre un controllo medico, anche se sembra stare bene."
+    ],
+    [
+     "Senza medico",
+     "Non premere sulla pancia per far uscire l'acqua.\nDopo, tienila asciutta, al caldo e a riposo. Qualcuno la guardi per almeno 6 ore, meglio 12. Tosse forte, schiuma alla bocca, respiro veloce, labbra blu o sonnolenza vogliono dire che i polmoni peggiorano."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "trauma-cranico",
+   "titolo": "Botta in testa",
+   "parole": [
+    "trauma cranico",
+    "testa",
+    "caduta",
+    "botta",
+    "commozione cerebrale",
+    "battuto",
+    "sbattuto"
+   ],
+   "fonte": "MSD Manuale, versione per i pazienti; Hawaii Pacific Health, controllo dopo un trauma cranico",
+   "url": "https://www.msdmanuals.com/it-it/casa/lesioni-e-avvelenamento/lesioni-craniche/panoramica-sulle-lesioni-craniche",
+   "sezioni": [
+    [
+     "Segnali gravi",
+     "Ha perso conoscenza anche per poco, è confuso, vomita, ha convulsioni, vede o parla male, non muove bene una parte del corpo, perde sangue o liquido chiaro da naso o orecchie, o il mal di testa peggiora."
+    ],
+    [
+     "Cosa fare",
+     "1. Fermo: niente sport, niente guida.\n2. Se la caduta è stata forte, non muovere il collo.\n3. Premi sulle ferite che sanguinano.\n4. Non dare aspirina o ibuprofene: possono peggiorare un sanguinamento."
+    ],
+    [
+     "Le prime 24 ore",
+     "Qualcuno deve controllarlo ogni poche ore. Può dormire, ma svegliatelo ogni tanto: deve rispondere e riconoscervi. I segnali di allarme possono arrivare anche dopo ore o giorni."
+    ],
+    [
+     "Senza medico",
+     "1. Qualcuno resta con lui almeno 24 ore, meglio due giorni.\n2. Quando dorme sveglialo ogni 2 ore: deve dire nome, luogo e cosa è successo.\n3. Testa un po' sollevata, riposo, poca luce. Mangia leggero se non vomita.\n4. Se dal naso o dall'orecchio esce liquido chiaro, non tappare: copri con garza.\n5. Se peggiora, non si sveglia o ha una pupilla più grande, sanguina dentro: serve un chirurgo. Se c'è un ospedale raggiungibile, parti ai primi segni, non aspettare."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "parto",
+   "titolo": "Parto improvviso",
+   "parole": [
+    "partorire",
+    "nascita",
+    "nasce",
+    "contrazioni",
+    "doglie",
+    "incinta",
+    "travaglio",
+    "neonato",
+    "cordone"
+   ],
+   "fonte": "AUSL Bologna, dispensa sulle emergenze ostetriche; Hesperian, Where There Is No Doctor",
+   "url": "https://ausl.bologna.it/pro/corso-met/materiale-didattico/",
+   "avviso": "Se esce prima una mano, un piede o il cordone, il parto è molto pericoloso: se c'è un'ostetrica o un medico raggiungibile, trovali subito.",
+   "sezioni": [
+    [
+     "Subito",
+     "1. Falla mettere come sta più comoda su qualcosa di pulito, al caldo e con luce.\n2. Lavati a lungo le mani. Lava la zona con acqua e sapone.\n3. Prepara asciugamani puliti e asciutti, due lacci e una lametta nuova o forbici bollite 20 minuti.\n4. Non farla andare in bagno a spingere e non farle stringere le gambe."
+    ],
+    [
+     "Mentre nasce",
+     "Sostieni la testa senza tirare e senza ruotarla. Se il cordone è attorno al collo, prova a farlo passare sopra la testa."
+    ],
+    [
+     "Il neonato",
+     "Asciugalo subito, strofinandolo con delicatezza, e mettilo pelle a pelle sulla mamma, coperti insieme. Non tagliare il cordone e non tirarlo. Se dopo un minuto non respira, puliscigli bocca e naso e dagli soffi piccoli, solo con l'aria delle guance, uno ogni 3 secondi."
+    ],
+    [
+     "Dopo",
+     "La placenta esce di solito fra 5 minuti e un'ora: non tirare il cordone. Attacca il bambino al seno, aiuta a farla uscire e riduce il sangue. Controlla che sia intera."
+    ],
+    [
+     "Senza medico",
+     "Cordone: aspetta che non pulsi più e sia bianco. Lega stretto in due punti con lacci puliti e taglia in mezzo, a circa 2 cm dal bambino. Tienilo asciutto e pulito.\nMolto sangue, più di mezzo litro: 1. Massaggia forte la pancia sotto l'ombelico finché l'utero è duro come una palla. Ricontrolla ogni 15 minuti.\n2. Bambino al seno. 3. Falla urinare. 4. Se non smette, comprimi l'utero fra le due mani. 5. Sdraiata, gambe alzate, al caldo.\nÈ in pericolo se la placenta non esce in un'ora, se il sangue continua o se viene la febbre nei giorni dopo."
+    ]
+   ]
+  },
+  {
+   "id": "febbre-bambini",
+   "titolo": "Febbre nei bambini",
+   "parole": [
+    "febbre",
+    "bambino",
+    "neonato",
+    "temperatura",
+    "paracetamolo",
+    "tachipirina",
+    "pediatra"
+   ],
+   "fonte": "Istituto Mario Negri, La febbre nel bambino; Hesperian, Where There Is No Doctor",
+   "url": "https://nascita.marionegri.it/download/1_La_febbre_nel_bambino.pdf",
+   "sezioni": [
+    [
+     "Cosa fare",
+     "Fallo bere spesso, vestilo leggero e lascialo riposare. Misura la temperatura sotto l'ascella. Non serve svegliarlo per la medicina."
+    ],
+    [
+     "Farmaci",
+     "Paracetamolo solo se sta male, non per il numero sul termometro. La dose dipende dal peso: segui il foglietto. Non alternarlo con ibuprofene. Mai ibuprofene con varicella, vomito o diarrea."
+    ],
+    [
+     "Segnali gravi",
+     "Se ha meno di 3 mesi, se ha convulsioni, se è molto assonnato o irritabile, se ha il collo rigido, se respira male o se compaiono macchie rosse o viola sulla pelle."
+    ],
+    [
+     "Non fare",
+     "Niente ghiaccio o acqua fredda e non coprirlo troppo. Se vuoi dargli sollievo, spugna con acqua tiepida."
+    ],
+    [
+     "Senza medico",
+     "1. Un sorso ogni 5 minuti, anche di notte. Se fa pipì ogni poche ore, sta bevendo abbastanza.\n2. Allatta più spesso. Cibo quando lo vuole.\n3. Conta i respiri in un minuto quando è calmo: oltre 60 sotto i 2 mesi, oltre 50 fino a 1 anno, oltre 40 da 1 a 5 anni può essere polmonite.\n4. Scrivi febbre, respiri, pipì quattro volte al giorno.\nPolmonite e meningite hanno bisogno di antibiotici: se c'è un medico o una farmacia raggiungibile, parti ai primi segnali gravi."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "denti",
+   "titolo": "Dente rotto o caduto",
+   "parole": [
+    "dente",
+    "denti",
+    "avulso",
+    "caduto",
+    "scheggiato",
+    "dentista",
+    "mal di denti"
+   ],
+   "fonte": "MSD Manuale, versione per i pazienti; Hesperian, Where There Is No Doctor",
+   "url": "https://www.msdmanuals.com/it/casa/disturbi-del-cavo-orale-e-dentali/urgenze-odontoiatriche/denti-fratturati-mobili-e-perdita-traumatica-dei-denti",
+   "sezioni": [
+    [
+     "Dente permanente caduto",
+     "1. Prendilo dalla corona, non toccare la radice.\n2. Sciacqualo in acqua fredda per 10 secondi, senza strofinare.\n3. Rimettilo nel suo posto. Se non riesci, tienilo nel latte.\n4. Vai subito dal dentista: conta arrivare entro 30 minuti, al massimo un'ora."
+    ],
+    [
+     "Dente da latte",
+     "Non rimetterlo al suo posto: può danneggiare quello che crescerà. Vai comunque dal dentista."
+    ],
+    [
+     "Dente scheggiato",
+     "Se fa male con l'aria o con il freddo il nervo è vicino. Se vedi un punto rosso o sangue nel dente, può infettarsi."
+    ],
+    [
+     "Senza medico",
+     "Mal di denti: pulisci bene il buco dal cibo, sciacqua con acqua tiepida e sale, prendi un antidolorifico che già usi. Evita i dolci e lava i denti dopo ogni pasto.\nAscesso: gonfiore, pus o ghiandole dure sotto la mandibola vogliono dire infezione seria, che di solito richiede un antibiotico e poi togliere il dente. È in pericolo se gonfia il collo, non riesce ad aprire la bocca, a inghiottire o a respirare."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "panico",
+   "titolo": "Attacco di panico",
+   "parole": [
+    "panico",
+    "ansia",
+    "paura",
+    "agitazione",
+    "respirare",
+    "iperventilazione",
+    "calmarsi",
+    "calmare"
+   ],
+   "fonte": "HSE, servizio sanitario irlandese",
+   "url": "https://www.hse.ie/mental-health/issues/how-to-deal-with-panic-attacks/",
+   "avviso": "Dolore al petto, respiro difficile o svenimento per la prima volta: potrebbe non essere panico. Guarda Ictus e infarto.",
+   "sezioni": [
+    [
+     "Adesso",
+     "Passa sempre, di solito in 5-30 minuti, e non è pericoloso. Resta dove sei.\n1. Inspira piano dal naso contando fino a 5.\n2. Espira piano dalla bocca contando fino a 5.\n3. Continua per qualche minuto."
+    ],
+    [
+     "Torna al presente",
+     "Nomina 5 cose che vedi, 4 che senti, 3 che puoi toccare, 2 che puoi annusare, 1 che puoi gustare."
+    ],
+    [
+     "Aiutare un altro",
+     "Resta vicino, parla piano, fai respirare la persona insieme a te. Non dirle di calmarsi."
+    ]
+   ]
+  },
+  {
+   "id": "momento-buio",
+   "titolo": "Se pensi di farla finita",
+   "parole": [
+    "suicidio",
+    "suicidarmi",
+    "morire",
+    "uccidermi",
+    "farla finita",
+    "non ce la faccio",
+    "autolesionismo",
+    "disperato"
+   ],
+   "fonte": "Telefono Amico, Samaritans, Croce Rossa Italiana",
+   "url": "https://findahelpline.com/it",
+   "sezioni": [
+    [
+     "Adesso",
+     "Non restare da solo: vai adesso da qualcuno, anche un vicino, o chiama una persona di cui ti fidi e dille come stai. Se hai già fatto qualcosa, dillo subito a chi è vicino. Allontana quello con cui potresti farti male."
+    ],
+    [
+     "Con chi parlare",
+     "Croce Rossa, sostegno psicologico: 1520, sempre.\nTelefono Amico: 02 2327 2327.\nSamaritans: 06 77208977, dalle 13 alle 22.\nPer ragazzi, Telefono Azzurro: 19696, sempre."
+    ],
+    [
+     "Se è un altro",
+     "Chiediglielo in modo diretto e ascolta senza giudicare. Non lasciare sola la persona e allontana tutto quello con cui può farsi male. Se il pericolo è vicino, restate in due con lei, a turno."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "svenimento",
+   "titolo": "Svenimento e sangue dal naso",
+   "parole": [
+    "svenuto",
+    "svenire",
+    "svenimento",
+    "mancamento",
+    "epistassi",
+    "naso",
+    "sangue dal naso"
+   ],
+   "fonte": "Prefettura, comportamenti generali di primo soccorso",
+   "url": "https://prefettura.interno.gov.it/sites/default/files/31/2024-11/comportamenti-generali-di-primo-soccorso.docx",
+   "sezioni": [
+    [
+     "Svenimento",
+     "1. Controlla che respiri. Se non respira normalmente, inizia le compressioni.\n2. Se respira, sdraialo sulla schiena con le gambe sollevate e slaccia i vestiti stretti.\n3. Se non si riprende in fretta, mettilo sul fianco e controlla il respiro."
+    ],
+    [
+     "Sangue dal naso",
+     "Stringi le narici per 10 minuti con la testa un po' in avanti, mai indietro. Se dopo non smette, o il sangue scende in gola, continua a stringere altri 10 minuti, seduto e piegato in avanti."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "folgorazione",
+   "titolo": "Scossa elettrica",
+   "parole": [
+    "folgorato",
+    "fulminato",
+    "scossa",
+    "corrente",
+    "elettrico",
+    "presa"
+   ],
+   "fonte": "Prefettura, comportamenti generali di primo soccorso; MSD Manuale, lesioni elettriche",
+   "url": "https://prefettura.interno.gov.it/sites/default/files/31/2024-11/comportamenti-generali-di-primo-soccorso.docx",
+   "sezioni": [
+    [
+     "Cosa fare",
+     "1. Non toccare la persona finché è a contatto con la corrente.\n2. Stacca l'interruttore generale.\n3. Se non puoi, allontanala con un oggetto asciutto e isolante, come un manico di legno. Mai metallo o cose bagnate.\n4. Se non respira normalmente, inizia le compressioni."
+    ],
+    [
+     "Cavi dell'alta tensione",
+     "Non avvicinarti nemmeno: la corrente può passare anche senza contatto. Tieni lontani gli altri."
+    ],
+    [
+     "Senza medico",
+     "Riposo e qualcuno accanto per almeno un giorno: il cuore può perdere il ritmo. Le bruciature sulla pelle non dicono quanto è grave il danno dentro. Se è ben sveglia falla bere molto: deve fare pipì spesso. Urina scura vuol dire muscoli danneggiati e reni in pericolo."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "amputazione",
+   "titolo": "Dito o parte amputata",
+   "parole": [
+    "amputato",
+    "amputazione",
+    "dito tagliato",
+    "staccato",
+    "mozzato"
+   ],
+   "fonte": "Italian Resuscitation Council, Linee guida ERC 2025; Wilderness Medical Society; linee guida TCCC",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf",
+   "sezioni": [
+    [
+     "La persona",
+     "Ferma prima il sangue: premi forte. Se da un braccio o da una gamba non si ferma, usa un laccio 5-7 cm sopra la ferita."
+    ],
+    [
+     "La parte",
+     "1. Avvolgila in garza o panno pulito inumidito con acqua.\n2. Chiudila in un sacchetto impermeabile.\n3. Metti il sacchetto in un altro con acqua e ghiaccio. Il ghiaccio non deve toccarla.\n4. Scrivi nome e ora e mandala con il ferito."
+    ],
+    [
+     "Senza medico",
+     "Senza chirurgo la parte non si può riattaccare: pensa alla persona.\nLava il moncone con acqua potabile, copri con garza umida e fascia stretto. Tienilo sollevato. Cambia la medicazione ogni giorno e cerca i segni di infezione. Se c'è il laccio e la parte è staccata, non toglierlo."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "disidratazione",
+   "titolo": "Diarrea, vomito e disidratazione",
+   "parole": [
+    "diarrea",
+    "vomito",
+    "disidratato",
+    "sali",
+    "reidratare",
+    "soluzione",
+    "gastroenterite"
+   ],
+   "fonte": "CSS, Istituto Mario Negri; Rehydration Project; Hesperian, Where There Is No Doctor",
+   "url": "https://www.css.ch/it/clienti-privati/mia-salute/lessico-salute/rimedi-casalinghi/soluzione-orale-per-la-cura-della-diarrea.html",
+   "sezioni": [
+    [
+     "Bere",
+     "Bevi a piccoli sorsi, spesso. Le bustine di sali reidratanti della farmacia sono la scelta migliore, soprattutto per i bambini."
+    ],
+    [
+     "Se non hai le bustine",
+     "In 1 litro di acqua potabile sciogli 6 cucchiaini rasi di zucchero e mezzo cucchiaino raso di sale. Assaggia: non deve essere più salata delle lacrime. Misura bene: troppo sale fa male. Rifalla dopo 24 ore."
+    ],
+    [
+     "Quando serve il medico",
+     "Urina scarsa e scura, bocca secca, debolezza forte, confusione, sangue nelle feci. Subito per neonati, anziani e se non trattiene i liquidi."
+    ],
+    [
+     "Senza medico",
+     "1. Un sorso ogni 5 minuti, giorno e notte, finché torna a fare pipì normale.\n2. Adulti: almeno 3 litri al giorno. Dai 2 anni in su: da mezza tazza a una tazza grande dopo ogni scarica. Sotto i 2 anni: da un quarto a mezza tazza.\n3. Se vomita, aspetta 10 minuti e riprendi piano.\n4. Allatta e fai mangiare appena possibile.\n5. Tratta tutta l'acqua e lavate le mani: il contagio passa da lì.\nÈ in pericolo se non fa pipì da 12 ore, ha occhi infossati, è confusa o c'è molto sangue nelle feci."
+    ]
+   ],
+   "avviso": ""
+  },
+  {
+   "id": "farmaci-casa",
+   "titolo": "Farmaci e kit da tenere in casa",
+   "parole": [
+    "farmaci",
+    "medicine",
+    "kit",
+    "cassetta",
+    "pronto soccorso",
+    "cerotti",
+    "garze"
+   ],
+   "fonte": "MSD Manuale, Basi di primo soccorso",
+   "url": "https://www.msdmanuals.com/it-it/casa/lesioni-e-avvelenamento/primo-soccorso/basi-di-primo-soccorso",
+   "sezioni": [
+    [
+     "Per le ferite",
+     "Garze sterili, bende, cerotti, disinfettante, guanti, forbici, pinzetta, ghiaccio istantaneo, bende compressive."
+    ],
+    [
+     "Farmaci",
+     "Paracetamolo o ibuprofene, antistaminico, crema all'idrocortisone e le medicine che prendi ogni giorno. Leggi sempre il foglietto."
+    ],
+    [
+     "Controllo",
+     "Guarda le scadenze ogni 3 mesi e sostituisci quello che hai usato. Tieni tutto lontano dai bambini. Metti vicino termometro e torcia."
+    ]
+   ],
+   "avviso": ""
+  }
+ ]
+}

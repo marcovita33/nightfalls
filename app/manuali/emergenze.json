@@ -1,0 +1,350 @@
+{
+ "id": "emergenze",
+ "titolo": "Blackout ed emergenze",
+ "icona": "luce",
+ "schede": [
+  {
+   "id": "blackout",
+   "titolo": "Blackout: cosa fare",
+   "parole": [
+    "corrente",
+    "luce",
+    "elettricità",
+    "salta la luce",
+    "senza corrente",
+    "blackout",
+    "energia",
+    "buio",
+    "manca la corrente",
+    "interruttore"
+   ],
+   "fonte": "Comune di Ravenna, Protezione Civile: rischio blackout; Altroconsumo",
+   "url": "https://comune.ravenna.it/wp-content/uploads/2025/10/Manuale-prot.-civ.-Rischio-blackout-elettrico.pdf",
+   "avviso": "Generatori, bracieri e barbecue solo all'aperto: il monossido uccide.",
+   "sezioni": [
+    [
+     "Primi minuti",
+     "1. Guarda fuori: se manca anche ai vicini il guasto è della zona.\n2. Se manca solo a te, controlla il salvavita. Se scatta di nuovo dopo averlo rialzato, chiama un elettricista.\n3. Usa una torcia a pile.\n4. Spegni gli apparecchi che erano accesi."
+    ],
+    [
+     "Prime ore",
+     "Apri frigo e freezer il meno possibile. Usa il telefono solo per le emergenze. Non prendere l'ascensore finché la rete non è tornata stabile."
+    ],
+    [
+     "Se dura",
+     "Radio a pile per le notizie. Chi usa apparecchi medici elettrici prepari subito batterie di scorta e un'alternativa manuale. Un generatore va tenuto solo all'aperto, lontano da casa e garage, e non si collega all'impianto."
+    ],
+    [
+     "In ascensore",
+     "Non forzare le porte. Premi l'allarme e aspetta: l'aria non finisce."
+    ],
+    [
+     "Quando torna",
+     "Riaccendi pochi apparecchi alla volta. Controlla il cibo del frigo."
+    ]
+   ],
+   "da_verificare": [
+    "In ascensore"
+   ]
+  },
+  {
+   "id": "segnalare-guasto",
+   "titolo": "Segnalare un guasto elettrico",
+   "parole": [
+    "enel",
+    "e-distribuzione",
+    "guasto",
+    "pod",
+    "contatore",
+    "numero verde",
+    "distributore"
+   ],
+   "fonte": "e-distribuzione, canali di contatto; Altroconsumo; ESFI, cavi a terra",
+   "url": "https://www.altroconsumo.it/casa-energia/elettricita-e-gas/consigli/blackout-chi-chiamare-e-cosa-fare",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Chi chiamare",
+     "Il distributore di zona, non chi ti manda la bolletta. Il numero per i guasti e il codice POD sono sulla bolletta.\ne-distribuzione: 803 500.\nMilano e Brescia, Unareti: 800 933 301.\nRoma, Areti: 800 130 336.\nIreti, Piemonte ed Emilia-Romagna: 800 910 101."
+    ],
+    [
+     "Prima che serva",
+     "Salva numero e codice POD in una nota di Memoria."
+    ],
+    [
+     "Cavi a terra",
+     "Considerali sempre in tensione, anche se sembrano spenti. Stai ad almeno 11 metri, di più se è bagnato, e avvisa gli altri. Non spostarli con niente, nemmeno con un bastone. Se un cavo tocca la tua auto resta dentro. Se brucia, salta fuori a piedi uniti senza toccare auto e terra insieme, e allontanati strisciando i piedi."
+    ]
+   ]
+  },
+  {
+   "id": "zaino",
+   "titolo": "Zaino di emergenza",
+   "parole": [
+    "kit",
+    "zaino",
+    "72 ore",
+    "borsa",
+    "preparare",
+    "evacuazione",
+    "cosa portare",
+    "kit di emergenza"
+   ],
+   "fonte": "Protezione Civile, Io non rischio",
+   "url": "https://prefettura.interno.gov.it/sites/default/files/48/2024-01/io-non-rischio-vademecum_ok.pdf",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Essenziale",
+     "Acqua e cibo per 3 giorni, kit di primo soccorso, medicine abituali, torcia, radio a pile, pile di scorta, copia dei documenti, contanti, chiavi."
+    ],
+    [
+     "Utile",
+     "Coperta termica, giacca impermeabile, scarpe robuste, fischietto, coltellino, carica batterie, sapone e carta, mascherine, un foglio con i numeri importanti."
+    ],
+    [
+     "Lista",
+     "In Strumenti > Liste trovi lo zaino da spuntare. Controlla scadenze e pile due volte l'anno."
+    ]
+   ]
+  },
+  {
+   "id": "terremoto",
+   "titolo": "Terremoto",
+   "parole": [
+    "scossa",
+    "trema",
+    "terremoto",
+    "sisma",
+    "crollo",
+    "macerie"
+   ],
+   "fonte": "Protezione Civile, Io non rischio",
+   "url": "https://prefettura.interno.gov.it/sites/default/files/48/2024-01/io-non-rischio-vademecum_ok.pdf",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Durante, al chiuso",
+     "Non correre fuori. Riparati sotto un tavolo robusto o vicino a un muro portante, lontano da vetri, mobili e lampadari. Niente scale e ascensori."
+    ],
+    [
+     "Durante, all'aperto",
+     "Allontanati da edifici, alberi, lampioni e linee elettriche. In auto fermati lontano da ponti."
+    ],
+    [
+     "Dopo",
+     "1. Controlla chi è con te.\n2. Chiudi gas, acqua e corrente.\n3. Metti le scarpe ed esci con calma, senza ascensore.\n4. Vai all'area di attesa del tuo comune.\n5. Usa il telefono solo se necessario. Aspettati altre scosse."
+    ],
+    [
+     "Se sei sotto le macerie",
+     "Copri bocca e naso, non sprecare voce. Batti tre colpi su un tubo o usa il fischio di SOS."
+    ],
+    [
+     "Prima",
+     "Fissa mobili e scaffali ai muri, sposta quelli pesanti dal letto, impara dove si chiudono gas, acqua e luce."
+    ]
+   ]
+  },
+  {
+   "id": "alluvione",
+   "titolo": "Alluvione",
+   "parole": [
+    "acqua alta",
+    "inondazione",
+    "fiume",
+    "pioggia",
+    "allagamento",
+    "esondazione",
+    "cantina",
+    "fango",
+    "alluvione"
+   ],
+   "fonte": "Protezione Civile, Io non rischio",
+   "url": "https://prefettura.interno.gov.it/sites/default/files/48/2024-01/io-non-rischio-vademecum_ok.pdf",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Se sei in casa",
+     "Non scendere in cantina o in garage. Sali ai piani alti, senza ascensore. Chiudi il gas e stacca la corrente, ma solo se il quadro è all'asciutto."
+    ],
+    [
+     "Se sei fuori",
+     "Vai verso un punto alto. Evita sottopassi, ponti, argini e strade allagate. Bastano pochi centimetri d'acqua veloce per farti cadere."
+    ],
+    [
+     "In auto",
+     "Non attraversare l'acqua. Se il motore si ferma e l'acqua sale, esci subito e raggiungi un punto alto."
+    ],
+    [
+     "Dopo",
+     "Non bere dal rubinetto finché il comune non dà il via libera. Butta il cibo toccato dall'acqua. Attento al fango: nasconde buche e tombini aperti."
+    ],
+    [
+     "Allerta",
+     "Verde, gialla, arancione, rossa. Con arancione o rossa evita i piani bassi, anche per dormire."
+    ]
+   ]
+  },
+  {
+   "id": "incendio",
+   "titolo": "Incendio",
+   "parole": [
+    "fuoco",
+    "fumo",
+    "incendio",
+    "estintore",
+    "bruciare",
+    "pentola",
+    "boschivo",
+    "fiamme"
+   ],
+   "fonte": "Regione Valle d'Aosta, opuscolo sulla sicurezza in casa con i Vigili del Fuoco; Io non rischio, incendi boschivi",
+   "url": "https://regione.vda.it/allegato.aspx?pk=38072",
+   "avviso": "",
+   "sezioni": [
+    [
+     "In casa",
+     "1. Esci subito e fai uscire tutti. Chiudi la porta dietro di te.\n2. Mai l'ascensore.\n3. Con il fumo stai basso e respira attraverso un panno, meglio se bagnato."
+    ],
+    [
+     "Se sei bloccato",
+     "Chiudi la porta e tappa le fessure con stracci, meglio se bagnati. Fatti vedere alla finestra."
+    ],
+    [
+     "Padella in fiamme",
+     "Mai acqua. Copri con un coperchio per soffocare la fiamma."
+    ],
+    [
+     "Vestiti in fiamme",
+     "Non correre. Togli i vestiti se riesci, oppure rotola a terra o copriti con una coperta."
+    ],
+    [
+     "Nel bosco",
+     "Cerca una via di fuga verso una strada o un corso d'acqua. Non fermarti dove il vento porta il fuoco. Se non hai scelta, attraversa le fiamme dove sono più basse e passa nella zona già bruciata. Altrimenti sdraiati a terra dove non c'è niente che brucia: il fumo sale."
+    ]
+   ]
+  },
+  {
+   "id": "gas",
+   "titolo": "Fuga di gas",
+   "parole": [
+    "odore di gas",
+    "metano",
+    "gpl",
+    "fuga",
+    "bombola",
+    "puzza di gas",
+    "esplosione",
+    "perdita di gas"
+   ],
+   "fonte": "Vigili del Fuoco, riportati da Geopop; Regione Valle d'Aosta",
+   "url": "https://www.geopop.it/fuga-di-gas-come-riconoscere-chi-chiamare-cosa-fare-segnali-cause-indicazioni-vigili-del-fuoco/",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Se senti odore",
+     "1. Niente fiamme, interruttori, campanelli o telefono in casa.\n2. Apri subito le finestre.\n3. Chiudi il rubinetto del gas, vicino al contatore o sulla bombola.\n4. Esci e avvisa i vicini. Rientra solo quando l'odore è sparito."
+    ],
+    [
+     "Il numero",
+     "Il pronto intervento del distributore è gratuito ed è scritto sulla bolletta e vicino al contatore. Salvalo in Memoria."
+    ],
+    [
+     "GPL",
+     "È più pesante dell'aria e resta in basso: per farlo uscire apri le porte verso l'esterno, non bastano le finestre."
+    ]
+   ],
+   "da_verificare": [
+    "Il numero"
+   ]
+  },
+  {
+   "id": "maremoto",
+   "titolo": "Maremoto",
+   "parole": [
+    "tsunami",
+    "maremoto",
+    "onda",
+    "mare si ritira",
+    "spiaggia"
+   ],
+   "fonte": "Protezione Civile, Io non rischio",
+   "url": "https://prefettura.interno.gov.it/sites/default/files/48/2024-01/io-non-rischio-vademecum_ok.pdf",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Segnali",
+     "Un terremoto forte o lungo sulla costa, un rumore cupo dal mare, il mare che si ritira all'improvviso."
+    ],
+    [
+     "Cosa fare",
+     "Non aspettare l'allarme. Vai a piedi verso l'alto o ai piani alti di un edificio robusto. Avvisa gli altri. Non usare l'auto."
+    ],
+    [
+     "Dopo",
+     "Resta in alto finché le autorità non danno il via libera: le onde sono più di una e le successive possono essere più alte."
+    ]
+   ]
+  },
+  {
+   "id": "neve",
+   "titolo": "Neve, ghiaccio e bloccati in auto",
+   "parole": [
+    "neve",
+    "ghiaccio",
+    "bloccato in auto",
+    "catene",
+    "bufera",
+    "inverno"
+   ],
+   "fonte": "California Department of Public Health, freddo in viaggio; Croce Rossa americana, tubi gelati",
+   "url": "https://cdph.ca.gov/Programs/EPO/Pages/Cold-Weather-Road-Hazards.aspx",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Bloccato in auto",
+     "1. Resta in auto: è il riparo migliore e ti trovano prima.\n2. Controlla che la neve non tappi lo scarico: il monossido entra in macchina.\n3. Motore e riscaldamento per 10 minuti ogni ora, con un finestrino appena aperto.\n4. Muovi braccia e gambe, copriti con tutto quello che hai, resta sveglio.\n5. Lega un panno colorato alla maniglia."
+    ],
+    [
+     "In casa",
+     "Con il gelo forte lascia gocciolare l'acqua fredda e apri gli sportelli sotto i lavandini. Avvolgi i tubi scoperti, anche con giornali. Scalda una sola stanza e chiudi le altre."
+    ],
+    [
+     "A piedi",
+     "Passi corti, scarpe con suola scolpita, mani libere. Non camminare sotto i cornicioni."
+    ]
+   ],
+   "da_verificare": [
+    "A piedi"
+   ]
+  },
+  {
+   "id": "fulmini",
+   "titolo": "Temporali e fulmini",
+   "parole": [
+    "fulmine",
+    "temporale",
+    "tuono",
+    "tempesta",
+    "vento"
+   ],
+   "fonte": "NOAA, servizio meteo degli Stati Uniti; Prefettura, temporali e fulmini",
+   "url": "https://www.noaa.gov/jetstream/lightning-safety",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Quanto è lontano",
+     "Conta i secondi fra lampo e tuono e dividi per 3: sono i chilometri. Se senti il tuono sei già in pericolo."
+    ],
+    [
+     "All'aperto",
+     "Entra in un edificio o in auto. Lontano da alberi isolati, pali, tralicci, recinzioni e acqua. In montagna scendi da creste e cime, posa i metalli, accovacciati a piedi uniti a una decina di metri dagli altri. Non sdraiarti."
+    ],
+    [
+     "In casa",
+     "Stacca gli apparecchi, evita rubinetti, doccia e tubature, stai lontano dalle finestre. Aspetta almeno 30 minuti dall'ultimo tuono."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+# Sezione della scheda diabete che deve aprirsi: 0 calo, 2 insulina che manca o glicemia alta. Casi da tenere giusti.
+0 ## - ## ha fatto l'insulina e non ha mangiato, è confuso
+0 ## - ## ho preso troppa insulina
+0 ## - ## ha la glicemia bassissima
+0 ## - ## ipoglicemia cosa gli do
+0 ## - ## ha fatto una doppia dose di insulina
+0 ## - ## è diabetico e trema e suda
+2 ## - ## ho finito l'insulina
+2 ## - ## come conservo l'insulina senza frigo
+2 ## - ## ha la glicemia altissima
+2 ## - ## non trovo più insulina
+2 ## - ## l'insulina è rimasta al caldo
+2 ## - ## iperglicemia

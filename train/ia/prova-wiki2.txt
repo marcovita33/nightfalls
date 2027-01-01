@@ -1,0 +1,61 @@
+# Secondo gruppo per l'enciclopedia, misurato una volta sola.
+stoccolma ## capitale della svezia
+buenos ## qual è la capitale dell'argentina
+4478|4.478|4476 ## quanto è alto il cervino
+fiume|torin|francia ## dove nasce la dora baltea
+1452 ## quando è nato leonardo da vinci
+1564 ## quando è nato galileo galilei
+vinci ## dove è nato leonardo da vinci
+1519 ## quando è morto leonardo da vinci
+regina|egitto ## chi era cleopatra
+poeta ## chi era giacomo leopardi
+felin|carnivor|mammifer ## cos'è una tigre
+rettil ## cos'è un coccodrillo
+uccell ## cos'è un'aquila
+spagnol ## che lingua si parla in messico
+cinese|mandarin ## che lingua si parla in cina
+gennaro ## patrono di napoli
+torinesi ## come si chiamano gli abitanti di torino
+abitanti|2\.7 ## quanti abitanti ha roma
+partenopei|napoletani ## come si chiamano gli abitanti di napoli
+80|79 ## numero atomico dell'oro
+tirreno ## dove sfocia il tevere
+1815 ## quando ci fu la battaglia di waterloo
+antichi egizi|egitt|faraon ## cosa sono le piramidi di giza
+pechino|cina ## dove si trova la città proibita
+gravit|forza ## cos'è la forza di gravità
+muscol|sangue ## a cosa serve il cuore
+respir|gas ## a cosa servono i polmoni
+fegato|bile ## cos'è il fegato
+insulin|glic ## cos'è l'insulina
+vulcan ## cos'è il magma
+sismic|terremot ## cos'è la scala richter
+elettron|atom ## cos'è un elettrone
+sicilian|agrigento ## chi era luigi pirandello
+1492 ## quando arrivò cristoforo colombo in america
+gerusalemme|israele ## dove si trova il muro del pianto
+venezia ## dove si trova il ponte di rialto
+pisa ## dove si trova la torre pendente
+filosof ## chi era socrate
+filosof|matemat ## chi era cartesio
+macedon ## chi era alessandro magno
+impero|roman ## chi era nerone
+stella|costellaz ## cos'è orione
+eruz|vulcan|napoli ## cos'è il vesuvio
+latte ## come si ottiene il burro
+lievit|farina ## cos'è il lievito
+risott|zafferano ## ingredienti del risotto alla milanese
+basilico ## cosa c'è nel pesto alla genovese
+fibra|tessut|pianta ## cos'è il cotone
+magnet|nord ## come funziona la bussola
+elettr|chimic ## come funziona una batteria
+semicondutt|transistor ## cos'è un transistor
+parlament|legg ## cos'è il parlamento italiano
+giudaism|ebra ## cos'è l'ebraismo
+islam|musulman ## cos'è il ramadan
+1946 ## referendum monarchia o repubblica
+mafi|magistrat ## chi era giovanni falcone
+pilota|formula ## chi era ayrton senna
+cantant|queen ## chi era freddie mercury
+fellini ## chi ha diretto la dolce vita
+gladiat|scott ## chi ha diretto il gladiatore

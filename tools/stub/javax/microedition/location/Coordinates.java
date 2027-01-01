@@ -1,0 +1,1 @@
+package javax.microedition.location; public class Coordinates{double a,o;public Coordinates(double x,double y,float z){a=x;o=y;}public double getLatitude(){return a;}public double getLongitude(){return o;}public float getAltitude(){return 0;}public float distance(Coordinates c){return 0;}}

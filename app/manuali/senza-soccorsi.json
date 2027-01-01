@@ -1,0 +1,498 @@
+{
+ "id": "senza-soccorsi",
+ "titolo": "Senza soccorsi",
+ "icona": "cross",
+ "schede": [
+  {
+   "id": "senza-soccorsi",
+   "titolo": "Da dove cominciare",
+   "parole": [
+    "nessuno arriva",
+    "niente soccorsi",
+    "siamo soli",
+    "niente medico",
+    "ospedale chiuso"
+   ],
+   "fonte": "Hesperian, Where There Is No Doctor; Università della British Columbia, soccorso in zone remote",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Adesso",
+     "1. Prima tu: se il posto è pericoloso, non diventare il secondo ferito.\n2. Respira? Se no, massaggio cardiaco.\n3. Perde molto sangue? Premi forte.\n4. È incosciente ma respira? Sul fianco.\n5. Coprilo e isolalo da terra.\n6. Poi guarda tutto il corpo, dalla testa ai piedi, e apri la scheda del problema più grave."
+    ],
+    [
+     "Nelle ore dopo",
+     "Scrivi l'ora e come sta: risponde, respiro, polso, colore della pelle, pipì. Ricontrolla ogni 15 minuti se è grave, ogni ora se è stabile. Conta come cambia, più del singolo valore."
+    ],
+    [
+     "Partire o restare",
+     "Parti verso un medico, se ne esiste uno raggiungibile, quando peggiora: confusione, respiro difficile, pallore e sudore freddo, dolore che cresce, dita fredde e insensibili sotto una frattura.\nResta se è stabile, se il viaggio è più pericoloso o se la schiena può essere rotta. Manda due persone a cercare aiuto, con un biglietto scritto."
+    ],
+    [
+     "Chi può aiutare",
+     "Medici, infermieri, veterinari, farmacisti, ostetriche e volontari del soccorso vivono anche vicino a te. Chiedi porta a porta e segna i nomi in Memoria prima che serva."
+    ],
+    [
+     "Il limite",
+     "Senza chirurgia, sangue e antibiotici alcune ferite uccidono anche se fai tutto bene. Le cose che salvano più persone sono semplici: fermare il sangue, acqua pulita, mani lavate, caldo, bere."
+    ]
+   ],
+   "da_verificare": [
+    "Chi può aiutare",
+    "Il limite"
+   ]
+  },
+  {
+   "id": "assistere",
+   "titolo": "Curare un malato per giorni",
+   "parole": [
+    "malato a letto",
+    "assistere",
+    "accudire",
+    "febbre alta",
+    "influenza",
+    "curare a casa"
+   ],
+   "fonte": "Hesperian, Where There Is No Doctor; Angels Initiative",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Ogni giorno",
+     "1. Aria pulita, luce, silenzio. Coperto se ha freddo, scoperto se ha la febbre.\n2. Lavalo con acqua tiepida e cambia le lenzuola sporche.\n3. Se è debole, fagli cambiare posizione molte volte. Se non si muove, giralo ogni 2-3 ore: evita piaghe e polmonite.\n4. Lavati le mani prima e dopo."
+    ],
+    [
+     "Bere e mangiare",
+     "Almeno 2 litri al giorno, di più con febbre o diarrea. Se beve a fatica, un sorso ogni 5-10 minuti. Cibo quando lo vuole, poco e spesso: zuppe, riso, patate, avena, con un po' di zucchero e olio."
+    ],
+    [
+     "Scrivi",
+     "Quattro volte al giorno: temperatura, polso, respiri al minuto, quanto beve, quante volte fa pipì. Una nota in Memoria basta."
+    ],
+    [
+     "Segnali gravi",
+     "Molto sangue. Labbra blu. Respiro molto difficile. Non si sveglia. Niente pipì da 12 ore o niente da bere da un giorno. Collo rigido. Convulsioni ripetute. Feci nere. Febbre oltre 39 che non scende o dura più di 4 giorni."
+    ],
+    [
+     "Se è contagioso",
+     "Una stanza sola e una sola persona che lo cura. Piatti e biancheria separati, finestra aperta, naso e bocca coperti per tutti e due."
+    ]
+   ],
+   "da_verificare": [
+    "Se è contagioso"
+   ]
+  },
+  {
+   "id": "ferita-infetta",
+   "titolo": "Ferita infetta",
+   "parole": [
+    "infezione",
+    "pus",
+    "ascesso",
+    "foruncolo",
+    "ferita rossa",
+    "sangue infetto",
+    "sepsi"
+   ],
+   "fonte": "Hesperian, Where There Is No Doctor",
+   "url": "",
+   "avviso": "Lavati le mani prima e dopo. Brucia o seppellisci le garze sporche.",
+   "sezioni": [
+    [
+     "Riconoscila",
+     "Rossa, gonfia, calda, dolorosa, con pus o cattivo odore."
+    ],
+    [
+     "Cura",
+     "1. Panni caldi puliti per 20 minuti, 4 volte al giorno. Mano o piede: in un secchio d'acqua calda.\n2. Tienila sollevata sopra il cuore e a riposo.\n3. Riapri i bordi se era chiusa, lava con acqua bollita e cambia la garza ogni giorno.\n4. Ascesso o foruncolo: solo panni caldi finché si apre da solo. Non schiacciare."
+    ],
+    [
+     "Si allarga",
+     "Febbre, una linea rossa che sale, ghiandole gonfie. Serve un antibiotico: usa solo quello prescritto per la pelle, con la dose del foglietto, mai se sei allergico, e finisci la scatola."
+    ],
+    [
+     "Gangrena",
+     "Odore terribile, liquido grigio o marrone, pelle nera con bolle d'aria. Uccide in fretta: serve un chirurgo."
+    ],
+    [
+     "Tetano",
+     "Mandibola rigida e spasmi, giorni dopo una ferita sporca. Non si cura a casa: si evita con il vaccino e lavando a fondo le ferite."
+    ]
+   ],
+   "da_verificare": [
+    "Tetano"
+   ]
+  },
+  {
+   "id": "trasportare",
+   "titolo": "Spostare un ferito",
+   "parole": [
+    "barella",
+    "trasportare",
+    "portare via",
+    "muovere ferito",
+    "spostare"
+   ],
+   "fonte": "Hesperian, Where There Is No Doctor; Università della British Columbia, soccorso in zone remote",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Prima",
+     "Sposta solo se il posto è pericoloso, per curarlo o per portarlo da un medico. Prima respiro libero, sangue fermo, fratture steccate. Preparate tutto e provate il movimento senza di lui: va mosso una volta sola."
+    ],
+    [
+     "Schiena o collo",
+     "Panni piegati ai lati della testa. Sollevatelo in quattro o cinque, insieme, senza piegare testa, collo e schiena."
+    ],
+    [
+     "Barella",
+     "Due pali robusti e due giacche chiuse con le maniche infilate all'interno, oppure una coperta piegata in tre intorno ai pali. Provatela prima con una persona sana."
+    ],
+    [
+     "Durante",
+     "Legatelo e copritelo. Piedi in alto, anche in salita. Cambiatevi spesso. Fermatevi ogni 15 minuti e controllate respiro, fasciature e dita."
+    ]
+   ],
+   "da_verificare": [
+    "Barella"
+   ],
+   "figure": {
+    "Barella": "barella"
+   }
+  },
+  {
+   "id": "pancia-torace",
+   "titolo": "Ferita a pancia o torace",
+   "parole": [
+    "coltellata",
+    "sparo",
+    "proiettile",
+    "ferita addome",
+    "ferita torace",
+    "ferita petto"
+   ],
+   "fonte": "Hesperian, Where There Is No Doctor",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Torace",
+     "Se l'aria entra dal buco: copri con garza unta o plastica pulita, fissata su tre lati. Se respira peggio, sollevala un momento. Fallo stare nella posizione in cui respira meglio."
+    ],
+    [
+     "Pancia",
+     "1. Copri con un panno pulito.\n2. Se esce l'intestino non rimetterlo dentro: panno bagnato con acqua bollita, raffreddata e poco salata, sempre umido.\n3. Niente da mangiare o da bere. Se il medico è a più di 2 giorni, solo piccoli sorsi d'acqua."
+    ],
+    [
+     "Shock",
+     "Pallido, sudato, freddo, polso veloce, confuso. Sdraialo con i piedi più in alto, caldo, vestiti slacciati."
+    ],
+    [
+     "Quanto è grave",
+     "Senza un chirurgo spesso non si sopravvive. Se un ospedale funziona, anche lontano, parti subito."
+    ]
+   ],
+   "figure": {
+    "Torace": "tre-lati"
+   }
+  },
+  {
+   "id": "lussazione",
+   "titolo": "Spalla fuori posto",
+   "parole": [
+    "lussazione",
+    "spalla uscita",
+    "slogata",
+    "braccio uscito"
+   ],
+   "fonte": "Hesperian, Where There Is No Doctor",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Rimetterla",
+     "Solo se sei sicuro che non sia rotta e il prima possibile: dopo è più difficile.\n1. A pancia in giù su un tavolo, braccio che pende.\n2. Tira piano verso il basso, costante, per 15-20 minuti, senza strappi. Oppure lega al polso un peso, partendo da 5 kg e mai oltre 10.\n3. Poi lascia andare piano: la spalla dovrebbe tornare al suo posto."
+    ],
+    [
+     "Dopo",
+     "Braccio fasciato al corpo da una settimana a un mese. Slegalo 3 volte al giorno e fai piccoli cerchi. Niente pesi per un mese, niente sforzi per 2-3 mesi."
+    ],
+    [
+     "Fermati se",
+     "Il dolore aumenta molto, la mano diventa fredda, bianca o insensibile, o senti scrocchiare. Allora fascia il braccio al corpo."
+    ]
+   ],
+   "da_verificare": [
+    "Fermati se"
+   ],
+   "figure": {
+    "Rimetterla": "spalla"
+   }
+  },
+  {
+   "id": "acqua-lunga",
+   "titolo": "Acqua per settimane",
+   "parole": [
+    "acqua finita",
+    "acqua rubinetto non esce",
+    "acqua per giorni",
+    "depurare",
+    "cisterna"
+   ],
+   "fonte": "CDC e OMS, acqua in emergenza; IFRC, riuso dell'acqua",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "In ordine",
+     "1. Riempi subito vasca, pentole e bottiglie finché il rubinetto funziona.\n2. Bottiglie, scaldabagno, ghiaccio, liquido delle scatolette.\n3. Pioggia, poi sorgenti e pozzi, poi fiumi e laghi.\n4. Mai acqua con carburante o prodotti chimici: non si può rendere sicura."
+    ],
+    [
+     "Renderla sicura",
+     "1. Lasciala riposare: due giorni in un contenitore chiuso tolgono già molto sporco.\n2. Versa piano e filtra con un panno pulito piegato.\n3. Bolli 1 minuto. Se manca combustibile, candeggina o sole: vedi Rendere potabile l’acqua."
+    ],
+    [
+     "Conservarla",
+     "Contenitori puliti con coperchio, al fresco e al buio. Meglio con un rubinetto: non metterci dentro mani o tazze. Segna quelli già trattati."
+    ],
+    [
+     "Usarla due volte",
+     "Acqua dei piatti e del bucato per lo scarico. Prima bere, poi cucinare, poi mani, per ultimo il resto."
+    ]
+   ]
+  },
+  {
+   "id": "cibo-lungo",
+   "titolo": "Cibo per settimane",
+   "parole": [
+    "poco cibo",
+    "razionare",
+    "fame",
+    "cibo finito",
+    "scorte finite"
+   ],
+   "fonte": "FEMA, Food and Water in an Emergency; Oregon State University",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "In che ordine",
+     "1. Frigo. 2. Freezer. 3. Scorte secche e scatolette."
+    ],
+    [
+     "Razionare",
+     "Un adulto sano può mangiare la metà del solito a lungo. Non ridurre a bambini e donne incinte. Almeno un pasto completo al giorno. Meno sforzi se mangi meno. L'acqua non si raziona."
+    ],
+    [
+     "Quanto durano",
+     "Circa 6 mesi: latte in polvere, frutta secca, crackers. Circa 1 anno: scatolette, marmellata, burro d'arachidi. Molti anni, asciutti e chiusi: riso bianco, pasta, grano, sale."
+    ],
+    [
+     "Cucinare",
+     "All'aperto: griglia, fornello, fuoco. Le scatolette si mangiano anche fredde. Per scaldarle aprile e togli la carta. Per risparmiare: porta a bollore, poi chiudi la pentola in una scatola piena di coperte."
+    ],
+    [
+     "Non rischiare",
+     "Butta scatolette gonfie, arrugginite a fondo o che spruzzano. Non mangiare funghi, bacche e piante che non conosci: la fame uccide in settimane, un errore in giorni."
+    ]
+   ],
+   "da_verificare": [
+    "Non rischiare"
+   ]
+  },
+  {
+   "id": "bagno-lungo",
+   "titolo": "WC e rifiuti per settimane",
+   "parole": [
+    "bagno senza acqua",
+    "wc",
+    "cacca",
+    "latrina",
+    "fogna",
+    "secchio"
+   ],
+   "fonte": "Oregon State University, rifiuti senza fognature; CDC",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Due secchi",
+     "1. Un secchio per la pipì, senza sacco. Uno per le feci, con un sacco robusto.\n2. Dopo ogni uso delle feci copri con mezza tazza di segatura, terra secca o carta sminuzzata.\n3. La carta va nel secchio delle feci."
+    ],
+    [
+     "Svuotarli",
+     "Pipì: allungala con acqua e versala per terra, ogni volta in un punto diverso.\nFeci: sacco pieno a metà, chiudilo in un secondo sacco e tienilo lontano da acqua, cibo, animali e topi. Usa i guanti."
+    ],
+    [
+     "Buca",
+     "Se hai un terreno, scava e copri con terra ogni volta. Almeno 30 metri da pozzi, fiumi e sorgenti, e mai in salita rispetto all'acqua."
+    ],
+    [
+     "Mani",
+     "Un contenitore con rubinetto, sapone e un secchio sotto: uno vicino al WC, uno dove si cucina. È quello che evita la diarrea a tutti."
+    ]
+   ],
+   "figure": {
+    "Due secchi": "secchi"
+   }
+  },
+  {
+   "id": "luce-lunga",
+   "titolo": "Luce e corrente per settimane",
+   "parole": [
+    "luce",
+    "torcia",
+    "batterie",
+    "pile",
+    "candele",
+    "solare",
+    "corrente per giorni"
+   ],
+   "fonte": "Oregon State University, vivere senza corrente",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Luce",
+     "Torce LED o frontali, una a testa. Le lampade solari da giardino di giorno si caricano fuori e di notte fanno luce in casa. Candele solo in un portacandele stabile, mai da sole."
+    ],
+    [
+     "Telefono",
+     "Luminosità bassa e GPS spento quando non serve. Spegnilo fra un orario di contatto e l'altro. Tienilo al caldo: il freddo scarica la batteria."
+    ],
+    [
+     "Caricare",
+     "Pannello solare con powerbank, presa dell'auto a motore acceso all'aperto, mai in garage. Vedi Energia di scorta."
+    ],
+    [
+     "Generatore",
+     "Solo all'aperto, lontano da porte e finestre, asciutto. Mai attaccato alle prese di casa. Se ti gira la testa, vai subito all'aria."
+    ]
+   ],
+   "da_verificare": [
+    "Telefono",
+    "Caricare"
+   ]
+  },
+  {
+   "id": "comunicare",
+   "titolo": "Comunicare senza rete",
+   "parole": [
+    "telefono non prende",
+    "radio",
+    "cb",
+    "walkie talkie",
+    "messaggi",
+    "contattare famiglia"
+   ],
+   "fonte": "Rete Radio Montana; Wimo, banda CB; lezione di radiocomunicazioni per la protezione civile; IFRC, punti di ritrovo",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Ascoltare",
+     "La radio FM del Nokia funziona senza rete, con il cavo degli auricolari. Ascolta 10 minuti a orari fissi. La radio dell'auto riceve anche a casa senza corrente."
+    ],
+    [
+     "Walkie talkie PMR",
+     "Canale 8 con sottotono 16 è quello della Rete Radio Montana. Portano poco: sali in alto. Accordatevi su canale e orari, per esempio i primi 5 minuti di ogni ora."
+    ],
+    [
+     "CB",
+     "Canale 9 per le emergenze, canale 19 quello dei camionisti. Molti camion e case ne hanno una."
+    ],
+    [
+     "Come si parla",
+     "Controlla che il canale sia libero. Chiama due volte il nome dell'altro, poi di' chi sei e dove. Aspetta un secondo dopo aver premuto. Fatti ripetere i messaggi importanti."
+    ],
+    [
+     "Con la famiglia",
+     "Decidete adesso tre punti di ritrovo: in casa, appena fuori casa e fuori dal quartiere. Chi è lontano ci va senza deviazioni. Scegliete anche dove lasciare biglietti con data, ora e direzione."
+    ]
+   ],
+   "da_verificare": [
+    "Ascoltare"
+   ]
+  },
+  {
+   "id": "sicurezza",
+   "titolo": "Stare al sicuro con gli altri",
+   "parole": [
+    "ladri",
+    "sicurezza",
+    "saccheggi",
+    "vicini",
+    "violenza",
+    "difendersi",
+    "protezione casa"
+   ],
+   "fonte": "IFRC, messaggi per la sicurezza delle famiglie; Guida pratica Nightfalls",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Con i vicini",
+     "Un gruppo che si conosce è più sicuro di una casa isolata. Fate un elenco: chi è solo, chi è malato, chi sa fare cosa. Turni per acqua, cibo e guardia."
+    ],
+    [
+     "In casa",
+     "Chiudi porte e finestre, tende tirate di notte. Non far vedere luci, scorte e generatore. Non dire in giro quanto hai."
+    ],
+    [
+     "Fuori",
+     "In due, di giorno, dicendo a qualcuno strada e orario. Evita folle, litigi e file che si scaldano. Tieni sempre una via d'uscita."
+    ],
+    [
+     "Se c'è violenza",
+     "Allontanati. Le cose si ricomprano, e una ferita senza ospedale può ucciderti. Consegna quello che chiedono, non inseguire."
+    ],
+    [
+     "La testa",
+     "Paura, rabbia e tristezza sono normali, e ognuno reagisce a modo suo. State insieme. Riportate i bambini ai loro orari e giochi appena si può. Dormite a turno e date a tutti un compito."
+    ]
+   ],
+   "da_verificare": [
+    "In casa",
+    "Fuori",
+    "Se c'è violenza"
+   ]
+  },
+  {
+   "id": "morto",
+   "titolo": "Se qualcuno muore",
+   "parole": [
+    "morto",
+    "cadavere",
+    "seppellire",
+    "sepoltura",
+    "corpo"
+   ],
+   "fonte": "OMS, gestione dei corpi dopo i disastri",
+   "url": "",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Essere sicuri",
+     "Non risponde, non respira e non ha polso per almeno 1 minuto, controllato più volte. Se è molto freddo, prima scaldalo: può sembrare morto."
+    ],
+    [
+     "Il rischio",
+     "Un corpo non provoca epidemie, a meno che sia morto di una malattia contagiosa. Usa guanti e stivali e lavati le mani con il sapone."
+    ],
+    [
+     "Sepoltura",
+     "Fossa profonda almeno 1,5 metri, sopra il livello dell'acqua, ad almeno 200 metri da pozzi e sorgenti. Metti un segno con il nome."
+    ],
+    [
+     "Da scrivere",
+     "Nome, data, ora, luogo della sepoltura e coordinate dal GPS. Conserva documenti e oggetti: serviranno alla famiglia."
+    ]
+   ],
+   "da_verificare": [
+    "Essere sicuri"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+Tema Nightfalls
+
+Sfondi, cornici e icone delle applicazioni: Nightfalls.
+Gli altri segni e la descrizione del tema derivano dal tema "Haze":
+Copyright (c) Nokia Corporation and/or its subsidiary(-ies). Eclipse Public License v1.0.
+
+These parts are made available under the terms of the Eclipse Public License v1.0,
+http://www.eclipse.org/legal/epl-v10.html
+They were recoloured and adapted for this theme. They come WITHOUT WARRANTY OF ANY KIND;
+contributors exclude all liability for damages.
+
+Source / sorgente originale:
+https://github.com/SymbianSource/oss.FCL.sf.mw.uiresources (skins/AknSkinContent/srcdata/haze/haze.zip)
+The modified files are produced from it by crea.py, in the Nightfalls project, and are available
+on request from whoever gave you this theme. / I file modificati si ottengono con crea.py del
+progetto Nightfalls e si possono chiedere a chi ha dato il tema.

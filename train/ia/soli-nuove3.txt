@@ -1,0 +1,17 @@
+# Terzo gruppo, fuori dall'indice e dall'addestramento. Prima di affina2.py 18 giuste, 14 proposte, 7 dubbi a vuoto, 2 sbagliate su 41; dopo 23, 13, 3, 2.
+assistere: la nonna è allettata e non mangia quasi niente|ha la febbre da cinque giorni e ha trent'anni|ogni quanto devo cambiare posizione a chi sta sdraiato|come evito di ammalarmi anch'io curando mio marito
+ferita-infetta: la ferita butta liquido verde|si è formato un nodulo caldo pieno di pus sul collo|il rossore attorno al taglio cresce ogni ora|ho pestato un chiodo e ora ho la mascella dura
+trasportare: come lo carichiamo senza fargli male|due bastoni e una coperta per portarlo via|dobbiamo spostarlo dalla strada, è ferito
+pancia-torace: un ferro gli ha bucato il polmone|gli hanno piantato una lama nel fianco/emorragia|ha preso una fucilata
+lussazione: la spalla fa un gradino e il braccio non si alza|come si rimette dentro la spalla da soli
+acqua-lunga: da due settimane non arriva acqua in casa/trovare-acqua|come tengo pulita l'acqua nelle taniche
+cibo-lungo: quanti pasti al giorno se il cibo è poco|la conserva ha il coperchio gonfio|siamo rimasti con un pacco di pasta
+bagno-lungo: dove si fa la cacca se non c'è lo scarico/igiene|a che distanza dal fiume scavo la buca per i bisogni|gli escrementi dove li metto/igiene
+luce-lunga: non ho più candele né pile|come vedo di notte se la corrente manca da un mese/blackout
+comunicare: i cellulari sono morti, come ritrovo i miei|su che canale parlano i camionisti con il cb
+sicurezza: vogliono sfondarmi la porta|stanno rubando nel palazzo|devo uscire ma la gente fuori è violenta
+morto: la zia è mancata, come la seppelliamo|quanto lontano dal pozzo si scava una tomba
+diabete: come tengo fresca l'insulina|le fiale di insulina finiscono domani|ha la glicemia altissima
+senza-soccorsi: il medico più vicino è a cento chilometri, partiamo?|chi mi può curare se l'ospedale è chiuso
+potabile: come si fa a bere l'acqua piovana/trovare-acqua/acqua-lunga
+rcp: non ha più battito e non respira|papà non risponde

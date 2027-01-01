@@ -1,0 +1,95 @@
+# inizio della risposta attesa, o «no» se non deve uscire una nota ne' una scorta ## domanda di prima (o -) ## domanda. Le scorte di prova sono in ProvaIa.java.
+# Su 20 domande mai viste, le ultime: 17 giuste, 3 finite nei manuali, nessuna scorta mostrata per sbaglio. Ora sono servite a correggere: non e' piu' una misura.
+Acqua: ## - ## quanta acqua mi resta
+Acqua: ## - ## quanta acqua ho
+Acqua: ## - ## quanta acqua ci è rimasta?
+Acqua: ## - ## per quanti giorni ci basta l'acqua
+Acqua: ## - ## acqua mi resta
+Acqua: ## - ## ho ancora acqua?
+Pasta: ## - ## quanto cibo ho
+Pasta: ## - ## quanto cibo abbiamo ancora
+Pasta: ## - ## quanto ci dura la pasta
+Tonno in scatola: ## - ## cosa sta per scadere
+Tonno in scatola: ## - ## cosa scade prima
+Tonno in scatola: ## - ## cosa è scaduto
+Tonno in scatola: ## - ## scadenze
+Insulina: ## - ## quanta insulina mi resta
+Insulina: ## - ## quando scade l'insulina
+Acqua: ## - ## cosa sta per finire
+Acqua: ## - ## che scorte ho
+Tachipirina: ## - ## quante tachipirine ho in casa
+Insulina: ## - ## quanti farmaci mi restano
+Pile stilo: ## - ## quante batterie ho
+Pasta: ## quanta acqua mi resta ## e la pasta?
+Le chiavi ## - ## dove ho messo le chiavi di casa
+Oggi pioggia ## - ## papà ha riparato la porta del garage
+no ## - ## ho preso troppa insulina
+no ## - ## ho finito l'insulina
+no ## - ## mi resta poca acqua
+no ## - ## siamo rimasti senza acqua
+no ## - ## quanta acqua mi serve al giorno
+no ## - ## quanta acqua devo bere
+no ## - ## posso mangiare tonno scaduto
+no ## - ## i farmaci scaduti si possono usare
+no ## - ## quante tachipirine posso prendere
+no ## - ## quante tachipirine ho preso? sto male
+no ## - ## è rimasto in acqua e non respira
+no ## - ## quanto dura l'acqua in bottiglia
+no ## - ## quante scorte servono per due settimane
+no ## - ## quanta febbre ho
+no ## - ## quanto sangue ho perso
+no ## - ## insulina
+no ## quanta insulina mi resta ## ne ho presa troppa di insulina
+no ## quanta insulina mi resta ## e se ne prendo troppa?
+Acqua: ## - ## quanti litri d'acqua mi restano
+Acqua: ## - ## quanta acqua da bere mi resta
+Acqua: ## - ## per quanto tempo ci basta l'acqua
+Acqua: ## - ## fino a quando mi basta l'acqua
+Acqua: ## - ## l'acqua quanto mi dura
+Acqua: ## - ## quanti giorni di acqua ho
+Acqua: ## - ## quanta acqua c'è rimasta
+Acqua: ## - ## cosa finisce prima
+Pasta: ## - ## quanto cibo mi resta
+Pasta: ## - ## quanto cibo ci è rimasto
+Pasta: ## - ## quanti giorni di cibo ho
+Pasta: ## - ## quanta pasta abbiamo
+Tonno in scatola: ## - ## quale scorta scade per prima
+Tonno in scatola: ## - ## che cosa scade a breve
+Tonno in scatola: ## - ## cosa scade questo mese
+Tonno in scatola: ## - ## ho qualcosa di scaduto
+Insulina: ## - ## per quanti giorni ho insulina
+Insulina: ## - ## quante dosi di insulina mi restano
+Tachipirina: ## - ## quanta tachipirina mi rimane
+Pile stilo: ## - ## quante pile mi rimangono
+Acqua: ## - ## fammi vedere le mie scorte
+Acqua: ## - ## quali scorte abbiamo
+no ## - ## quanto resta sterile una garza
+no ## - ## quanto tempo mi resta se non bevo
+no ## - ## quanti giorni resisto senza cibo
+no ## - ## dopo quanto scade l'acqua in bottiglia
+no ## - ## la pasta scaduta si mangia
+no ## - ## ha preso tutte le tachipirine che ho in casa
+no ## - ## mio figlio ha mangiato una pila
+no ## - ## quanta insulina devo fare
+no ## - ## ho fatto troppa insulina quanto mi resta
+no ## - ## come conservo la pasta
+Acqua: ## - ## abbiamo ancora acqua?
+Acqua: ## - ## quanto manca prima che finisca l'acqua
+Acqua: ## - ## l'acqua per quanti giorni basta
+Acqua: ## - ## mi dici quanta acqua ho ancora
+Acqua: ## - ## quante bottiglie d'acqua mi restano
+Pasta: ## - ## quanti chili di pasta ho
+Pasta: ## - ## quanto mangiare ci resta
+Pasta: ## - ## per quanti giorni abbiamo cibo
+Tonno in scatola: ## - ## quando scade il tonno
+Tonno in scatola: ## - ## qual è la prima cosa che scade
+Tonno in scatola: ## - ## c'è qualcosa che sta per scadere?
+Tachipirina: ## - ## quante compresse di tachipirina ho
+Insulina: ## - ## che scadenza ha l'insulina
+Pile stilo: ## - ## quante pile ho ancora
+no ## - ## quanto dura una pila
+no ## - ## quante compresse di tachipirina ha preso mio figlio
+no ## - ## quanto a lungo si conserva la pasta
+no ## - ## quante dosi di adrenalina posso dare
+no ## - ## da quanti giorni si può stare senza bere
+no ## - ## quanta insulina ho fatto? tremo tutto

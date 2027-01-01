@@ -1,0 +1,594 @@
+{
+ "id": "soccorso",
+ "titolo": "Primo soccorso",
+ "icona": "cross",
+ "schede": [
+  {
+   "id": "rcp",
+   "titolo": "Non risponde e non respira",
+   "parole": [
+    "massaggio cardiaco",
+    "rcp",
+    "rianimazione",
+    "arresto cardiaco",
+    "infarto",
+    "svenuto",
+    "incosciente",
+    "defibrillatore",
+    "dae",
+    "cuore fermo",
+    "cpr"
+   ],
+   "fonte": "Italian Resuscitation Council, BLS adulto, linee guida ERC 2025; DAN e NOLS, rianimazione in zone remote",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/02/CAPITOLO_4-BLS-ADULTO.pdf",
+   "avviso": "Meglio compressioni imperfette che nessuna compressione.",
+   "sezioni": [
+    [
+     "Subito",
+     "1. Scuotila per le spalle e chiamala forte. Fatti aiutare da chi è vicino.\n2. Guarda se respira normalmente. Un respiro raro e rumoroso non è un respiro normale.\n3. Se non respira normalmente, inizia le compressioni e manda qualcuno a cercare un defibrillatore."
+    ],
+    [
+     "Compressioni",
+     "Metti il palmo di una mano sulla metà inferiore dello sterno e l'altra mano sopra. Braccia tese.\nPremi per 5-6 cm, 100-120 volte al minuto. Lascia risalire il torace ogni volta.\nIl metronomo in Strumenti > Cronometro dà il ritmo giusto."
+    ],
+    [
+     "Ventilazioni",
+     "Solo se sei addestrato: 30 compressioni e 2 ventilazioni di circa 1 secondo. Altrimenti continua solo con le compressioni."
+    ],
+    [
+     "Defibrillatore",
+     "Accendilo appena arriva e segui la voce. Elettrodi sul torace nudo. Nessuno tocca la persona durante l'analisi e la scarica. Poi riprendi subito le compressioni."
+    ],
+    [
+     "Fino a quando",
+     "Continua finché la persona riprende a respirare normalmente o finché non hai più forze. Se siete in due, datevi il cambio spesso."
+    ],
+    [
+     "Senza medico",
+     "Continua finché riprende a respirare, finché non ce la fai più o il posto diventa pericoloso. Datevi il cambio ogni 2 minuti.\nDopo un annegamento, una valanga o un soffocamento contano anche i soffi: 30 compressioni e 2 soffi.\nSe riprende a respirare, mettila sul fianco, coprila e non lasciarla sola.\nSenza defibrillatore e ospedale spesso non basta, anche se fai tutto bene. Non è colpa tua."
+    ]
+   ],
+   "figure": {
+    "Compressioni": "massaggio"
+   }
+  },
+  {
+   "id": "soffocamento",
+   "titolo": "Soffocamento",
+   "parole": [
+    "soffoca",
+    "strozza",
+    "boccone",
+    "corpo estraneo",
+    "heimlich",
+    "tosse",
+    "non riesce a respirare",
+    "cibo di traverso"
+   ],
+   "fonte": "Italian Resuscitation Council, Linee guida ERC 2025, primo soccorso e BLS pediatrico",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf",
+   "avviso": "Dopo le compressioni addominali serve un controllo medico, se è possibile.",
+   "sezioni": [
+    [
+     "Se tossisce",
+     "Se riesce a tossire o a parlare, incoraggia a tossire. Non dare colpi."
+    ],
+    [
+     "Se non riesce a tossire",
+     "1. Piega la persona in avanti e dai fino a 5 colpi decisi fra le scapole con il palmo.\n2. Se non basta, da dietro stringi un pugno fra ombelico e sterno e dai fino a 5 compressioni verso di te e verso l'alto.\n3. Alterna 5 colpi e 5 compressioni finché si libera."
+    ],
+    [
+     "Se perde coscienza",
+     "Appoggiala a terra e inizia il massaggio cardiaco. Vedi «Non risponde e non respira»."
+    ],
+    [
+     "Neonati sotto 1 anno",
+     "Non fare compressioni sulla pancia.\n1. A pancia in giù sull'avambraccio, testa più bassa del torace: fino a 5 colpi decisi fra le scapole.\n2. Poi supino sulle ginocchia: fino a 5 compressioni al centro del torace con i due pollici.\n3. Alterna finché tossisce, piange o respira.\nSe perde coscienza inizia subito la rianimazione con 5 ventilazioni."
+    ],
+    [
+     "Senza medico",
+     "Continua ad alternare colpi e compressioni: non smettere finché è cosciente.\nSe perde coscienza, massaggio cardiaco. Prima dei soffi guarda in bocca e togli l'oggetto solo se lo vedi.\nDopo, controlla per qualche giorno: dolore forte alla pancia, vomito con sangue, tosse che non passa o febbre indicano una lesione o un pezzo rimasto dentro."
+    ]
+   ],
+   "da_verificare": [
+    "Senza medico"
+   ],
+   "figure": {
+    "Se non riesce a tossire": "soffocamento",
+    "Neonati sotto 1 anno": "neonato"
+   }
+  },
+  {
+   "id": "emorragia",
+   "titolo": "Sangue che esce molto",
+   "parole": [
+    "emorragia",
+    "sangue",
+    "sanguina",
+    "taglio profondo",
+    "laccio",
+    "tourniquet",
+    "ferita grave",
+    "perdita di sangue"
+   ],
+   "fonte": "Italian Resuscitation Council, Linee guida ERC 2025; linee guida TCCC sul laccio in assenza di evacuazione",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Premi",
+     "1. Premi forte sulla ferita con una garza, un panno pulito o la mano. Usa guanti o un sacchetto, se li hai.\n2. Non togliere il panno per guardare. Se si inzuppa, aggiungine un altro e premi più forte.\n3. Quando rallenta, fascia stretto.\n4. Fai sdraiare la persona e tienila al caldo."
+    ],
+    [
+     "Laccio",
+     "Solo per un braccio o una gamba, se il sangue non si ferma premendo ed è a rischio la vita.\nMettilo 5-7 cm sopra la ferita, mai su un'articolazione. Stringi finché il sangue si ferma. Scrivi l'ora. Non allentarlo ogni tanto: fa perdere altro sangue."
+    ],
+    [
+     "Oggetto conficcato",
+     "Non toglierlo. Premi ai lati e bloccalo con dei panni."
+    ],
+    [
+     "Senza medico",
+     "Se premendo il sangue si è fermato, fascia stretto, tieni la parte ferma e non serve altro.\nSe hai messo un laccio, prova a sostituirlo entro 2 ore.\n1. Riempi la ferita di garza o panno pulito e premi forte.\n2. Fascia stretto sopra.\n3. Allenta piano il laccio, senza toglierlo.\n4. Se sanguina ancora, stringilo di nuovo.\nNon provarci se la persona è pallida, fredda e confusa, o se la parte è staccata. Fra 2 e 6 ore è rischioso. Dopo 6 ore lascialo: l'arto può andare perso, ma scioglierlo può uccidere.\nPoi riposo, caldo, piccoli sorsi se è sveglia. Vedi anche Ferita infetta."
+    ]
+   ],
+   "figure": {
+    "Laccio": "laccio"
+   }
+  },
+  {
+   "id": "ferite",
+   "titolo": "Ferite e abrasioni",
+   "parole": [
+    "ferita",
+    "taglio",
+    "graffio",
+    "abrasione",
+    "disinfettare",
+    "sutura",
+    "punti",
+    "medicare",
+    "infezione",
+    "tetano",
+    "curare una ferita"
+   ],
+   "fonte": "NHS, servizio sanitario britannico: tagli e abrasioni; Wilderness Medical Society, ferite in ambienti isolati; Hesperian, Where There Is No Doctor",
+   "url": "https://www.nhs.uk/conditions/cuts-and-grazes",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Pulire",
+     "1. Lavati e asciuga le mani.\n2. Premi con un panno pulito finché il sangue si ferma. Se si inzuppa, aggiungine un altro sopra.\n3. Sciacqua con acqua di rubinetto o in bottiglia.\n4. Tampona, pulisci la pelle intorno con acqua e sapone e copri con garza o cerotto sterile."
+    ],
+    [
+     "Ogni giorno",
+     "Tieni la medicazione pulita e asciutta. Rosso, gonfiore, pus, dolore che aumenta o febbre indicano infezione: serve un medico."
+    ],
+    [
+     "Quando serve il medico",
+     "Se è più lunga di 5 cm, se resta sporca dopo averla pulita o se è un morso. Chiedi anche del richiamo contro il tetano."
+    ],
+    [
+     "Segnali gravi",
+     "Sangue che non si ferma o esce a fiotti, ferita molto grande o profonda, sensibilità o movimento persi, oggetto conficcato. Non togliere l'oggetto: premi ai lati."
+    ],
+    [
+     "Senza medico",
+     "1. Lava con almeno 1 litro d'acqua potabile, a getto: un sacchetto pulito con un forellino, da schiacciare. Niente alcol nella ferita.\n2. Togli terra e pezzetti con una pinzetta bollita.\n3. Avvicina i bordi con strisce di cerotto solo se è pulita e ha meno di 6 ore.\n4. Lascia aperti morsi, ferite sporche, profonde o vecchie: garza umida pulita dentro, asciutta sopra, da cambiare ogni giorno. Chiuderle intrappola l'infezione.\n5. Tieni la parte sollevata e ferma."
+    ]
+   ]
+  },
+  {
+   "id": "ustioni",
+   "titolo": "Ustioni",
+   "parole": [
+    "bruciatura",
+    "scottatura",
+    "ustione",
+    "fuoco",
+    "acqua bollente",
+    "scottato",
+    "bruciato"
+   ],
+   "fonte": "NHS, servizio sanitario britannico: ustioni; ustioni chimiche; Medici Senza Frontiere, ustioni; Hesperian, Where There Is No Doctor",
+   "url": "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Raffredda",
+     "1. Allontana dalla fonte di calore.\n2. Metti subito la parte sotto acqua corrente fresca per 20 minuti. È utile fino a 3 ore dopo.\n3. Togli anelli, orologio e vestiti vicini, ma non quello che è attaccato alla pelle.\n4. Quando è fredda, appoggia sopra pellicola da cucina. Non avvolgerla intorno."
+    ],
+    [
+     "Non fare",
+     "Niente creme, burro, olio, cerotti o bende adesive. Non bucare le bolle."
+    ],
+    [
+     "Segnali gravi",
+     "Più grande di due palmi, profonda e bianca o nera, su viso, mani, genitali o articolazioni, oppure causata da corrente o sostanze chimiche. Nei bambini piccoli è sempre più grave. Fumo respirato con voce roca o tosse: può chiudersi la gola."
+    ],
+    [
+     "Sostanze chimiche",
+     "Spazzola via la polvere asciutta, togli i vestiti contaminati e sciacqua con molta acqua per circa un'ora."
+    ],
+    [
+     "Senza medico",
+     "1. Lava con acqua bollita e raffreddata. Non rompere le bolle.\n2. Copri con garza sterile morbida. Cambiala ogni 2 giorni, ogni giorno se è infetta.\n3. Tieni la parte sollevata. Separa le dita con garza e muovi piano le articolazioni: guarendo la pelle tira.\n4. Se è più grande di due palmi, fai bere molto: fino a 4 litri al giorno. In 1 litro d'acqua mezzo cucchiaino di sale, mezzo di bicarbonato e 2-3 cucchiai di zucchero.\n5. Fai mangiare più del solito.\nOltre il 15% del corpo, il 10% in un bambino, senza ospedale il rischio di morire è alto."
+    ]
+   ]
+  },
+  {
+   "id": "fratture",
+   "titolo": "Fratture e distorsioni",
+   "parole": [
+    "osso rotto",
+    "frattura",
+    "caviglia",
+    "distorsione",
+    "slogatura",
+    "storta",
+    "steccare",
+    "braccio rotto",
+    "gamba rotta",
+    "colonna"
+   ],
+   "fonte": "Mayo Clinic, fratture; NHS, distorsioni; Hesperian, Where There Is No Doctor; DAN",
+   "url": "https://www.mayoclinic.org/first-aid/first-aid-cuts/basics/art-20056641",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Se sospetti una frattura",
+     "1. Se c'è sangue, premi con un panno pulito.\n2. Non raddrizzare e non spingere dentro l'osso.\n3. Tieni ferma la parte. Una stecca imbottita blocca anche sopra e sotto la frattura: come farla è in Senza medico.\n4. Freddo avvolto in un panno, mai sulla pelle.\n5. È grave se la parte è storta, se l'osso esce o se le dita sono insensibili, fredde o di colore strano."
+    ],
+    [
+     "Distorsione",
+     "Per i primi 2-3 giorni: proteggi, riposa, freddo avvolto in un panno fino a 20 minuti ogni 2-3 ore, fasciatura, parte sollevata. Evita calore, alcol e massaggi. Se non riesci ad appoggiare il peso o a fare più di qualche passo, serve un medico."
+    ],
+    [
+     "Schiena e collo",
+     "Se sospetti una frattura a testa, collo o schiena, non spostare la persona se non è indispensabile. Se devi, muovetela in più persone, tutta insieme, con testa, collo e schiena in linea."
+    ],
+    [
+     "Senza medico",
+     "1. Stecca imbottita con assi, rami o cartone. Blocca anche le articolazioni sopra e sotto.\n2. Prima e dopo controlla le dita: calde, rosa, sentono e si muovono? Se no, allenta. Ricontrolla più volte al giorno.\n3. Braccio: circa 1 mese bloccato, poi 1 mese senza sforzi. Gamba: circa 2 mesi.\n4. Se è molto storta, è appena successa e nessun medico potrà vederla, tira piano e costante per 5-10 minuti, senza strappi, poi stecca.\n5. Osso che esce: lava con acqua bollita, copri, non spingerlo dentro. Senza antibiotici l'infezione è probabile.\n6. Coste: non fasciare il torace. 4-5 respiri profondi ogni 2 ore.\n7. Coscia o bacino: blocca tutto il corpo. Può perdere molto sangue dentro."
+    ]
+   ],
+   "figure": {
+    "Senza medico": "stecca"
+   }
+  },
+  {
+   "id": "ictus",
+   "titolo": "Ictus e infarto",
+   "parole": [
+    "ictus",
+    "infarto",
+    "dolore al petto",
+    "bocca storta",
+    "braccio debole",
+    "parla male",
+    "paralisi",
+    "cuore"
+   ],
+   "fonte": "Italian Resuscitation Council, Linee guida ERC 2025; Angels Initiative, assistenza a casa dopo un ictus",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Ictus: guarda tre cose",
+     "Viso: chiedi di sorridere, un lato resta fermo?\nBraccia: chiedi di alzarle, una cade?\nParole: parla male o non capisce?\nBasta un segno per sospettare un ictus. Scrivi l'ora. Non dare cibo, acqua o farmaci. Se un ospedale funziona, va portata subito."
+    ],
+    [
+     "Dolore al petto",
+     "Peso o stretta al petto, magari al braccio, alla mandibola o alla schiena, con sudore o nausea. È un'emergenza. Fai sedere la persona e non farla camminare."
+    ],
+    [
+     "Aspirina",
+     "Solo per il dolore al petto in un adulto cosciente e non allergico: 150-500 mg da masticare. Mai se sospetti un ictus."
+    ],
+    [
+     "Senza medico",
+     "Ictus: 1. Sul fianco se è assonnato.\n2. Fallo bere solo se è sveglio e seduto dritto, a piccoli sorsi. Se tossisce, fermati.\n3. Cibi morbidi e densi, bocconi piccoli dal lato sano. Seduto per altri 30 minuti.\n4. Se non si muove, giralo ogni 2-3 ore. Muovigli piano braccio e gamba ogni giorno.\nCuore: riposo assoluto i primi giorni, poi sforzi piccoli. Niente fumo.\nSenza ospedale non puoi sciogliere il coagulo. Puoi evitare soffocamento, piaghe e sforzi, che uccidono dopo."
+    ]
+   ]
+  },
+  {
+   "id": "allergia",
+   "titolo": "Allergia grave",
+   "parole": [
+    "anafilassi",
+    "shock anafilattico",
+    "allergia",
+    "puntura",
+    "ape",
+    "vespa",
+    "gonfiore",
+    "adrenalina",
+    "non respira bene",
+    "calabrone"
+   ],
+   "fonte": "Italian Resuscitation Council, Linee guida ERC 2025; American Family Physician, anafilassi",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Riconoscila",
+     "Respiro difficile, gola o lingua gonfia, voce roca, giramenti di testa, spesso con macchie sulla pelle, pochi minuti dopo una puntura, un cibo o un farmaco."
+    ],
+    [
+     "Cosa fare",
+     "1. Se c'è un autoiniettore di adrenalina, usalo subito sulla parte esterna della coscia.\n2. Sdraiato con le gambe alzate. Se respira male, seduto. Non farlo camminare.\n3. Se dopo 5 minuti non migliora e c'è un secondo autoiniettore, usalo.\n4. Se non respira, inizia il massaggio cardiaco."
+    ],
+    [
+     "Senza medico",
+     "L'adrenalina è l'unica cura che ferma la reazione. Una dose si può ripetere dopo 5-15 minuti se respiro o pressione non migliorano.\nL'antistaminico calma prurito e macchie, ma non riapre la gola: non usarlo al suo posto.\nLa reazione può tornare, di solito entro 8 ore, a volte fino a 3 giorni. Non lasciare sola la persona per 24 ore.\nSenza adrenalina una reazione grave può uccidere: chi è allergico tenga due autoiniettori e stia lontano dalla causa."
+    ]
+   ]
+  },
+  {
+   "id": "diabete",
+   "titolo": "Calo di zuccheri e asma",
+   "parole": [
+    "ipoglicemia",
+    "diabete",
+    "zucchero",
+    "glicemia",
+    "asma",
+    "inalatore",
+    "broncodilatatore",
+    "trema",
+    "suda"
+   ],
+   "fonte": "Italian Resuscitation Council, Linee guida ERC 2025; FDA, insulina in emergenza",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Calo di zuccheri",
+     "Persona con diabete che suda, trema, è confusa. Se è sveglia e inghiotte: 15-20 g di zucchero, cioè 3-4 bustine, o 50-100 ml di succo di frutta. Ripeti dopo 15 minuti se non migliora. Se perde conoscenza non darle nulla in bocca e mettila sul fianco."
+    ],
+    [
+     "Asma",
+     "Fai sedere la persona, tranquillizzala e aiutala a usare il suo spray, meglio con il distanziatore. Se non riesce a parlare, ha le labbra blu o lo spray non basta, è in pericolo."
+    ],
+    [
+     "Senza medico",
+     "Insulina finita: chi ha il diabete di tipo 1 non può restare senza. Cercane altra subito, in farmacia, in ospedale, da altri diabetici. Sete, molta pipì, vomito e alito di frutta sono segni gravissimi: acqua a piccoli sorsi, niente zucchero.\nInsulina senza frigorifero: fra 15 e 30 gradi, all'ombra, dura fino a 28 giorni. Sopra i 30 gradi perde forza, ma se hai solo quella usala. Non congelarla e buttala se è stata congelata.\nChi ha un calo e poi si riprende deve mangiare pane, pasta o biscotti.\nAsma: seduto dritto, aria pulita, lontano da fumo e freddo. Spray sempre in tasca e uno di scorta."
+    ]
+   ],
+   "da_verificare": [
+    "Senza medico"
+   ]
+  },
+  {
+   "id": "laterale",
+   "titolo": "Svenuto ma respira",
+   "parole": [
+    "posizione laterale",
+    "svenimento",
+    "svenuto",
+    "incosciente",
+    "convulsioni",
+    "epilessia",
+    "crisi",
+    "respira"
+   ],
+   "fonte": "Italian Resuscitation Council, Linee guida ERC 2025; Hesperian, Where There Is No Doctor; Angels Initiative",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Posizione laterale",
+     "Solo se respira normalmente e non c'è un trauma.\n1. Braccio vicino a te piegato ad angolo retto.\n2. L'altra mano sotto la sua guancia.\n3. Piega il ginocchio lontano e ruota la persona verso di te.\n4. Anca e ginocchio a 90 gradi, testa indietro.\n5. Controlla il respiro di continuo."
+    ],
+    [
+     "Convulsioni",
+     "Non tenerla ferma e non mettere nulla in bocca. Sposta gli oggetti pericolosi e proteggi la testa. Guarda l'ora. Finite le scosse, mettila sul fianco. È grave se dura più di 5 minuti, se si ripete o se non si riprende."
+    ],
+    [
+     "Senza medico",
+     "Chi resta incosciente muore spesso per soffocamento o disidratazione, non per la causa.\n1. Sempre sul fianco, testa indietro, bocca pulita.\n2. Niente da bere o da mangiare finché non è sveglio e deglutisce.\n3. Giralo sull'altro fianco ogni 2-3 ore. Tienilo caldo, asciutto e pulito.\n4. Scrivi ogni ora se risponde, come respira e il polso.\nSe non si sveglia in un giorno o due e non si può idratare in ospedale, le possibilità sono poche."
+    ]
+   ],
+   "da_verificare": [
+    "Senza medico"
+   ],
+   "figure": {
+    "Posizione laterale": "fianco4"
+   }
+  },
+  {
+   "id": "freddo",
+   "titolo": "Freddo e ipotermia",
+   "parole": [
+    "ipotermia",
+    "congelamento",
+    "assiderato",
+    "neve",
+    "trema",
+    "freddo",
+    "scaldare"
+   ],
+   "fonte": "IRC, Linee guida ERC 2025; Mayo Clinic e NHS, congelamento; Wilderness Medical Society, ipotermia 2019",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Ipotermia",
+     "Brividi, confusione, parole impastate, sonnolenza. Se smette di tremare è peggio.\n1. Porta al riparo dal vento e isola dal terreno.\n2. Togli i vestiti bagnati e copri tutto, testa compresa.\n3. Se è sveglia, bevande calde e dolci. Niente alcol.\n4. Muovila con delicatezza e tienila sdraiata."
+    ],
+    [
+     "Congelamento",
+     "Dita bianche, dure, insensibili.\n1. Se possono congelarsi di nuovo, non scongelarle: raggiungi prima un posto caldo.\n2. Al riparo, tienile in acqua tiepida, mai bollente, per circa 30 minuti. Farà male.\n3. Non strofinare, non usare fuoco, stufe o termofori e non bucare le bolle.\n4. Non camminare sui piedi congelati, se puoi evitarlo. Poi serve un medico."
+    ],
+    [
+     "Senza medico",
+     "1. Asciutto, sacco a pelo o coperte, un telo che ferma il vento, cartone o foglie sotto.\n2. Borse calde o bottiglie avvolte in un panno su ascelle, petto e schiena, non su mani e piedi. Guarda la pelle ogni 20-30 minuti: si ustiona facilmente.\n3. Se trema ed è sveglia, bevande calde e dolci e cibo. Falla riposare 30 minuti prima di alzarsi.\n4. Niente doccia o bagno caldo.\n5. Se sembra morta, cerca il polso sul collo per almeno 1 minuto. Se manca, massaggio e soffi a lungo: il freddo protegge il cervello.\nDita congelate: garza asciutta fra le dita. La parte nera va tenuta asciutta e pulita, non tagliata."
+    ]
+   ]
+  },
+  {
+   "id": "caldo",
+   "titolo": "Colpo di calore",
+   "parole": [
+    "colpo di calore",
+    "insolazione",
+    "caldo",
+    "febbre alta",
+    "disidratazione",
+    "sole"
+   ],
+   "fonte": "Italian Resuscitation Council, Linee guida ERC 2025; UK Health Security Agency, caldo",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Riconoscilo",
+     "Dopo caldo o sforzo: pelle molto calda, confusione, vomito, passo incerto. È un'emergenza."
+    ],
+    [
+     "Cosa fare",
+     "1. Porta all'ombra e togli i vestiti.\n2. Raffredda subito: immersione in acqua fredda fino al collo, tenendo la testa fuori, o acqua fredda su tutto il corpo e aria.\n3. Continua per almeno 15 minuti.\n4. Da bere solo se è lucido."
+    ],
+    [
+     "Prevenire",
+     "Bevi spesso, copri la testa, stai all'ombra e senza sforzi fra le 11 e le 15. L'urina dev'essere giallo chiaro: se è scura stai bevendo poco."
+    ],
+    [
+     "Senza medico",
+     "Conta la velocità: raffredda prima di qualunque spostamento.\nSe hai poca acqua, bagna i vestiti e fai vento, con panni bagnati su collo, ascelle e inguine.\nFermati quando torna lucido e comincia a tremare. Poi acqua e sali a piccoli sorsi.\nAlmeno un giorno di riposo al fresco. Controlla che faccia pipì: poca e scura è un brutto segno.\nSe resta confuso dopo il raffreddamento, il danno è grave."
+    ]
+   ],
+   "da_verificare": [
+    "Senza medico"
+   ]
+  },
+  {
+   "id": "vipera",
+   "titolo": "Vipera, zecca, medusa",
+   "parole": [
+    "vipera",
+    "serpente",
+    "morso",
+    "zecca",
+    "medusa",
+    "puntura",
+    "veleno",
+    "ragno",
+    "cane"
+   ],
+   "fonte": "IRC, Linee guida ERC 2025 (vipera); ISS EpiCentro (zecca); Altroconsumo (medusa); MSD Manuale (cane)",
+   "url": "https://www.ircouncil.it/wp-content/uploads/2026/04/CAPITOLO_12-PRIMO-SOCCORSO_15.04.2026.pdf",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Morso di vipera",
+     "1. Allontanati dal serpente.\n2. Fermo e calmo. Togli anelli e bracciali.\n3. Blocca il braccio o la gamba come una frattura.\nNon tagliare, non succhiare, non mettere lacci, ghiaccio o bende strette."
+    ],
+    [
+     "Zecca",
+     "Con una pinzetta sottile prendila il più vicino possibile alla pelle e tira con delicatezza, senza schiacciarla. Niente alcol, olio, benzina o fuoco prima di toglierla. Poi disinfetta e segna data e luogo. Se compare un alone rosso che si allarga, febbre o dolori alle articolazioni, vai dal medico."
+    ],
+    [
+     "Medusa",
+     "Esci dall'acqua, togli i filamenti con una pinzetta o una tessera rigida, sciacqua con acqua di mare. Non strofinare. Niente acqua dolce, alcol o ammoniaca. Impacchi freddi, senza ghiaccio sulla pelle. Se respira male, guarda Allergia grave."
+    ],
+    [
+     "Morso di cane",
+     "Lava con molta acqua e sapone, ferma il sangue premendo con un panno pulito e vai subito dal medico, che valuta tetano e rabbia."
+    ],
+    [
+     "Senza medico",
+     "Vipera: tieni la parte ferma e il ferito a riposo per almeno un giorno. Segna con una penna fin dove arriva il gonfiore, e l'ora. Se gonfia tutto l'arto, vomita, sviene o sanguina, solo il siero e un ospedale possono aiutare. Molti morsi guariscono comunque.\nMorso di animale: lava 15 minuti con acqua e sapone e lascia aperta la ferita. Se l'animale era strano o selvatico, il rischio è la rabbia: senza vaccino non si cura.\nZecca: guarda la pelle per un mese."
+    ]
+   ],
+   "da_verificare": [
+    "Senza medico"
+   ]
+  },
+  {
+   "id": "co",
+   "titolo": "Monossido di carbonio",
+   "parole": [
+    "monossido",
+    "gas",
+    "stufa",
+    "caldaia",
+    "braciere",
+    "generatore",
+    "intossicazione",
+    "mal di testa",
+    "fumo",
+    "camino"
+   ],
+   "fonte": "Istituto Superiore di Sanità, EpiCentro; MSD Manuale, monossido",
+   "url": "https://www.epicentro.iss.it/focus/alluvioni/co",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Perché è pericoloso",
+     "È un gas senza odore e senza colore. Lo producono stufe, caldaie, bracieri, barbecue, motori e generatori. Chi dorme può morire senza accorgersene."
+    ],
+    [
+     "Segnali",
+     "Mal di testa, vertigini, debolezza, nausea, confusione. Se più persone, o anche gli animali, stanno male insieme, pensa al monossido."
+    ],
+    [
+     "Cosa fare",
+     "1. Uscite tutti subito all'aria aperta.\n2. Aprite le finestre solo se è rapido e spegnete l'apparecchio.\n3. Non rientrare finché l'aria non è cambiata del tutto e l'apparecchio è spento."
+    ],
+    [
+     "Prevenire",
+     "Mai barbecue, bracieri, fornelli da campeggio o generatori in casa, in garage o in tenda, nemmeno con le finestre aperte. Non scaldare la casa con il forno a gas."
+    ],
+    [
+     "Senza medico",
+     "Aria aperta e riposo assoluto: respirando aria pulita il monossido si dimezza in circa 4 ore e mezza, quindi ci vuole quasi un giorno per eliminarlo.\nTieni la persona al caldo, sul fianco se è assonnata. Se non respira, inizia la rianimazione con i soffi.\nConfusione, problemi di memoria o di equilibrio possono comparire giorni o settimane dopo. L'ossigeno di un ospedale è l'unica vera cura: se era svenuta e un ospedale è raggiungibile, portacela."
+    ]
+   ]
+  },
+  {
+   "id": "avvelenamento",
+   "titolo": "Avvelenamento",
+   "parole": [
+    "veleno",
+    "candeggina",
+    "ingerito",
+    "centro antiveleni",
+    "funghi",
+    "farmaci",
+    "detersivo",
+    "intossicazione",
+    "occhi",
+    "acido"
+   ],
+   "fonte": "NHS e Mayo Clinic, primo soccorso negli avvelenamenti; MSD Manuale; Washington State Department of Health, candeggina",
+   "url": "https://www.nhs.uk/conditions/poisoning/treatment",
+   "avviso": "",
+   "sezioni": [
+    [
+     "Cosa fare",
+     "1. Togli dalla bocca quello che resta.\n2. Non far vomitare. Non dare cibo né bevande.\n3. Conserva confezione o contenitore. Se il telefono funziona, chiama un centro antiveleni.\n4. Se non è cosciente ma respira, mettila sul fianco. Se non respira, inizia il massaggio cardiaco.\n5. È grave se è incosciente, respira male o ha convulsioni."
+    ],
+    [
+     "Negli occhi o sulla pelle",
+     "Occhi: acqua fresca o tiepida per almeno 20 minuti. Pelle: togli i vestiti contaminati con i guanti e sciacqua per 15-20 minuti. Se è una sostanza corrosiva, continua per circa un'ora."
+    ],
+    [
+     "Mai mescolare",
+     "Candeggina con acidi, aceto, anticalcare, sgorgante, ammoniaca o acqua ossigenata: si liberano gas tossici. Se succede, esci subito all'aria aperta."
+    ],
+    [
+     "Se ha respirato qualcosa",
+     "Porta la persona all'aria aperta, senza mettere in pericolo te."
+    ],
+    [
+     "Senza medico",
+     "1. Sul fianco, sempre osservata, per almeno un giorno. Alcuni veleni agiscono dopo ore.\n2. Leggi l'etichetta: di solito dice cosa fare.\n3. Quando è ben sveglia, non vomita e deglutisce, acqua a piccoli sorsi.\n4. Acidi, candeggina, sgorganti, benzina: mai far vomitare, bruciano una seconda volta.\n5. Troppo paracetamolo sembra innocuo il primo giorno e rovina il fegato nei giorni dopo.\nPer molti veleni serve un antidoto che non hai: qui conta soprattutto prevenire."
+    ]
+   ],
+   "da_verificare": [
+    "Senza medico"
+   ]
+  }
+ ]
+}

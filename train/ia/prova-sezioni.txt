@@ -1,0 +1,113 @@
+# scheda/sezione: domande. Conta giusta se la risposta contiene il testo di quella sezione (prove-ia.sh sezioni).
+# Primo gruppo, 81 domande: 61 giuste e 6 proposte prima delle correzioni. Secondo, da «è buio pesto», 38 mai viste: 24 giuste, 5 proposte, 6 sezione diversa, 3 altra scheda. Poi sono servite a correggere.
+stelle/3: come trovo il nord di notte|come mi oriento di notte|nord senza bussola al buio|cammino di notte e non so dov'è il nord
+stelle/0: a che ora il sole è a sud|come trovo il nord di giorno col sole
+stelle/1: ho solo un orologio da polso per orientarmi
+stelle/2: posso usare l'ombra per capire dove sta l'est
+soffocamento/3: il bambino di sei mesi si strozza col latte|neonato con qualcosa in gola
+soffocamento/1: si sta strozzando con un boccone e non riesce a parlare
+soffocamento/0: gli è andato di traverso ma tossisce forte
+incendio/2: l'olio della frittura ha preso fuoco|fiamme dalla padella
+incendio/3: mi brucia la maglietta addosso
+incendio/4: sono nel bosco e vedo le fiamme
+incendio/1: c'è fumo sulle scale e non posso uscire
+alluvione/2: sono in macchina e la strada si allaga
+alluvione/3: l'acqua si è ritirata, posso rientrare in casa
+alluvione/4: cosa vuol dire allerta arancione
+terremoto/1: trema tutto e sono per strada
+terremoto/3: sono bloccato sotto le macerie
+terremoto/4: come mi preparo a un terremoto
+vipera/1: ho una zecca attaccata alla gamba
+vipera/2: mi ha punto una medusa
+vipera/3: un cane mi ha morso la mano
+freddo/1: ho le dita dei piedi bianche e insensibili dal gelo
+diabete/1: ha un attacco d'asma e non trova lo spray
+ictus/1: ho un peso sul petto che va al braccio
+laterale/1: ha le convulsioni e trema tutto
+svenimento/1: mi esce sangue dal naso
+denti/1: al bambino è caduto un dente da latte per una botta
+denti/2: mi si è scheggiato un dente
+avvelenamento/1: mi è schizzata la candeggina in un occhio
+avvelenamento/2: posso mescolare candeggina e ammoniaca
+ustioni/3: mi è caduto acido sulla mano
+fratture/1: ho preso una storta alla caviglia
+fratture/2: è caduto dalla scala e ha male al collo
+folgorazione/1: c'è un cavo dell'alta tensione caduto vicino a lui
+trauma-cranico/2: ha battuto la testa ieri, può dormire
+orso/2: ho incontrato un lupo
+orso/3: c'è un cinghiale davanti a me
+orso/1: l'orso mi sta attaccando
+neve/0: sono bloccato in macchina nella neve
+fulmini/0: come capisco quanto è lontano il temporale
+fulmini/2: c'è un temporale, posso farmi la doccia
+valanga/0: la valanga mi sta travolgendo
+valanga/1: il mio amico è finito sotto la valanga
+blackout/3: sono chiuso in ascensore senza corrente
+blackout/4: è tornata la luce, cosa controllo
+frigo/1: quali cibi del frigo devo buttare dopo il blackout
+energia/2: come carico il telefono con un pannello solare
+energia/3: dove metto il generatore
+nucleare/2: devo prendere le pastiglie di iodio
+nucleare/1: ero all'aperto quando è scoppiata la centrale
+potabile/1: quante gocce di candeggina per litro d'acqua
+potabile/2: posso disinfettare l'acqua lasciandola al sole
+trovare-acqua/2: si può bere la neve sciolta
+igiene/1: lo scarico del wc non va
+salvavita/2: scatta il contatore quando accendo il forno
+auto/1: come faccio partire l'auto a spinta
+auto/0: come collego i cavi alla batteria dell'auto
+bici/2: è uscita la catena della bici
+perdita/2: il rubinetto gocciola
+nodi/0: che nodo faccio per legarmi una corda in vita
+nodi/1: come unisco due corde
+distanze/2: quanto manca al tramonto usando la mano
+distanze/1: come misuro la distanza contando i passi
+morse/0: come si fa sos con la torcia
+segnali/3: come faccio segno all'elicottero
+trasferire/2: come passo una foto col bluetooth
+gps-nokia/0: il gps non aggancia i satelliti
+riparo/3: come accendo un fuoco nel bosco
+radio-fm/0: la radio non funziona senza cuffie
+ferita-infetta/4: mi sono tagliato con un ferro arrugginito, rischio il tetano
+trasportare/2: come faccio una barella con una coperta
+pancia-torace/2: è pallido, sudato e con il polso veloce dopo l'incidente
+cibo-lungo/2: quanto dura il riso conservato
+bagno-lungo/2: quanto deve essere profonda la buca del bagno
+comunicare/2: che canale uso con il cb
+morto/2: come seppellisco un corpo
+stelle/3: è buio pesto, da che parte è il nord|di notte come faccio a sapere dove andare a nord
+stelle/0: il sole sta tramontando, che direzione è
+incendio/1: il corridoio è pieno di fumo e la porta scotta|siamo intrappolati al quarto piano con l'incendio sotto
+incendio/0: brucia la cucina, che faccio
+incendio/2: la pentola con l'olio è in fiamme, butto acqua
+incendio/3: si sono incendiati i pantaloni a mio fratello
+incendio/4: un incendio nella pineta si avvicina
+ustioni/3: mi è finita la soda caustica sul braccio
+ustioni/0: mi sono scottato col ferro da stiro
+fratture/1: ho messo male il piede e la caviglia è gonfia
+fratture/0: credo di essermi rotto il polso
+fratture/2: non deve muovere la schiena dopo la caduta
+nucleare/1: stavo per strada quando c'è stato l'incidente alla centrale
+nucleare/0: esplosione nucleare dove mi rifugio
+igiene/1: cosa faccio se il water non si svuota
+segnali/3: arriva l'elicottero, come mi metto
+segnali/2: che segnali faccio per terra con i sassi
+alluvione/1: sono a piedi e l'acqua sale
+alluvione/3: dopo l'alluvione come pulisco casa
+ferita-infetta/4: ho pestato un chiodo arrugginito e non sono vaccinato
+ferita-infetta/2: dalla ferita parte una riga rossa verso il braccio
+pancia-torace/1: ha una ferita aperta alla pancia
+bagno-lungo/1: dove svuoto il secchio dei bisogni
+comunicare/4: come mi metto d'accordo con la famiglia se non ci sono telefoni
+radio-fm/1: la radio fm gracchia
+soffocamento/3: la neonata non respira, ha ingoiato qualcosa
+vipera/0: mi ha morso un serpente
+annegamento/0: c'è uno che affoga al largo
+caldo/2: come evito il colpo di calore
+co/2: la stufa fa monossido, abbiamo mal di testa
+trauma-cranico/0: dopo la botta vomita e parla strano
+febbre-bambini/2: quando la febbre del bambino è pericolosa
+maremoto/0: come capisco se arriva uno tsunami
+fulmini/1: fulmini e siamo in un prato
+bici/0: ho bucato la ruota della bici
+nodi/3: nodo per non far scappare la corda dal buco

@@ -1,0 +1,7 @@
+# Casi che devono restare giusti: provati uno per uno, non sono una misura.
+soffocamento: mio figlio ha ingoiato una moneta e non respira|figlio ingoiato moneta nn respira|aiuto soffoca
+avvelenamento: ha ingoiato delle pastiglie e non respira
+vipera: ho trovato una zecca sulla gamba|zecca gamba
+rcp: una persona incosciente non respira|aiuto nn respira|nn risp e nn respira|nn risponde nn respira|non respira più|svenuto e non respira
+laterale: mio nonno non risponde ma respira|nonno nn risponde ma respira|svenuto ma respira
+annegamento: ripescato dal lago e non respira

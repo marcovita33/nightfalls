@@ -1,0 +1,1 @@
+package javax.microedition.location; public class Criteria{public void setCostAllowed(boolean b){}public void setHorizontalAccuracy(int i){}public void setSpeedAndCourseRequired(boolean b){}public void setAltitudeRequired(boolean b){}}

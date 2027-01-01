@@ -1,0 +1,15 @@
+// Nome e icona mostrati nel menu del telefono.
+NAME NFGP
+
+#include <appinfo.rh>
+
+RESOURCE LOCALISABLE_APP_INFO r_app_localisable_app_info
+    {
+    short_caption = "Nightfalls GPS";
+    caption_and_icon = CAPTION_AND_ICON_INFO
+        {
+        caption = "Nightfalls GPS";
+        number_of_icons = 1;
+        icon_file = "\\resource\\apps\\nightfallsgps_aif.mif";
+        };
+    }
