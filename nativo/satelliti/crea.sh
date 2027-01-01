@@ -1,5 +1,5 @@
 #!/bin/bash
-# Crea dist/Nightfalls-GPS.sis. Servono clang, Rust e copie locali di questi repository:
+# Crea dist/sperimentali/Nightfalls-GPS-riquadro.sis. Servono clang, Rust e copie locali di questi repository:
 #   SYMBIAN  cartella con SymbianSource/{oss.FCL.sf.os.kernelhwsrv, oss.FCL.sf.os.lbs,
 #            oss.FCL.sf.mw.appsupport, oss.FCL.sf.mw.mmmw, oss.FCL.sf.os.graphics, oss.API_REF.Public_API}, nomi in minuscolo
 #   SYMDEV   github.com/4akloon/symdev
@@ -40,5 +40,7 @@ done
 "$T/attrezzi" icona "$Q/icona.svg" "$L/pacco/nightfallsgps_aif.mif"
 [ -f "$CHIAVI/chiave.pem" ] || { echo "manca $CHIAVI/chiave.pem: creala con $T/attrezzi chiavi chiave certificato"; exit 1; }
 [ -n "${SOLO_PROVA:-}" ] && exit
-"$T/attrezzi" sis "$L/pacco" "$V" "$DATA" "$CHIAVI/chiave.pem" "$CHIAVI/certificato.pem" "$Q/../../dist/Nightfalls-GPS.sis"
-ls -l "$L/pacco" "$Q/../../dist/Nightfalls-GPS.sis"
+USCITA="$Q/../../dist/sperimentali/Nightfalls-GPS-riquadro.sis"
+mkdir -p "$(dirname "$USCITA")"
+"$T/attrezzi" sis "$L/pacco" "$V" "$DATA" "$CHIAVI/chiave.pem" "$CHIAVI/certificato.pem" "$USCITA"
+ls -l "$L/pacco" "$USCITA"
