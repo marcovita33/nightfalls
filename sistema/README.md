@@ -32,10 +32,13 @@ Niente di questa cartella va installato sul telefono.
 
 ## Costruirlo e provarlo
 
+Servono un JDK 17 o 21, Maven e gli strumenti per [compilare il JAR](../tools/README.md). Lo [script condiviso con le schermate](prepara-java.sh) prende le risorse dal JAR in `build/nightfalls/`. Se manca usa quello in `dist/`.
+
     apt install qemu-system-arm gcc-arm-linux-gnueabi linux-source-6.8.0 bc bison flex cpio mtools dosfstools
     sistema/nucleo/crea.sh /tmp/nucleo     # nucleo, con la patch per QEMU
-    sistema/crea-app.sh                    # Nightfalls in C e disco iniziale (serve dist/Nightfalls.jar)
-    sistema/prova.py scheda.img            # tutte le prove
+    tools/build.sh                         # JAR locale con le risorse aggiornate
+    sistema/crea-app.sh                    # Nightfalls in C e disco iniziale
+    python3 sistema/prova.py scheda.img    # tutte le prove
     sistema/simulatore.sh scheda.img       # una finestra da toccare con il mouse
 
 `scheda.img` è un'immagine FAT32 con la cartella `Nightfalls` della microSD. Tasti: F8 inizio, F4 accensione, Esc indietro.

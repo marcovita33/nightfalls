@@ -4,7 +4,7 @@
 
 È scritto in Java ME per Symbian S60 5th Edition e gira su un telefono del 2009 con 128 MB di RAM e uno schermo da 360×640.
 
-[Che cosa fa](#che-cosa-fa) · [Installarlo](#installarlo) · [Come funziona](#come-funziona) · [Com'è organizzato](#comè-organizzato) · [Stato e limiti](#stato-e-limiti) · [English](#in-english)
+[Che cosa fa](#che-cosa-fa) · [Installarlo](#installarlo) · [Come funziona](#come-funziona) · [Com'è organizzato](#comè-organizzato) · [Compilare](#compilare) · [Stato e limiti](#stato-e-limiti) · [English](#in-english)
 
 <p align="center"><img src="docs/immagini/nokia-vero.jpg" width="390" alt="Un Nokia 5230 acceso con la schermata iniziale di Nightfalls"><br><sub>Nightfalls 2.3 su un Nokia 5230 vero. Dalla 2.4 la schermata iniziale ha nove tasti, come nella copertina.</sub></p>
 
@@ -39,7 +39,7 @@
 <img src="docs/immagini/sapere-2.png" width="390" alt="Enciclopedia e indice dei manuali">
 </p>
 
-L'AI non inventa testo. Una piccola rete neurale capisce la domanda, anche scritta in fretta, e mostra un passaggio dei manuali o di Wikipedia con la sua fonte. Se è in dubbio tra due schede le propone entrambe. [Come è fatta](train/ia/LEGGIMI.md).
+L'AI non inventa testo. Una piccola rete neurale capisce la domanda, anche scritta in fretta, e mostra un passaggio dei manuali o di Wikipedia con la sua fonte. Se è in dubbio tra due schede le propone entrambe. [Come è fatta](train/ia/README.md).
 
 ### Creare app dal telefono
 
@@ -90,27 +90,30 @@ flowchart TB
 
 ## Com'è organizzato
 
-| Cartella | Che cosa contiene |
+Per installare Nightfalls bastano i [pacchetti pronti](dist/) e la [guida per il Nokia](docs/installazione.md). Per modificare l'app parti da [`Nightfalls.java`](app/src/Nightfalls.java) o consulta la [mappa dei sorgenti](app/README.md).
+
+| Dove | Che cosa trovi |
 |---|---|
-| [`app/`](app) | L'app: sorgenti in `src`, AI in `ia`, schede e guide in `contenuti`, grafica in `res`, prove in `prove` |
-| [`nativo/`](nativo) | Programmi Symbian in C++: [satelliti e radio](nativo/satelliti/LEGGIMI.md), [menu](nativo/menu/LEGGIMI.md), [tema](nativo/tema/LEGGIMI.md) |
-| [`train/ia/`](train/ia/LEGGIMI.md) | Addestramento dell'AI, domande e misure |
-| [`tools/`](tools) | Creazione del JAR, prove, mappe, disegni e schermate |
-| [`dist/`](dist) | File pronti per il telefono; in [`sperimentali/`](dist/sperimentali/LEGGIMI.md) quelli da non installare alla leggera |
-| [`sistema/`](sistema/LEGGIMI.md) | Esperimento: Nightfalls senza Symbian, su Linux, in un telefono simulato |
-| [`storia/`](storia/LEGGIMI.md) | BLACKOUT N1, la prima versione, e l'app usata per misurare il telefono |
-| [`docs/`](docs) | Installazione, licenze e immagini |
+| [`app/`](app/) | [Sorgenti Java ME](app/src/), [motore di ricerca](app/ia/src/), [manuali e guide](app/contenuti/), [prove](app/prove/) |
+| [`nativo/`](nativo/) | Componenti Symbian in C++ per [satelliti e radio](nativo/satelliti/), [menu](nativo/menu/) e [tema](nativo/tema/) |
+| [`tools/`](tools/) | [Comandi di sviluppo](tools/README.md) e strumenti per il JAR, la grafica, le mappe e gli indici |
+| [`train/ia/`](train/ia/) | Addestramento e valutazione dell'AI, con le [domande](train/ia/dati/) |
+| [`dist/`](dist/) | JAR e SIS da installare. I [pacchetti sperimentali](dist/sperimentali/) hanno rischi specifici |
+| [`docs/`](docs/) | [Installazione](docs/installazione.md), [fonti e licenze](docs/fonti-e-licenze.md), immagini e schermate |
+| [`sistema/`](sistema/) | Nightfalls OS, esperimento Linux per un telefono simulato |
+| [`storia/`](storia/) | BLACKOUT N1 e l'app usata per misurare il telefono |
 
-### Costruirlo
+### Compilare
 
-Servono un JDK (da 8 a 21) e Python 3. Le librerie si scaricano da sole.
+Per compilare ed eseguire le prove su PC servono un JDK completo (consigliato 17 o 21), Python 3, una shell Unix e `curl`. Al primo avvio lo script scarica le librerie da Maven Central in `lib/`.
 
 ```sh
-tools/build.sh nightfalls Nightfalls      # crea dist/Nightfalls.jar
-tools/prove.sh                            # 226 prove delle parti senza schermo
-tools/prove-ia.sh manuali                 # domande all'AI
-tools/schermate/fai.sh CARTELLA_MICROSD   # rifà le schermate di questa pagina
+tools/build.sh               # crea build/nightfalls/Nightfalls.jar
+tools/prove.sh               # esegue le prove su PC
+tools/prove-ia.sh manuali    # misura le risposte dell'AI
 ```
+
+Il comando `tools/build.sh nightfalls Nightfalls` aggiorna anche `dist/Nightfalls.jar`. La [guida agli strumenti](tools/README.md) spiega come rigenerare le risorse e le schermate.
 
 Le schermate qui sopra vengono dal codice vero dell'app, eseguito su un PC con un GPS simulato al Colosseo. I dati che si vedono sono inventati.
 

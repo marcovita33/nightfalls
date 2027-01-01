@@ -29,4 +29,4 @@ Per avere meno richieste di permesso: **Impostazioni > Gestione applicazioni > A
 ## Preparare mappe ed enciclopedia
 
 - Mappe: gli script in [`tools/mappe`](../tools/mappe), nell'ordine `scarica.py`, `punti.py`, `crea.py`, `blocchi.py`. Strade e posti utili: `percorsi.py`, `rifugi.py`, `utili.py`.
-- Enciclopedia: i passi sono in [`train/ia/LEGGIMI.md`](../train/ia/LEGGIMI.md).
+- Enciclopedia: segui le [istruzioni di preparazione](../train/ia/README.md#rifare-tutto).
