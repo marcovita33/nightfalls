@@ -1,20 +1,17 @@
-<p align="center"><img src="docs/immagini/copertina.png" alt="Nightfalls: mappe, manuali, enciclopedia e GPS in un Nokia del 2009"></p>
+<p align="center"><img src="docs/immagini/copertina.png" alt="Nightfalls sul Nokia 5230. Mappe, manuali e GPS anche senza rete."></p>
 
-**Nightfalls trasforma un Nokia 5230 in un telefono che serve anche quando la rete non c'è più.** Mappe di tutta l'Italia, GPS, 92 schede pratiche, 80.000 voci di Wikipedia e un'AI che capisce le domande: tutto sta nel telefono e sulla microSD, e niente passa da internet.
+[Installazione](#installarlo) · [Anteprime](docs/schermate/README.md) · [Sviluppo](#comè-organizzato) · [English](#in-english)
+
+**Nightfalls** porta sul Nokia 5230 le mappe di tutta l'Italia, 92 schede pratiche e 80.000 voci di Wikipedia. Puoi calcolare un percorso a piedi o fare una domanda all'AI anche senza connessione. Tutti i dati restano sul telefono e sulla microSD.
 
 È scritto in Java ME per Symbian S60 5th Edition e gira su un telefono del 2009 con 128 MB di RAM e uno schermo da 360×640.
-
-[Che cosa fa](#che-cosa-fa) · [Installarlo](#installarlo) · [Come funziona](#come-funziona) · [Com'è organizzato](#comè-organizzato) · [Compilare](#compilare) · [Stato e limiti](#stato-e-limiti) · [English](#in-english)
-
-<p align="center"><img src="docs/immagini/nokia-vero.jpg" width="390" alt="Un Nokia 5230 acceso con la schermata iniziale di Nightfalls"><br><sub>Nightfalls 2.3 su un Nokia 5230 vero. Dalla 2.4 la schermata iniziale ha nove tasti, come nella copertina.</sub></p>
 
 ## Che cosa fa
 
 ### Trovare la strada
 
 <p align="center">
-<img src="docs/immagini/orientarsi-1.png" width="390" alt="Mappa dell'Italia e schermata dei satelliti">
-<img src="docs/immagini/orientarsi-2.png" width="390" alt="Fontanelle più vicine e percorso a piedi">
+<a href="docs/schermate/README.md#mappe-e-gps"><img src="docs/immagini/orientarsi-1.png" width="440" alt="La mappa di Roma e il segnale dei satelliti sullo schermo del Nokia 5230"></a>
 </p>
 
 - Mappe dell'Italia con ricerca delle località, dalla vista di una regione fino ai sentieri.
@@ -24,8 +21,7 @@
 ### Sapere che cosa fare
 
 <p align="center">
-<img src="docs/immagini/emergenze-1.png" width="390" alt="SOS ed elenco delle emergenze guidate">
-<img src="docs/immagini/emergenze-2.png" width="390" alt="Massaggio cardiaco a tempo e scheda con disegno">
+<a href="docs/schermate/README.md#sos-e-guide"><img src="docs/immagini/emergenze-1.png" width="440" alt="Il pannello SOS e la scelta delle emergenze guidate sul Nokia 5230"></a>
 </p>
 
 - «Guidami»: nove percorsi passo per passo, con tempi e suono per il ritmo del massaggio cardiaco.
@@ -35,8 +31,7 @@
 ### Chiedere
 
 <p align="center">
-<img src="docs/immagini/sapere-1.png" width="390" alt="Risposta dai manuali e risposta da Wikipedia">
-<img src="docs/immagini/sapere-2.png" width="390" alt="Enciclopedia e indice dei manuali">
+<a href="docs/schermate/README.md#manuali-e-wikipedia"><img src="docs/immagini/sapere-1.png" width="440" alt="Due risposte sul Nokia 5230, una dai manuali e una da Wikipedia"></a>
 </p>
 
 L'AI non inventa testo. Una piccola rete neurale capisce la domanda, anche scritta in fretta, e mostra un passaggio dei manuali o di Wikipedia con la sua fonte. Se è in dubbio tra due schede le propone entrambe. [Come è fatta](train/ia/README.md).
@@ -44,8 +39,7 @@ L'AI non inventa testo. Una piccola rete neurale capisce la domanda, anche scrit
 ### Creare app dal telefono
 
 <p align="center">
-<img src="docs/immagini/creare-1.png" width="390" alt="Modelli di app ed editor dei livelli">
-<img src="docs/immagini/creare-2.png" width="390" alt="Due giochi creati sul telefono">
+<a href="docs/schermate/README.md#app-e-giochi"><img src="docs/immagini/creare-1.png" width="440" alt="L'elenco dei modelli e l'editor dei livelli sul Nokia 5230"></a>
 </p>
 
 Gestionali (spese, magazzino, turni, orto) e piccoli giochi, costruiti con il dito. Il telefono può anche scrivere un file `.jar` con l'app finita.
@@ -53,6 +47,8 @@ Gestionali (spese, magazzino, turni, orto) e piccoli giochi, costruiti con il di
 ### E poi
 
 Note, liste, diario con foto, scorte con scadenze, piano di sopravvivenza, sveglie, calcolatrice, convertitore, Sole e Luna, radio FM, invio con Bluetooth, SMS e Morse.
+
+[Tutte le anteprime e le schermate originali](docs/schermate/README.md)
 
 ## Installarlo
 
@@ -115,9 +111,9 @@ tools/prove-ia.sh manuali    # misura le risposte dell'AI
 
 Il comando `tools/build.sh nightfalls Nightfalls` aggiorna anche `dist/Nightfalls.jar`. La [guida agli strumenti](tools/README.md) spiega come rigenerare le risorse e le schermate.
 
-Le schermate qui sopra vengono dal codice vero dell'app, eseguito su un PC con un GPS simulato al Colosseo. I dati che si vedono sono inventati.
-
 ## Stato e limiti
+
+Le [anteprime della 3.1.0](docs/schermate/README.md) mostrano l'app eseguita su PC, con GPS simulato e dati di esempio. La [foto originale del Nokia 5230](docs/immagini/nokia-vero.jpg) documenta la prova sul telefono con la versione 2.3.
 
 | Parte | Stato |
 |---|---|
