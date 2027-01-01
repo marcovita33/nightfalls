@@ -2,7 +2,7 @@
 
 **Nightfalls trasforma un Nokia 5230 in un telefono che serve anche quando la rete non c'è più.** Mappe di tutta l'Italia, GPS, 92 schede pratiche, 80.000 voci di Wikipedia e un'AI che capisce le domande: tutto sta nel telefono e sulla microSD, e niente passa da internet.
 
-È scritto in Java ME per Symbian S60 5th Edition, su un telefono del 2009 con 128 MB di RAM e uno schermo da 360×640.
+È scritto in Java ME per Symbian S60 5th Edition e gira su un telefono del 2009 con 128 MB di RAM e uno schermo da 360×640.
 
 [Che cosa fa](#che-cosa-fa) · [Installarlo](#installarlo) · [Come funziona](#come-funziona) · [Com'è organizzato](#comè-organizzato) · [Stato e limiti](#stato-e-limiti) · [English](#in-english)
 
@@ -10,15 +10,21 @@
 
 ### Trovare la strada
 
-![Mappa, satelliti, fontanelle vicine e percorso a piedi](docs/immagini/orientarsi.png)
+<p align="center">
+<img src="docs/immagini/orientarsi-1.png" width="390" alt="Mappa dell'Italia e schermata dei satelliti">
+<img src="docs/immagini/orientarsi-2.png" width="390" alt="Fontanelle più vicine e percorso a piedi">
+</p>
 
-- Mappe dell'Italia con ricerca delle località, da tutta la regione al singolo sentiero.
+- Mappe dell'Italia con ricerca delle località, dalla vista di una regione fino ai sentieri.
 - GPS con satelliti, segnale, precisione e freccia per tornare a un punto salvato.
 - «Portami lì»: 216.000 posti utili (fontanelle, ospedali, farmacie, rifugi) e percorso a piedi calcolato dal telefono.
 
 ### Sapere che cosa fare
 
-![SOS, emergenze guidate, massaggio cardiaco a tempo e scheda con disegno](docs/immagini/emergenze.png)
+<p align="center">
+<img src="docs/immagini/emergenze-1.png" width="390" alt="SOS ed elenco delle emergenze guidate">
+<img src="docs/immagini/emergenze-2.png" width="390" alt="Massaggio cardiaco a tempo e scheda con disegno">
+</p>
 
 - «Guidami»: nove percorsi passo per passo, con tempi e suono per il ritmo del massaggio cardiaco.
 - 92 schede su primo soccorso, acqua, blackout, orientamento, radio e riparazioni. Ogni scheda cita la fonte.
@@ -26,13 +32,19 @@
 
 ### Chiedere
 
-![Domande all'AI, enciclopedia e indice dei manuali](docs/immagini/sapere.png)
+<p align="center">
+<img src="docs/immagini/sapere-1.png" width="390" alt="Risposta dai manuali e risposta da Wikipedia">
+<img src="docs/immagini/sapere-2.png" width="390" alt="Enciclopedia e indice dei manuali">
+</p>
 
 L'AI non inventa testo. Una piccola rete neurale capisce la domanda, anche scritta in fretta, e mostra un passaggio dei manuali o di Wikipedia con la sua fonte. Se è in dubbio tra due schede le propone entrambe. [Come è fatta](train/ia/LEGGIMI.md).
 
 ### Creare app dal telefono
 
-![Modelli di app, editor dei livelli e due giochi](docs/immagini/creare.png)
+<p align="center">
+<img src="docs/immagini/creare-1.png" width="390" alt="Modelli di app ed editor dei livelli">
+<img src="docs/immagini/creare-2.png" width="390" alt="Due giochi creati sul telefono">
+</p>
 
 Gestionali (spese, magazzino, turni, orto) e piccoli giochi, costruiti con il dito. Il telefono può anche scrivere un file `.jar` con l'app finita.
 
@@ -53,7 +65,8 @@ Il JAR da solo contiene manuali, AI, 12.000 voci di Wikipedia e una mappa genera
 ## Come funziona
 
 ```mermaid
-flowchart LR
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#161b0d','primaryTextColor':'#f1f3e8','primaryBorderColor':'#b9ff00','lineColor':'#7fae00','clusterBkg':'#0a0d06','clusterBorder':'#3c4a12','titleColor':'#b9ff00','edgeLabelBackground':'#3c4a12','tertiaryTextColor':'#f1f3e8','fontSize':'18px'}}}%%
+flowchart TB
   subgraph T[Nokia 5230]
     A[Nightfalls.jar<br/>Java ME] --- B[Manuali, guide<br/>e rete dell'AI]
     G[Nightfalls GPS<br/>programma nativo C++] -- satelliti e radio --> A
