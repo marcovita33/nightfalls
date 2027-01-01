@@ -92,7 +92,7 @@ flowchart TB
 
 | Cartella | Che cosa contiene |
 |---|---|
-| [`app/`](app) | L'app: sorgenti in `src`, AI in `ia`, schede in `manuali`, guide in `guide.json`, grafica in `res`, prove in `prove` |
+| [`app/`](app) | L'app: sorgenti in `src`, AI in `ia`, schede e guide in `contenuti`, grafica in `res`, prove in `prove` |
 | [`nativo/`](nativo) | Programmi Symbian in C++: [satelliti e radio](nativo/satelliti/LEGGIMI.md), [menu](nativo/menu/LEGGIMI.md), [tema](nativo/tema/LEGGIMI.md) |
 | [`train/ia/`](train/ia/LEGGIMI.md) | Addestramento dell'AI, domande e misure |
 | [`tools/`](tools) | Creazione del JAR, prove, mappe, disegni e schermate |

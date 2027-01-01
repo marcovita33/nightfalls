@@ -14,6 +14,8 @@ Non è un modello che scrive testo. È una rete che capisce la domanda, cerca, e
 
 ## File
 
+I testi per addestramento e prove sono in [`dati/`](dati/). Alcune domande servono a entrambe le cose, come indicato nella tabella.
+
 | File | Che cosa contiene |
 |---|---|
 | `domande*.txt` | domande d'addestramento, per scheda e sezione |

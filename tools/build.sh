@@ -1,37 +1,91 @@
 #!/bin/sh
-# Crea un JAR per il Nokia. Uso: tools/build.sh prova Nightfalls-Prova
-# Serve un JDK da 8 a 21. Le librerie si scaricano da Maven Central in lib/, che resta fuori da git.
-set -e
+# Senza nome di uscita compila solo in build/. Con un nome copia anche in dist/.
+# Uso: tools/build.sh [nightfalls|prova [NOME]]
+set -eu
 cd "$(dirname "$0")/.."
-case $1 in nightfalls) V=app;; prova) V=storia/prova;; *) echo "Uso: tools/build.sh nightfalls|prova NOME"; exit 1;; esac; NOME=$2; L=lib; B=build/$1; M=https://repo1.maven.org/maven2
-mkdir -p $L dist; rm -rf "$B"; mkdir -p "$B/stub" "$B/classi" "$B/fuse"
-prendi(){ [ -s "$L/$2" ] || { curl -fsSL -o "$L/$2.tmp" "$M/$1" && mv "$L/$2.tmp" "$L/$2"; }; }
+
+uso() {
+    echo "Uso: tools/build.sh [nightfalls|prova [NOME]]" >&2
+    exit 2
+}
+
+[ "$#" -le 2 ] || uso
+case ${1:-nightfalls} in
+    nightfalls) V=app; B=build/nightfalls; NOME=Nightfalls ;;
+    prova) V=storia/prova; B=build/prova; NOME=Nightfalls-Prova ;;
+    *) uso ;;
+esac
+if [ "$#" -eq 2 ]; then
+    case $2 in ''|*/*) uso ;; esac
+fi
+
+rm -rf "$B"
+mkdir -p lib "$B/stub" "$B/classi" "$B/fuse"
+
+# Le dipendenze del telefono restano in lib/ fra una compilazione e l'altra.
+prendi() {
+    if [ ! -s "lib/$2" ]; then
+        curl -fsSL -o "lib/$2.tmp" "https://repo1.maven.org/maven2/$1"
+        mv "lib/$2.tmp" "lib/$2"
+    fi
+}
 prendi org/microemu/cldcapi11/2.0.4/cldcapi11-2.0.4.jar cldc.jar
 prendi org/microemu/midpapi20/2.0.4/midpapi20-2.0.4.jar midp.jar
 prendi org/microemu/microemu-jsr-75/2.0.4/microemu-jsr-75-2.0.4.jar jsr75.jar
 prendi net/sf/proguard/proguard-base/6.2.2/proguard-base-6.2.2.jar proguard.jar
-API=$L/cldc.jar:$L/midp.jar:$L/jsr75.jar
-J="-nowarn -encoding UTF-8 -source 8 -target 8 -XDstringConcat=inline"
-javac $J -bootclasspath $API -d "$B/stub" $(find tools/jar/stub -name '*.java')
-# Compilando contro le sole API del telefono, ciò che il Nokia non ha diventa un errore.
-IA=""; if [ -d $V/ia/src ]; then IA=$V/ia/src/*.java; elif [ -d $V/ia-minima ]; then IA=$V/ia-minima/*.java; fi
-javac $J -bootclasspath "$API:$B/stub" -d "$B/classi" $(find "$V/src" -name '*.java') $IA
-java -cp $L/proguard.jar proguard.ProGuard -injars "$B/classi" -outjars "$B/fuse" \
-  -libraryjars $L/cldc.jar -libraryjars $L/midp.jar -libraryjars $L/jsr75.jar -libraryjars "$B/stub" \
-  -microedition -target 1.1 -dontshrink -dontoptimize -dontobfuscate -dontnote
-cp -r $V/res/. "$B/fuse/"
-[ ! -d $V/ia/res ] || cp -r $V/ia/res/. "$B/fuse/"
-[ ! -f $V/guide.json ] || python3 tools/jar/guide.py $V/guide.json $V/res "$B/fuse/guide.dat"
-[ ! -d $V/manuali ] || python3 tools/jar/manuali.py $V/manuali "$B/fuse/manuali.dat"
-if [ -d $V/crea ]; then
-  python3 tools/jar/crea.py $V/crea "$B/fuse"
-  # Programma comune delle app create sul telefono: stessi sorgenti, con uno schermo ridotto.
-  mkdir -p "$B/mini"
-  javac $J -bootclasspath "$API:$B/stub" -d "$B/mini" @app/miniapp/sorgenti.txt
-  java -cp $L/proguard.jar proguard.ProGuard -injars "$B/mini" -outjars "$B/minifuse" \
-    -libraryjars $L/cldc.jar -libraryjars $L/midp.jar -libraryjars $L/jsr75.jar -libraryjars "$B/stub" \
-    -microedition -target 1.1 -dontoptimize -dontobfuscate -dontnote -keep 'public class MiaApp{public *;protected *;}' -keep 'class LuciNokia{*;}'
-  python3 tools/jar/mini.py "$B/minifuse" $V/res "$B/fuse/mini.dat"
+
+# Compilare contro le sole API del telefono rende visibile ogni uso di API mancanti.
+API=lib/cldc.jar:lib/midp.jar:lib/jsr75.jar
+compila() {
+    javac -nowarn -encoding UTF-8 -source 8 -target 8 -XDstringConcat=inline \
+        -bootclasspath "$API" "$@"
+}
+preverifica() {
+    java -cp lib/proguard.jar proguard.ProGuard \
+        -libraryjars lib/cldc.jar -libraryjars lib/midp.jar -libraryjars lib/jsr75.jar \
+        -libraryjars "$B/stub" -microedition -target 1.1 -dontoptimize -dontobfuscate -dontnote "$@"
+}
+
+find tools/jar/stub -name '*.java' > "$B/stub.txt"
+compila -d "$B/stub" "@$B/stub.txt"
+API=$API:$B/stub
+find "$V/src" -name '*.java' > "$B/sorgenti.txt"
+if [ -d "$V/ia/src" ]; then
+    find "$V/ia/src" -name '*.java' >> "$B/sorgenti.txt"
+elif [ -d "$V/ia-minima" ]; then
+    find "$V/ia-minima" -name '*.java' >> "$B/sorgenti.txt"
 fi
-jar cfm "dist/$NOME.jar" $V/MANIFEST.MF -C "$B/fuse" .
-echo "Creato dist/$NOME.jar"
+compila -d "$B/classi" "@$B/sorgenti.txt"
+preverifica -injars "$B/classi" -outjars "$B/fuse" -dontshrink
+
+if [ "$V" = app ]; then
+    # Le cartelle raggruppano le risorse solo nel repository. Il telefono
+    # cerca i file alla radice del JAR, tranne le illustrazioni in fig/.
+    for dir in app/res/grafica app/res/mappe app/res/indice; do
+        cp -R "$dir/." "$B/fuse/"
+    done
+    if [ -d app/ia/res ]; then
+        cp -R app/ia/res/rete/. app/ia/res/wikipedia/. "$B/fuse/"
+    fi
+
+    python3 tools/jar/guide.py app/contenuti/guide.json "$B/fuse" "$B/fuse/guide.dat"
+    python3 tools/jar/manuali.py app/contenuti/manuali "$B/fuse/manuali.dat"
+    python3 tools/jar/crea.py app/contenuti/crea "$B/fuse"
+
+    # Le app esportate sul telefono riusano solo una parte di Nightfalls.
+    mkdir -p "$B/mini"
+    compila -d "$B/mini" @app/miniapp/sorgenti.txt
+    preverifica -injars "$B/mini" -outjars "$B/minifuse" \
+        -keep 'public class MiaApp{public *;protected *;}' -keep 'class LuciNokia{*;}'
+    python3 tools/jar/mini.py "$B/minifuse" "$B/fuse" "$B/fuse/mini.dat"
+else
+    cp -R "$V/res/." "$B/fuse/"
+fi
+
+jar cfm "$B/$NOME.jar" "$V/MANIFEST.MF" -C "$B/fuse" .
+echo "Creato $B/$NOME.jar"
+if [ "$#" -eq 2 ]; then
+    mkdir -p dist
+    cp "$B/$NOME.jar" "dist/$2.jar"
+    echo "Copiato in dist/$2.jar"
+fi

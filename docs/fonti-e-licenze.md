@@ -13,6 +13,6 @@ Nightfalls è sotto [licenza MIT](../LICENSE), tranne ciò che viene da altri ed
 | `sistema/nativo/stb_image.h` | [stb](https://github.com/nothings/stb) | Pubblico dominio o MIT |
 | `sistema/nucleo/simulatore.patch` | Modifica al nucleo Linux | GPL 2.0 |
 
-Le schede dei manuali sono riscritte a partire dalle fonti citate in ognuna (campi `fonte` e `url` in [`app/manuali`](../app/manuali)). Le sezioni senza una fonte verificata sono elencate nel campo `da_verificare` e l'app lo dice.
+Le schede dei manuali sono riscritte a partire dalle fonti citate in ognuna (campi `fonte` e `url` in [`app/contenuti/manuali`](../app/contenuti/manuali)). Le sezioni senza una fonte verificata sono elencate nel campo `da_verificare` e l'app lo dice.
 
 Nokia e Symbian sono marchi dei rispettivi proprietari.

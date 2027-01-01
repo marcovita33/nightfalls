@@ -1,15 +1,14 @@
 #!/bin/bash
 # Rifa' le schermate di docs/schermate eseguendo Nightfalls su un PC, con un GPS finto al Colosseo.
-# Prima serve tools/build.sh nightfalls Nightfalls. Uso: tools/schermate/fai.sh CARTELLA_MICROSD [uscita]
+# Prima esegui tools/build.sh. Uso: tools/schermate/fai.sh CARTELLA_MICROSD [uscita]
 # CARTELLA_MICROSD contiene Nightfalls/mappe e Nightfalls/ia.
 set -euo pipefail
 SD=$(realpath "$1"); cd "$(dirname "$0")/../.."; B=build/schermate; U=${2:-docs/schermate}
 rm -rf $B; mkdir -p $B/{sorgenti,classi,telefono/{dati,sd/Nightfalls,memoria}}
-sistema/prepara-java.sh "$B/sorgenti"
+sistema/prepara-java.sh "$B/sorgenti" "$B/telefono/dati"
 cp -r sistema/api $B/sorgenti/; rm $B/sorgenti/api/javax/microedition/sistema/Nativo.java
 cp -r tools/schermate/finto tools/schermate/Schermate.java $B/sorgenti/
 javac -nowarn -encoding UTF-8 --release 11 -d $B/classi $(find $B/sorgenti -name '*.java')
-unzip -qo dist/Nightfalls.jar -d $B/telefono/dati -x '*.class' 'META-INF/*'
 ln -s "$SD"/Nightfalls/* $B/telefono/sd/Nightfalls/
 python3 -c "
 import sys;sys.path.insert(0,'sistema');import gps

@@ -1,0 +1,5 @@
+# Blocchi binari generati per il JAR. Conservarli senza conversioni di fine riga.
+app/res/indice/** binary linguist-generated=true
+app/res/mappe/** binary linguist-generated=true
+app/ia/res/** binary linguist-generated=true
+app/res/grafica/*.dat binary linguist-generated=true

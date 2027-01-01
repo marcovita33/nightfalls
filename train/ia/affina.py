@@ -5,7 +5,7 @@ from rete import *
 from voci import frasi
 L=sys.argv[1]+'/';voc,E,fr=pickle.load(open(L+'parole.pkl','rb'));IDX={w:i+1 for i,w in enumerate(voc)}
 def ids(t):return [IDX[w] for w in norm(t) if w in IDX][:MASSIMO]
-S=schede();cl={s['id']:i for i,s in enumerate(S)};dom=[(cl[k.split('/')[0]],k,ids(x)) for f in('domande','domande2','domande3','domande4') if os.path.exists(f'{R}/train/ia/{f}.txt') for k,x in domande(f)]
+S=schede();cl={s['id']:i for i,s in enumerate(S)};dom=[(cl[k.split('/')[0]],k,ids(x)) for f in('domande','domande2','domande3','domande4') if os.path.exists(f'{DATI}/{f}.txt') for k,x in domande(f)]
 # FINALE=1, solo per la rete da consegnare: impara anche dalle domande con cui e' gia' stata misurata
 if os.environ.get('FINALE'):dom+=[(cl[k],k,ids(x)) for f in('prova','prova2') for k,x in domande(f)]
 dom=[d for d in dom if d[2]]
@@ -14,7 +14,7 @@ for i,s in enumerate(S):
     for t,x in s['sezioni']:
         testi[i].append(ids(s['titolo']+' '+t));testi[i]+=[z for z in(ids(f) for f in frasi(x.replace('\n',' '))) if len(z)>3]
 NC=len(S);altro=[ids(x) for _,x in domande('altro')]
-l0=[l.rstrip('\n').split(' :: ')[1].split('|') for l in open(R+'/train/ia/chiacchiere.txt') if l[0]!='#' and '::' in l]
+l0=[l.rstrip('\n').split(' :: ')[1].split('|') for l in open(DATI+'/chiacchiere.txt') if l[0]!='#' and '::' in l]
 for i,q in enumerate(l0):
     for x in q:
         if ids(x):dom.append((NC+i,'b',ids(x)))
