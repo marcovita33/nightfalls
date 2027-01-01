@@ -22,6 +22,12 @@ Il JAR locale si trova in `build/nightfalls/Nightfalls.jar`. Dopo una modifica r
 
 Per le schermate servono anche Bash, `unzip` e una copia della microSD con `Nightfalls/mappe` e `Nightfalls/ia`. Senza il secondo argomento lo script aggiorna [`docs/schermate/`](../docs/schermate/). Sia le schermate sia [Nightfalls OS](../sistema/) usano le risorse del JAR locale se presente, altrimenti quelle del JAR in `dist/`.
 
+### Aggiornare le anteprime
+
+Dopo aver aggiornato le schermate, esegui `tools/schermate/anteprime.sh` dalla radice con Bash e ImageMagick 7. Puoi usare anche i PNG già presenti, senza microSD. Lo script ricrea la copertina e le otto coppie della [galleria](../docs/schermate/README.md) in `docs/immagini/`.
+
+La [cornice del Nokia](schermate/modelli/nokia-5230.png) deriva dalla [foto originale](../docs/immagini/nokia-vero.jpg), ritoccata e raddrizzata. Nella galleria ciascun PNG occupa 360 × 640 pixel a partire dal punto (62, 180) della cornice. Solo in copertina il telefono e la schermata vengono ridimensionati e ruotati insieme.
+
 ## Risorse del JAR
 
 Per compilare bastano le risorse già nel repository. Rigenerale quando cambiano i dati di partenza.
