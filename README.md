@@ -1,10 +1,10 @@
-<p align="center"><img src="docs/immagini/copertina.png" alt="Nightfalls sul Nokia 5230. Mappe, manuali e GPS anche senza rete."></p>
+<p align="center"><img src="docs/immagini/copertina.png" alt="Nightfalls sul Nokia 5230. IA, mappe, manuali e GPS anche senza rete."></p>
 
 [Installazione](#installarlo) · [Anteprime](docs/schermate/README.md) · [Sviluppo](#comè-organizzato) · [English](#in-english)
 
-**Nightfalls** porta sul Nokia 5230 le mappe di tutta l'Italia, 92 schede pratiche e 80.000 voci di Wikipedia. Puoi calcolare un percorso a piedi o fare una domanda all'AI anche senza connessione. Tutti i dati restano sul telefono e sulla microSD.
+## Un Nokia per la fine del mondo
 
-È scritto in Java ME per Symbian S60 5th Edition e gira su un telefono del 2009 con 128 MB di RAM e uno schermo da 360×640.
+**Nightfalls** trasforma un Nokia 5230 del 2009 in un kit di sopravvivenza tascabile. Anche senza rete mobile puoi orientarti con il **GPS satellitare** e fare domande all'**IA offline**. Con la [microSD già pronta](docs/installazione.md#preparare-mappe-ed-enciclopedia) hai a disposizione le mappe d'Italia, 92 schede pratiche e 80.000 voci di Wikipedia.
 
 ## Che cosa fa
 
@@ -34,7 +34,7 @@
 <a href="docs/schermate/README.md#manuali-e-wikipedia"><img src="docs/immagini/sapere-1.png" width="440" alt="Due risposte sul Nokia 5230, una dai manuali e una da Wikipedia"></a>
 </p>
 
-L'AI non inventa testo. Una piccola rete neurale capisce la domanda, anche scritta in fretta, e mostra un passaggio dei manuali o di Wikipedia con la sua fonte. Se è in dubbio tra due schede le propone entrambe. [Come è fatta](train/ia/README.md).
+L'IA cerca le risposte direttamente sul telefono. Una piccola rete neurale interpreta la domanda, anche scritta in fretta, e mostra un passaggio dei manuali o di Wikipedia con la sua fonte. Se è in dubbio tra due schede le propone entrambe. [Come è fatta](train/ia/README.md).
 
 ### Creare app dal telefono
 
@@ -58,15 +58,17 @@ Serve un Nokia 5230. Gli altri Symbian S60 5th Edition non sono stati provati.
 2. Collega il telefono con il cavo in modalità «Archivio di massa» e copia i file sulla microSD.
 3. Sul telefono apri Gestione file e tocca i file per installarli.
 
-Il JAR da solo contiene manuali, AI, 12.000 voci di Wikipedia e una mappa generale. Mappe dettagliate, strade ed enciclopedia completa occupano circa 550 MB e non stanno in git. La [guida completa](docs/installazione.md) spiega dove vanno e come si preparano.
+Il JAR da solo contiene manuali, IA, 12.000 voci di Wikipedia e una mappa generale. Mappe dettagliate, strade ed enciclopedia completa occupano circa 550 MB e non stanno in git. La [guida completa](docs/installazione.md) spiega dove vanno e come si preparano.
 
 ## Come funziona
+
+Nightfalls è scritto in Java ME per Symbian S60 5th Edition e gira su un Nokia 5230 con 128 MB di RAM e uno schermo da 360×640. Tutti i dati restano sul telefono e sulla microSD.
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#161b0d','primaryTextColor':'#f1f3e8','primaryBorderColor':'#b9ff00','lineColor':'#7fae00','clusterBkg':'#0a0d06','clusterBorder':'#3c4a12','titleColor':'#b9ff00','edgeLabelBackground':'#3c4a12','tertiaryTextColor':'#f1f3e8','fontSize':'18px'}}}%%
 flowchart TB
   subgraph T[Nokia 5230]
-    A[Nightfalls.jar<br/>Java ME] --- B[Manuali, guide<br/>e rete dell'AI]
+    A[Nightfalls.jar<br/>Java ME] --- B[Manuali, guide<br/>e rete dell'IA]
     G[Nightfalls GPS<br/>programma nativo C++] -- satelliti e radio --> A
   end
   subgraph S[microSD]
@@ -80,7 +82,7 @@ flowchart TB
 ```
 
 - **Interfaccia.** Ogni schermata, tastiera compresa, è disegnata dall'app: il tema del telefono non si vede mai.
-- **AI.** Un transformer di 2 strati con pesi a 8 bit, eseguito in Java puro.
+- **IA.** Un transformer di 2 strati con pesi a 8 bit, eseguito in Java puro.
 - **Mappe.** Un formato proprio a tessere, letto un pezzo alla volta per restare nella memoria del telefono.
 - **Parte nativa.** Java su Symbian riceve i satelliti solo dopo la prima posizione. Un programma C++ li legge prima e li passa all'app.
 
@@ -93,7 +95,7 @@ Per installare Nightfalls bastano i [pacchetti pronti](dist/) e la [guida per il
 | [`app/`](app/) | [Sorgenti Java ME](app/src/), [motore di ricerca](app/ia/src/), [manuali e guide](app/contenuti/), [prove](app/prove/) |
 | [`nativo/`](nativo/) | Componenti Symbian in C++ per [satelliti e radio](nativo/satelliti/), [menu](nativo/menu/) e [tema](nativo/tema/) |
 | [`tools/`](tools/) | [Comandi di sviluppo](tools/README.md) e strumenti per il JAR, la grafica, le mappe e gli indici |
-| [`train/ia/`](train/ia/) | Addestramento e valutazione dell'AI, con le [domande](train/ia/dati/) |
+| [`train/ia/`](train/ia/) | Addestramento e valutazione dell'IA, con le [domande](train/ia/dati/) |
 | [`dist/`](dist/) | JAR e SIS da installare. I [pacchetti sperimentali](dist/sperimentali/) hanno rischi specifici |
 | [`docs/`](docs/) | [Installazione](docs/installazione.md), [fonti e licenze](docs/fonti-e-licenze.md), immagini e schermate |
 | [`sistema/`](sistema/) | Nightfalls OS, esperimento Linux per un telefono simulato |
@@ -106,7 +108,7 @@ Per compilare ed eseguire le prove su PC servono un JDK completo (consigliato 17
 ```sh
 tools/build.sh               # crea build/nightfalls/Nightfalls.jar
 tools/prove.sh               # esegue le prove su PC
-tools/prove-ia.sh manuali    # misura le risposte dell'AI
+tools/prove-ia.sh manuali    # misura le risposte dell'IA
 ```
 
 Il comando `tools/build.sh nightfalls Nightfalls` aggiorna anche `dist/Nightfalls.jar`. La [guida agli strumenti](tools/README.md) spiega come rigenerare le risorse e le schermate.
@@ -123,7 +125,7 @@ Le [anteprime della 3.1.0](docs/schermate/README.md) mostrano l'app eseguita su 
 | Nightfalls OS | Parte solo in un telefono simulato, non sul 5230 |
 
 - **Non sostituisce un medico.** 47 sezioni su 345 non hanno ancora una fonte verificata, e l'app le segnala.
-- **L'AI può sbagliare scheda.** Su 118 domande d'emergenza scritte apposta, 94 hanno aperto subito quella giusta, 20 l'hanno proposta tra due o tre, 4 l'hanno mancata.
+- **L'IA può sbagliare scheda.** Su 118 domande d'emergenza scritte apposta, 94 hanno aperto subito quella giusta, 20 l'hanno proposta tra due o tre, 4 l'hanno mancata.
 - Le mappe coprono solo l'Italia e i testi sono in italiano.
 
 ## Licenze
