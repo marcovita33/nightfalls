@@ -1,16 +1,10 @@
-<p align="center"><img src="docs/immagini/copertina.png" alt="Nightfalls sul Nokia 5230. Mappe, manuali e GPS anche senza rete."></p>
+<p align="center"><img src="docs/immagini/copertina.png" alt="Nightfalls sul Nokia 5230. IA, mappe, manuali e GPS anche senza rete."></p>
 
 [Installazione](#installarlo) · [Anteprime](docs/schermate/README.md) · [Sviluppo](#comè-organizzato) · [English](#in-english)
 
 ## Un Nokia per la fine del mondo
 
 **Nightfalls** trasforma un Nokia 5230 del 2009 in un kit di sopravvivenza tascabile. Anche senza rete mobile puoi orientarti con il **GPS satellitare** e fare domande all'**IA offline**. Con la [microSD già pronta](docs/installazione.md#preparare-mappe-ed-enciclopedia) hai a disposizione le mappe d'Italia, 92 schede pratiche e 80.000 voci di Wikipedia.
-
-> **Scenario Armageddon · Ore 22:07**
->
-> Blackout in tutta la città. Sei lontano da casa e il messaggio «Dove siete?» non parte. Chiedi a Nightfalls «Come ricevo notizie senza internet?» e l'IA ti mostra come ascoltare la radio FM del Nokia con gli auricolari.
->
-> Tra i luoghi salvati apri «Campo sportivo», il punto di ritrovo concordato con la tua famiglia. Tocchi «Freccia» e, appena il GPS aggancia i satelliti, vedi in che direzione andare. Mancano 850 metri in linea d'aria.
 
 ## Che cosa fa
 
