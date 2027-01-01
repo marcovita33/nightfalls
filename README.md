@@ -6,6 +6,8 @@
 
 [Che cosa fa](#che-cosa-fa) · [Installarlo](#installarlo) · [Come funziona](#come-funziona) · [Com'è organizzato](#comè-organizzato) · [Stato e limiti](#stato-e-limiti) · [English](#in-english)
 
+<p align="center"><img src="docs/immagini/nokia-vero.jpg" width="390" alt="Un Nokia 5230 acceso con la schermata iniziale di Nightfalls"><br><sub>Nightfalls 2.3 su un Nokia 5230 vero. Dalla 2.4 la schermata iniziale ha nove tasti, come nella copertina.</sub></p>
+
 ## Che cosa fa
 
 ### Trovare la strada
